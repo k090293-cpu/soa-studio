@@ -1,0 +1,4613 @@
+{
+ "updatedAt": "2026-12-22T02:28:17.799Z",
+ "syncedAt": "2026-12-22T04:56:19.713Z",
+ "source": "https://soa-eight.vercel.app/api/content",
+ "count": 91,
+ "projects": [
+  {
+   "title": "더득 - 다이닝 AI 컷",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "/api/media/52ab3611a08b9259f382a1182e0bfab3.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797904131207-0",
+     "type": "image",
+     "url": "/api/media/52ab3611a08b9259f382a1182e0bfab3.jpg",
+     "name": "deodeuk_openart_cover.jpg",
+     "size": 79423,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797904239855",
+     "type": "video",
+     "url": "https://youtube.com/shorts/p7kx9DuacRk",
+     "name": "더득 - 다이닝 AI 컷",
+     "thumbnail": "https://i.ytimg.com/vi/p7kx9DuacRk/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/p7kx9DuacRk",
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "더득",
+    "다이닝",
+    "숏폼"
+   ],
+   "overview": "제주 다이닝 매장에서 손님과 사장님이 더득 할인 혜택을 나누는 장면을 AI로 만든 20초 세로형 영상입니다. 매장 안 대화와 표정 변화를 중심으로 이어 붙여 혜택이 자연스럽게 전해지도록 구성했습니다.",
+   "strategy": "매장 풍경과 두 사람의 대화를 번갈아 담아 광고 느낌을 줄이고, 표정 변화가 크게 드러나는 컷을 앞세워 짧은 시간에도 상황이 한눈에 읽히게 했습니다.",
+   "concept": "매장 대화 톤의 다이닝 AI 컷",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "AI 영상 생성",
+    "Premiere Pro",
+    "After Effects"
+   ],
+   "featured": false,
+   "id": "proj-1797904246294"
+  },
+  {
+   "title": "마스타하이볼 - 토마토해물파스탕 포스터 모션",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "마스타하이볼",
+   "year": "2026",
+   "image": "/api/media/243d57a638b4f1d85937459003623861.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797903940328-0",
+     "type": "image",
+     "url": "/api/media/243d57a638b4f1d85937459003623861.jpg",
+     "name": "tomato_poster.jpg",
+     "size": 666193,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797904052421",
+     "type": "video",
+     "url": "https://youtube.com/shorts/PtjDPrILJ2E",
+     "name": "마스타하이볼 - 토마토해물파스탕 포스터 모션",
+     "thumbnail": "https://i.ytimg.com/vi/PtjDPrILJ2E/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/PtjDPrILJ2E",
+   "tags": [
+    "모션 그래픽",
+    "매장 디지털 사이니지",
+    "F&B",
+    "제주",
+    "숏폼"
+   ],
+   "overview": "마스타하이볼 토마토해물파스탕 포스터를 움직이는 모션 그래픽으로 만든 10초 세로 영상입니다. 포스터의 타이포와 제품 컷을 그대로 살려 매장 화면이나 릴스에 바로 쓸 수 있게 제작했습니다.",
+   "strategy": "포스터의 메뉴명과 가격, 제품 컷은 유지하고, 토마토와 해물이 살아 움직이는 듯한 모션과 느린 줌만 더해 인쇄물이 화면에서 자연스럽게 살아나도록 했습니다.",
+   "concept": "인쇄 포스터를 움직이는 매장 모션",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "After Effects",
+    "Photoshop",
+    "Premiere Pro"
+   ],
+   "featured": false,
+   "id": "proj-1797904059282"
+  },
+  {
+   "title": "AI 드라마 - 편지 한 장, 제주",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "자체 제작",
+   "year": "2026",
+   "image": "/api/media/c6fdda2d51501d5e0c4ac51fd643d50b.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797903767503-0",
+     "type": "image",
+     "url": "/api/media/c6fdda2d51501d5e0c4ac51fd643d50b.jpg",
+     "name": "drama_cover.jpg",
+     "size": 98904,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797903872727",
+     "type": "video",
+     "url": "https://youtube.com/shorts/RW96x0ZV0yA",
+     "name": "AI 드라마 - 편지 한 장, 제주",
+     "thumbnail": "https://i.ytimg.com/vi/RW96x0ZV0yA/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/RW96x0ZV0yA",
+   "tags": [
+    "AI 드라마",
+    "AI 영상",
+    "단편",
+    "제주",
+    "세로 영상"
+   ],
+   "overview": "편지 한 장을 들고 제주로 향하는 여자의 이야기를 AI로 만든 45초 세로 드라마입니다. 짐을 싸던 방에서 공항, 그리고 귤 상자로 웃음을 되찾는 마지막 장면까지 한 편의 단편처럼 구성했습니다.",
+   "strategy": "자막 없이 인물의 표정과 장소 변화만으로 감정을 쌓아 올렸습니다. 방→공항→제주 방→귤 상자 순서로 장면을 배치해 이동과 도착의 흐름을 만들었습니다.",
+   "concept": "장면으로 말하는 AI 단편 드라마",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "AI 영상 생성",
+    "Premiere Pro",
+    "After Effects"
+   ],
+   "featured": false,
+   "id": "proj-1797903879047"
+  },
+  {
+   "title": "나는제주다 - 귤상점",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "나는제주다",
+   "year": "2026",
+   "image": "/api/media/4bde9110b18b9e063b742efb2f49ef8c.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797903148918-0",
+     "type": "image",
+     "url": "/api/media/4bde9110b18b9e063b742efb2f49ef8c.jpg",
+     "name": "njd_shop_1214.jpg",
+     "size": 554644,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797903266186",
+     "type": "video",
+     "url": "https://youtube.com/shorts/vIlpU7IJcX4",
+     "name": "나는제주다 - 귤상점",
+     "thumbnail": "https://i.ytimg.com/vi/vIlpU7IJcX4/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/vIlpU7IJcX4",
+   "tags": [
+    "유튜브 쇼츠",
+    "나는제주다",
+    "제주",
+    "노지감귤",
+    "천혜향"
+   ],
+   "overview": "지금이 한창 맛있는 계절, 노지감귤과 천혜향을 소개하는 제주 감귤 판매 콘텐츠입니다. 귤상점 풍경과 과즙 클로즈업으로 맛을 강조했습니다.",
+   "strategy": "계절 문구로 시작해 귤상점 풍경과 과즙 단면을 번갈아 보여 주고, 품종 이름(노지감귤·천혜향)을 자막으로 또렷하게 남겨 구매로 이어지게 했습니다.",
+   "concept": "제주 귤상점의 계절 풍경",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false,
+   "id": "proj-1797903273103"
+  },
+  {
+   "title": "나는제주다 - 감귤 효능",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "나는제주다",
+   "year": "2026",
+   "image": "/api/media/b96ec7f58be06095a5f99e91ed7fedbb.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797902950042-0",
+     "type": "image",
+     "url": "/api/media/b96ec7f58be06095a5f99e91ed7fedbb.jpg",
+     "name": "njd_tangerine_1211.jpg",
+     "size": 1113800,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797903068289",
+     "type": "video",
+     "url": "https://youtube.com/shorts/dk_tCypAw9o",
+     "name": "나는제주다 - 감귤 효능",
+     "thumbnail": "https://i.ytimg.com/vi/dk_tCypAw9o/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/dk_tCypAw9o",
+   "tags": [
+    "유튜브 쇼츠",
+    "나는제주다",
+    "제주",
+    "감귤",
+    "정보형"
+   ],
+   "overview": "겨울철 감기에 좋다는 말부터 면역 기능과 식이섬유까지, 귤의 효능을 클로즈업 컷으로 차분히 전하는 정보형 쇼츠입니다.",
+   "strategy": "귤 껍질과 과육의 질감을 크게 잡은 컷에 효능 자막을 순서대로 붙여, 짧은 시간에도 정보가 한 번에 읽히도록 구성했습니다.",
+   "concept": "질감 클로즈업 정보형 숏폼",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false,
+   "id": "proj-1797903075625"
+  },
+  {
+   "title": "나는제주다 - 미니어처 감귤",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "나는제주다",
+   "year": "2026",
+   "image": "/api/media/8ac3d6a49b3559b9a12e6562d78628dd.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797901518874-0",
+     "type": "image",
+     "url": "/api/media/8ac3d6a49b3559b9a12e6562d78628dd.jpg",
+     "name": "njd_1207.jpg",
+     "size": 406546,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797901658008",
+     "type": "video",
+     "url": "https://youtube.com/shorts/FLNTko_hvCg",
+     "name": "나는제주다 - 미니어처 감귤",
+     "thumbnail": "https://i.ytimg.com/vi/FLNTko_hvCg/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/FLNTko_hvCg",
+   "tags": [
+    "유튜브 쇼츠",
+    "나는제주다",
+    "제주",
+    "감귤",
+    "숏폼"
+   ],
+   "overview": "귤 한 알을 미니어처 인형들이 나눠 먹는 장면으로 감귤의 크기와 과육을 보여 주는 제주 감귤 콘텐츠입니다. 아이 같은 시선으로 귤의 영양을 풀어냈습니다.",
+   "strategy": "귤을 인형 키보다 크게 보이게 하는 미니어처 연출로 과육의 단면을 강조하고, 비타민C·영양 성분 자막을 장면마다 붙여 정보를 놓치지 않게 했습니다.",
+   "concept": "미니어처 세계의 제주 감귤",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false,
+   "id": "proj-1797901664623"
+  },
+  {
+   "title": "더득 - 다이닝",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "/api/media/a25aa6fead5e0440ff9e46e0dc3082f4.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797901258270-0",
+     "type": "image",
+     "url": "/api/media/a25aa6fead5e0440ff9e46e0dc3082f4.jpg",
+     "name": "deodeuk_dining_1216.jpg",
+     "size": 631369,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797901396058",
+     "type": "video",
+     "url": "https://youtube.com/shorts/UEniQUsgPns",
+     "name": "더득 - 다이닝",
+     "thumbnail": "https://i.ytimg.com/vi/UEniQUsgPns/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/UEniQUsgPns",
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "더득",
+    "다이닝",
+    "숏폼"
+   ],
+   "overview": "제주 다이닝 매장을 찾은 손님과 사장님이 더득 할인 혜택을 나누는 세로형 쇼츠입니다. 매장의 할인 정보가 자연스럽게 전달되도록 AI 영상으로 구성했습니다.",
+   "strategy": "매장 안 대화와 표정 변화를 중심으로 이어 붙여 광고 느낌을 줄이고, 마지막에 두 사람을 함께 담아 혜택을 받은 뒤의 분위기로 마무리했습니다.",
+   "concept": "매장 대화 톤의 다이닝 광고",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false,
+   "id": "proj-1797901403476"
+  },
+  {
+   "id": "cl-detail-01",
+   "title": "다이아브 리더 가죽소파 상세페이지",
+   "subtitle": "리뷰로 시작해 옵션 표로 끝나는 가죽소파 상세페이지",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "리나플란 & 디아브",
+   "year": "2025",
+   "summary": "미드나잇 그린·브라운·블랙 3색 리더 소파를 포토리뷰와 브랜드 소개, 옵션 표 순서로 풀어낸 상세페이지.",
+   "image": "/api/media/d1ef6ae3c2b53dc8bc4eb2bb7bc4a4f3.gif",
+   "gallery": [
+    {
+     "id": "cl-detail-01-m1",
+     "type": "image",
+     "url": "/api/media/94c4349ab8c8b85e5a1f4e819180a365.gif",
+     "name": "1 / 5",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-01-m2",
+     "type": "image",
+     "url": "/api/media/2e7eef84767d2c3ac69a49441d9b52d6.gif",
+     "name": "2 / 5",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-01-m3",
+     "type": "image",
+     "url": "/api/media/909782b196923c0106e4362ad23e04ac.jpg",
+     "name": "3 / 5",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-01-m4",
+     "type": "image",
+     "url": "/api/media/c645b64e34db334bbd4fefe3088be269.webp",
+     "name": "4 / 5",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-01-m5",
+     "type": "image",
+     "url": "/api/media/36d27ae100d6846c4eb95f97be0ba4cd.jpg",
+     "name": "5 / 5",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "가죽소파",
+    "포토리뷰",
+    "컬러옵션"
+   ],
+   "overview": "리나플란&디아브의 리더 가죽소파 상세페이지입니다. 구매 전에 가장 궁금해하는 실사용 후기를 맨 위에 두고, 브랜드 소개 → 제품 디테일 → 컬러·사이즈 옵션 순서로 자연스럽게 읽히도록 구성했습니다.",
+   "strategy": "첫 화면의 포토리뷰 배너로 신뢰를 먼저 만들고, 스타벅스 기프티콘 증정 같은 구매 혜택을 이어 붙였습니다. 1인·2인·3인 옵션은 표로 정리하고 컬러 스와치 컷을 넣어 선택의 혼동을 줄였습니다.",
+   "concept": "가죽의 질감을 살린 차분한 톤과 리뷰 중심의 신뢰 설계",
+   "scope": [
+    "상세페이지 기획·카피 정리",
+    "제품 컷 리터칭·컬러 스와치",
+    "옵션 안내 표 디자인",
+    "움직이는 컷(GIF) 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Premiere Pro"
+   ],
+   "featured": true
+  },
+  {
+   "title": "더득 - 기념품",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "/api/media/2ada83cd050e6c766ba41c62c3f8dbe3.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797901062674-0",
+     "type": "image",
+     "url": "/api/media/2ada83cd050e6c766ba41c62c3f8dbe3.jpg",
+     "name": "deodeuk_gift_1207.jpg",
+     "size": 939066,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797901103421",
+     "type": "video",
+     "url": "https://youtube.com/shorts/vj61Y0sgG-U",
+     "name": "더득 - 기념품",
+     "thumbnail": "https://i.ytimg.com/vi/vj61Y0sgG-U/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/vj61Y0sgG-U",
+   "tags": [
+    "유튜브 쇼츠",
+    "더득",
+    "제주",
+    "기념품",
+    "숏폼"
+   ],
+   "overview": "제주 기념품 가게 사장님과 손님이 나누는 짧은 대화로 더득의 혜택을 소개하는 세로형 쇼츠입니다. 매장의 기념품 준비부터 할인 혜택까지 한 흐름으로 담았습니다.",
+   "strategy": "손님의 \"우리 가게 혜택도 드리나요?\"라는 질문에서 시작해, 주변 기념품 가게에서 더득 혜택과 기념품까지 준비된다는 메시지로 이어지도록 구성했습니다.",
+   "concept": "가게 대화형 정보 숏폼",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false,
+   "id": "proj-1797901216902"
+  },
+  {
+   "title": "제주 유기농 노지 감귤 상세페이지",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "나는제주다 · 제주 유기촌 농원",
+   "year": "2026",
+   "image": "/api/media/ae7bed9d94552cff662993884bd184ff.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797582200298-0",
+     "type": "image",
+     "url": "/api/media/ae7bed9d94552cff662993884bd184ff.jpg",
+     "name": "0079yu_03-01.webp",
+     "size": 573662,
+     "isCover": true
+    },
+    {
+     "id": "media-img-1797582204088-0",
+     "type": "image",
+     "url": "/api/media/2a2f99105695844683cba68f08dc3c25.jpg",
+     "name": "0079yu_03-02.webp",
+     "size": 70908,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582207702-0",
+     "type": "image",
+     "url": "/api/media/415ac1a17be932ca49c3e434c911afab.jpg",
+     "name": "0079yu_03-03.webp",
+     "size": 222508,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582211330-0",
+     "type": "image",
+     "url": "/api/media/0d56c08ea6cd4830c4f520890689dafc.jpg",
+     "name": "0079yu_03-04.webp",
+     "size": 250006,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582215001-0",
+     "type": "image",
+     "url": "/api/media/1456e7cf97ed32c1541f0d9af3148085.jpg",
+     "name": "0079yu_03-05.webp",
+     "size": 49884,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582218296-0",
+     "type": "image",
+     "url": "/api/media/23d4ff004c5ae1fe6574aa2927c615e3.jpg",
+     "name": "0079yu_03-06.webp",
+     "size": 238604,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582222687-0",
+     "type": "image",
+     "url": "/api/media/5f3b17d095f7bd41d047364461245f5d.jpg",
+     "name": "0079yu_03-07.webp",
+     "size": 164924,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582226139-0",
+     "type": "image",
+     "url": "/api/media/3f2ef783b6ef7de0b5613a5e296c1ba4.jpg",
+     "name": "0079yu_03-08.webp",
+     "size": 164354,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582230401-0",
+     "type": "image",
+     "url": "/api/media/5073b0d855a584fa214698feb66229d0.jpg",
+     "name": "0079yu_03-09.webp",
+     "size": 124294,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582234666-0",
+     "type": "image",
+     "url": "/api/media/64f954b98b69df701fdcf7d968027d17.jpg",
+     "name": "0079yu_03-10.webp",
+     "size": 50106,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582238585-0",
+     "type": "image",
+     "url": "/api/media/166b7a22dd8d1b845dedbbfdc0679ce4.jpg",
+     "name": "0079yu_03-11.webp",
+     "size": 272032,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582241951-0",
+     "type": "image",
+     "url": "/api/media/9bb994e756c291d75bc3925c6cd32387.jpg",
+     "name": "0079yu_03-12.webp",
+     "size": 71918,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582245982-0",
+     "type": "image",
+     "url": "/api/media/257ffd5cb7e54dd224355cd84519112b.jpg",
+     "name": "0079yu_03-13.webp",
+     "size": 139810,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582249906-0",
+     "type": "image",
+     "url": "/api/media/a4e476e6a935b435af9a6fc5c0850d5b.jpg",
+     "name": "0079yu_03-14.webp",
+     "size": 64512,
+     "isCover": false
+    },
+    {
+     "id": "media-img-1797582253355-0",
+     "type": "image",
+     "url": "/api/media/1db7afd8749e61186148e178d1cb89f6.jpg",
+     "name": "0079yu_03-15.webp",
+     "size": 43386,
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "농산물",
+    "제주감귤",
+    "산지직송"
+   ],
+   "overview": "제주 서귀포시 성산읍 제주 유기촌 농원에서 화학농약·화학비료 없이 키운 '제주 유기농 노지 감귤' 상세페이지입니다. 햇살과 해풍을 그대로 맞은 과수원 표지로 시작해 유기농 노지감귤의 정의, 산지직송·당도·안전 포장 세 가지 포인트, 친환경 수상과 유기농 인증, 영양, 유통 과정 비교, 실제 후기, 먹는 법과 보관법, 옵션 안내, 상품 정보 표까지 구매에 필요한 내용을 순서대로 담았습니다.",
+   "strategy": "유기농·산지직송 감귤이 왜 다른지를 먼저 보여 줍니다. 서귀포 성산읍의 해풍과 화산암 토양 이야기로 시작해, 당도계 12.8 Brix 수치와 2023 감귤품평회 친환경재배 부문 동상, (사)한솔인증센터 유기농산물 인증(제18100056호) 같은 근거를 배치했습니다. 일반 마트 유통 과정과 산지직송을 나란히 놓은 비교 표로 짧은 유통 단계를 한눈에 이해하게 하고, 실제 스마트스토어 구매 후기·보관 팁·먹는 법과 껍질 색이 조금씩 다를 수 있다는 안내까지 넣어 구매 전 궁금한 점을 줄였습니다.",
+   "concept": "제주 노지의 햇살을 담은 산지직송 신뢰형 상세페이지",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false,
+   "id": "proj-1797582257622"
+  },
+  {
+   "title": "아이탐라 - 수리 업체 홍보",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "/api/media/cdc5031a62114d4d8d1b1ce69eff373b.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797561857107-0",
+     "type": "image",
+     "url": "/api/media/cdc5031a62114d4d8d1b1ce69eff373b.jpg",
+     "name": "aitamla_repair_1211.jpg",
+     "size": 1204079,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797561950010",
+     "type": "video",
+     "url": "https://youtube.com/shorts/6ChedZdR6V0",
+     "name": "아이탐라 - 수리 업체 홍보",
+     "thumbnail": "https://i.ytimg.com/vi/6ChedZdR6V0/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/6ChedZdR6V0",
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "제주",
+    "수리",
+    "업체홍보"
+   ],
+   "overview": "고장 난 순간, 믿을 만한 수리 업체를 빨리 찾기 어려울 때 아이탐라가 중간에서 연결해 주는 서비스를 소개하는 AI 영상입니다. 동네 수리 업체가 회원에게 먼저 알려지는 흐름을 짧게 담았습니다.",
+   "strategy": "고장 난 순간의 답답함을 첫 컷에서 보여 주고, 현관·창틀·공구 컷을 번갈아 배치해 실제 수리 현장의 느낌을 살렸습니다.",
+   "concept": "긴급 수리의 순간 — 현장 밀착 톤",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "Figma",
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false,
+   "id": "proj-1797561967889"
+  },
+  {
+   "title": "아이탐라 - 청소·이사 업체 홍보",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "/api/media/4ca4760b02764191dad1a7d321e93533.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797561705317-0",
+     "type": "image",
+     "url": "/api/media/4ca4760b02764191dad1a7d321e93533.jpg",
+     "name": "aitamla_clean_1207.jpg",
+     "size": 815855,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797561807471",
+     "type": "video",
+     "url": "https://youtube.com/shorts/-xB_AR1zqmA",
+     "name": "아이탐라 - 청소·이사 업체 홍보",
+     "thumbnail": "https://i.ytimg.com/vi/-xB_AR1zqmA/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/-xB_AR1zqmA",
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "제주",
+    "청소·이사",
+    "업체홍보"
+   ],
+   "overview": "업체 홍보를 어떻게 해야 할지 막막한 사장님을 위한 아이탐라 생활·편의 카테고리 영상입니다. 청소·이사 업체를 찾는 손님과 오픈 기념 무료 홍보 혜택을 아이탐라 안에서 해결하는 흐름을 AI 영상으로 담았습니다.",
+   "strategy": "'업체를 어떻게 알리세요?'라는 질문으로 시작해 이사·청소 업체의 고민을 짚고, 생활·편의 카테고리와 오픈 기념 무료 홍보 혜택으로 해결책을 제시했습니다.",
+   "concept": "생활 밀착 업체 홍보 — 밝은 실내 톤",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "AI 영상 생성",
+    "Premiere Pro",
+    "Photoshop"
+   ],
+   "featured": false,
+   "id": "proj-1797561833390"
+  },
+  {
+   "title": "아이탐라 - 수확철 일손 구인",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "/api/media/683dcbe0a1309baeee10d6d9dc5a5fda.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797561566310-0",
+     "type": "image",
+     "url": "/api/media/683dcbe0a1309baeee10d6d9dc5a5fda.jpg",
+     "name": "aitamla_tangerine_1202.jpg",
+     "size": 1247891,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797561671891",
+     "type": "video",
+     "url": "https://youtube.com/shorts/oyF3kcc0VGw",
+     "name": "아이탐라 - 수확철 일손 구인",
+     "thumbnail": "https://i.ytimg.com/vi/oyF3kcc0VGw/hqdefault.jpg"
+    }
+   ],
+   "videoPreviewUrl": "https://youtube.com/shorts/oyF3kcc0VGw",
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "제주",
+    "구인구직",
+    "숏폼"
+   ],
+   "overview": "제주 귤 수확철 일손이 없어 애태우는 농가를 위한 아이탐라 구인구직 홍보 숏폼입니다. 알바 구인부터 지역 업체 홍보까지 아이탐라 하나로 이어지는 흐름을 AI 영상으로 구성했습니다.",
+   "strategy": "수확철 풍경으로 시작해 '일할 사람이 없습니다' 같은 자막으로 농가의 상황을 이어 붙이고, 아이탐라 구인구직 서비스로 해결하는 흐름으로 편집했습니다.",
+   "concept": "제주 수확철의 풍경 + 정보형 숏폼",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "AI 영상 생성",
+    "Premiere Pro",
+    "Photoshop"
+   ],
+   "featured": false,
+   "id": "proj-1797561680064"
+  },
+  {
+   "title": "마스타하이볼 - 토마토해물파스탕 포스터",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "마스타하이볼",
+   "year": "2026",
+   "image": "/api/media/243d57a638b4f1d85937459003623861.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797561420600-0",
+     "type": "image",
+     "url": "/api/media/243d57a638b4f1d85937459003623861.jpg",
+     "name": "tomato_poster.jpg",
+     "size": 666193,
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "포스터",
+    "매장POP",
+    "F&B",
+    "메뉴홍보",
+    "제주"
+   ],
+   "overview": "마스타하이볼 제주점의 '토마토 해물 파스타' 메뉴를 알리는 매장 포스터입니다. 토마토 소스와 홍합·새우를 클로즈업하고 가격을 크게 배치해 지나가며 한눈에 읽히게 만들었습니다.",
+   "strategy": "토마토의 붉은 톤을 배경으로 깔아 메뉴의 신선함을 먼저 보여 주고, 24,900원 가격과 메뉴명을 상·하단에 크게 나눠 배치했습니다. 마스타하이볼 로고와 매장 연락처는 하단에 고정했습니다.",
+   "concept": "토마토 레드 & 시푸드 — 겨울 시즌 메뉴 포스터",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "ChatGPT"
+   ],
+   "featured": false,
+   "id": "proj-1797561398373"
+  },
+  {
+   "title": "마스타하이볼 - 한우대창나베 포스터",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "마스타하이볼",
+   "year": "2026",
+   "image": "/api/media/51684fb0cd52d6be530c17bf3c7cc4a7.jpg",
+   "gallery": [
+    {
+     "id": "media-img-1797561255573-0",
+     "type": "image",
+     "url": "/api/media/51684fb0cd52d6be530c17bf3c7cc4a7.jpg",
+     "name": "hanwoo_poster.jpg",
+     "size": 584031,
+     "isCover": true
+    },
+    {
+     "id": "media-link-1797581877912",
+     "type": "video",
+     "url": "https://youtube.com/shorts/i_sY3bQSY1E",
+     "name": "YouTube 영상",
+     "thumbnail": "https://i.ytimg.com/vi/i_sY3bQSY1E/hqdefault.jpg"
+    }
+   ],
+   "tags": [
+    "포스터",
+    "매장POP",
+    "F&B",
+    "메뉴홍보",
+    "제주"
+   ],
+   "overview": "마스타하이볼 제주점의 대표 메뉴 '한우대창나베'를 알리는 매장 포스터입니다. 진한 국물과 한우 대창, 버섯을 클로즈업해 겨울 시즌 메뉴의 온기를 그대로 전달합니다.",
+   "strategy": "메뉴명을 가장 크게 두고 제품 컷을 화면 아래까지 채워 맛의 밀도를 먼저 느끼게 했습니다. 매장 정보와 연락처는 하단 띠로 정리해 매장 안에서 멀리서도 읽히게 했습니다.",
+   "concept": "겨울 국물 메뉴의 온기 — 레드·브라운 톤의 푸드 포스터",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "ChatGPT"
+   ],
+   "featured": false,
+   "id": "proj-1797561388792",
+   "videoPreviewUrl": "https://youtube.com/shorts/i_sY3bQSY1E"
+  },
+  {
+   "title": "AI 캐릭터 디자인",
+   "subtitle": "생성형 AI로 만든 인물 캐릭터 시트 — 얼굴·전신 턴어라운드와 의상 변형",
+   "category": "ai",
+   "categoryLabel": "04. AI DESIGN",
+   "client": "자체 제작",
+   "year": "2026",
+   "summary": "생성형 AI로 뽑은 인물 캐릭터 15컷. 정면·측면·후면 얼굴과 전신 턴어라운드를 같은 인물로 유지하고, 의상만 바꾼 변형 세트를 함께 정리했습니다.",
+   "image": "/api/media/af66d4745c448af250a4308a51607eca.webp",
+   "gallery": [
+    {
+     "id": "copy-1797319130618-0-8blek",
+     "type": "image",
+     "url": "/api/media/af66d4745c448af250a4308a51607eca.webp",
+     "name": "01. 대표 컷 · 남성 캐릭터 6방향",
+     "isCover": true
+    },
+    {
+     "id": "copy-1797319130618-1-6xrau",
+     "type": "image",
+     "url": "/api/media/fa12c4a56cd616cef5e688bcde9d0a56.webp",
+     "name": "02. 캐릭터 1 · 데님 셔츠 남성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-2-oo5y4",
+     "type": "image",
+     "url": "/api/media/27c32b25d5106e52c97ea854adf3c556.webp",
+     "name": "03. 캐릭터 2 · 크림 가디건 여성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-3-pxoz7",
+     "type": "image",
+     "url": "/api/media/3290e117e4ed04b6ca2e6bcecc4f93d9.webp",
+     "name": "04. 캐릭터 3 · 오렌지 셔츠 여성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-4-nero9",
+     "type": "image",
+     "url": "/api/media/c8ebd9f64a0aab64e4de95af940272ed.webp",
+     "name": "05. 캐릭터 4 · 그린 재킷 시니어 여성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-5-3y7m8",
+     "type": "image",
+     "url": "/api/media/fa4fcc6026abb4ec37d81ae18d7bb2f6.webp",
+     "name": "06. 캐릭터 5 · 라벤더 재킷 시니어 여성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-6-mslb5",
+     "type": "image",
+     "url": "/api/media/2bbefb0650b79518619af983aef47fb3.webp",
+     "name": "07. 캐릭터 6 · 앞치마 착용 여성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-7-uy57d",
+     "type": "image",
+     "url": "/api/media/94ad66abd6b28bfe67d660a84652b08b.webp",
+     "name": "08. 변형 · 흰 티셔츠 남성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-8-n8wfx",
+     "type": "image",
+     "url": "/api/media/3b19fbdf30adcc494cee656fa8473ffc.webp",
+     "name": "09. 변형 · 흰 티셔츠 여성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-9-p1ssx",
+     "type": "image",
+     "url": "/api/media/8649c5e3cb98b1f0b8e16c7a08f42f9d.webp",
+     "name": "10. 변형 · 흰 티셔츠 캐릭터 A",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-10-hhb6m",
+     "type": "image",
+     "url": "/api/media/81783f4abad4f9b519d060077938a1a6.webp",
+     "name": "11. 변형 · 흰 티셔츠 시니어 여성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-11-4i5j8",
+     "type": "image",
+     "url": "/api/media/ba6590f4e656d3a97d37f5b1e36eceb5.webp",
+     "name": "12. 변형 · 흰 티셔츠 캐릭터 B",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-12-qm1lz",
+     "type": "image",
+     "url": "/api/media/328163ead48012d16e6158709b973eda.webp",
+     "name": "13. 변형 · 흰 티셔츠 시니어 남성",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-13-13dnc",
+     "type": "image",
+     "url": "/api/media/fe10568d423e8aaf7fa71e865b6e0090.webp",
+     "name": "14. 변형 · 흰 티셔츠 캐릭터 C",
+     "isCover": false
+    },
+    {
+     "id": "copy-1797319130618-14-8yptf",
+     "type": "image",
+     "url": "/api/media/cd5117504d70478654507148fbee3092.webp",
+     "name": "15. 변형 · 흰 티셔츠 캐릭터 D",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "AI 캐릭터",
+    "턴어라운드",
+    "캐릭터 시트",
+    "생성형 AI"
+   ],
+   "overview": "상세페이지와 콘텐츠에 쓸 인물 캐릭터를 생성형 AI로 제작한 시트입니다. 같은 인물의 얼굴 정면·측면·후면과 전신 3방향을 한 장에 담아, 다른 컷에 붙여도 같은 사람으로 읽히도록 기준을 잡았습니다.",
+   "strategy": "연령과 분위기가 다른 캐릭터를 먼저 만들고, 같은 인물을 흰 티셔츠 차림으로 한 번 더 뽑아 얼굴과 체형이 유지되는지 확인했습니다. 배경을 흰색으로 통일해 필요한 컷만 잘라 상세페이지·배너에 바로 쓸 수 있게 정리했습니다.",
+   "concept": "실사 톤 인물 턴어라운드 시트",
+   "scope": [
+    "기획",
+    "디자인",
+    "검수"
+   ],
+   "tools": [
+    "Generative AI",
+    "Photoshop"
+   ],
+   "featured": false,
+   "id": "proj-1797319130618"
+  },
+  {
+   "id": "cl-detail-03",
+   "title": "컬러 체어 6종 상세페이지",
+   "subtitle": "6가지 컬러를 한눈에 비교하는 체어 상세페이지",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "샌들·민트·옐로·브라운·그레이·블랙 6색 체어를 한 컷에 배열해 컬러 선택을 돕는 상세페이지.",
+   "image": "/api/media/5596908d9c7408ceac1ead4442bfefc7.gif",
+   "gallery": [
+    {
+     "id": "cl-detail-03-m1",
+     "type": "image",
+     "url": "/api/media/a16b53739a7caeb76fc4b1e8b7c03cd4.jpg",
+     "name": "1 / 3",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-03-m2",
+     "type": "image",
+     "url": "/api/media/e1fa46f1351cc00128c5cebfe607f4a9.gif",
+     "name": "2 / 3",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-03-m3",
+     "type": "image",
+     "url": "/api/media/8dc6864dffed1c885abd61159af3ed70.jpg",
+     "name": "3 / 3",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "체어",
+    "컬러",
+    "카탈로그"
+   ],
+   "overview": "같은 디자인의 체어를 6가지 컬러로 선보이는 상품의 상세페이지입니다. 컬러가 곧 구매 기준이 되는 상품이라, 색을 한 번에 비교할 수 있는 컷을 중심으로 구성했습니다.",
+   "strategy": "첫 장에 6색을 나란히 배열해 선택의 폭을 먼저 보여 주고, 이후 컬러별 공간 연출 컷과 소재 설명으로 이어집니다. 컬러 사이를 오가는 움직이는 컷으로 실제 색감을 확인할 수 있게 했습니다.",
+   "concept": "컬러 비교를 중심에 둔 카탈로그형 상세페이지",
+   "scope": [
+    "상세페이지 기획·구성",
+    "6색 배열 컷 디자인",
+    "컬러별 연출 컷 정리",
+    "움직이는 컷 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": true
+  },
+  {
+   "id": "cl-detail-08",
+   "title": "콘솔 테이블 상세페이지",
+   "subtitle": "한 장의 긴 이미지로 만든 콘솔 테이블 페이지",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "화이트 다리와 앤틱 상판을 조합한 콘솔 테이블을 한 장의 세로 이미지로 담은 상세페이지.",
+   "image": "/api/media/d6c5765a41d720fff79c5ac3e682a829.gif",
+   "gallery": [
+    {
+     "id": "cl-detail-08-m1",
+     "type": "image",
+     "url": "/api/media/c19c57bc29e6c1b5b48ba74d8fb836cd.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "콘솔",
+    "앤틱",
+    "롱이미지"
+   ],
+   "overview": "화이트 다리와 원목 상판을 조합한 콘솔 테이블 상세페이지입니다. 컷을 나누지 않고 18,000px 길이의 이미지 한 장으로 만들어, 스크롤 한 번에 페이지 전체가 이어지도록 했습니다.",
+   "strategy": "현관과 거실, 두 공간의 연출 컷을 위아래로 길게 배치하고 중간에 소재 설명을 넣었습니다. 한 장으로 이어지는 구조라 컷 사이 이음매가 보이지 않는 것이 장점입니다.",
+   "concept": "한 장으로 이어지는 롱스크롤 상세페이지",
+   "scope": [
+    "상세페이지 기획·구성",
+    "롱 이미지 편집",
+    "공간 연출 컷 리터칭"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-pumpkin-mini-detail",
+   "title": "미니단호박 3kg 상세페이지",
+   "subtitle": "제주 밭의 미니단호박, 고소함과 크기 안내까지 한 흐름으로",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "제주 미니단호박 3kg",
+   "year": "2026",
+   "summary": "미니단호박 3kg의 소개부터 영양 포인트, 꼭지색으로 확인하는 방법, 아이 간식 활용, 사이즈 안내까지 순서대로 읽히게 구성한 상세페이지.",
+   "image": "/api/media/5858cf9785e442be45eee473d6a61a1f.jpg",
+   "gallery": [
+    {
+     "id": "proj-pumpkin-mini-detail-m1",
+     "type": "image",
+     "url": "/api/media/5858cf9785e442be45eee473d6a61a1f.jpg",
+     "name": "01. 표지 · 미니단호박 3kg",
+     "isCover": true
+    },
+    {
+     "id": "proj-pumpkin-mini-detail-m2",
+     "type": "image",
+     "url": "/api/media/70b15ae8e891e0aa70fac867b45011c2.jpg",
+     "name": "02. 인트로 · 고소하게 맛있는 미니단호박",
+     "isCover": false
+    },
+    {
+     "id": "proj-pumpkin-mini-detail-m3",
+     "type": "image",
+     "url": "/api/media/ad5f2a9e9d0b2c5510e0042b27a57112.webp",
+     "name": "03. 고민 상담 · 움직이는 컷",
+     "isCover": false
+    },
+    {
+     "id": "proj-pumpkin-mini-detail-m4",
+     "type": "image",
+     "url": "/api/media/71a785315ae37c477a8f4dd559eb6816.jpg",
+     "name": "04. 청년농부의 진심",
+     "isCover": false
+    },
+    {
+     "id": "proj-pumpkin-mini-detail-m5",
+     "type": "image",
+     "url": "/api/media/de55b176b1d4efc4a4e9262829babf91.gif",
+     "name": "05. POINT 1 · 영양성분",
+     "isCover": false
+    },
+    {
+     "id": "proj-pumpkin-mini-detail-m6",
+     "type": "image",
+     "url": "/api/media/7adfa3250c0ba5f2b8e8a86caa5306c1.jpg",
+     "name": "06. POINT 2 · 꼭지 색으로 확인하는 숙성 상태",
+     "isCover": false
+    },
+    {
+     "id": "proj-pumpkin-mini-detail-m7",
+     "type": "image",
+     "url": "/api/media/48a56b6169eae820656ff8ebfa58ad8e.jpg",
+     "name": "07. POINT 3 · 곱지만 달콤한 한 끼",
+     "isCover": false
+    },
+    {
+     "id": "proj-pumpkin-mini-detail-m8",
+     "type": "image",
+     "url": "/api/media/dc31bf2bd72cb49599080430b0de57d7.jpg",
+     "name": "08. 아이들 간식 · 든든한 한 끼",
+     "isCover": false
+    },
+    {
+     "id": "proj-pumpkin-mini-detail-m9",
+     "type": "image",
+     "url": "/api/media/6d3c7050d91b953bbea6c8651c790a83.jpg",
+     "name": "09. 미니단호박 사이즈 안내",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "미니단호박",
+    "농산물",
+    "움직이는 컷"
+   ],
+   "overview": "미니단호박 3kg 상세페이지입니다. 첫 화면에서 상품과 산지를 보여 주고, 구매 전에 궁금한 점을 고민 상담 형식으로 풀어낸 뒤 영양 포인트 → 꼭지색으로 확인하는 숙성 상태 → 아이 간식 활용 → 사이즈 안내 순서로 이어집니다.",
+   "strategy": "중간에 꼭지 색 비교컷을 넣어 받았을 때 상태를 스스로 확인할 수 있게 했고, 2번째·4번째 구간은 움직이는 컷으로 바꿔 스크롤 중 시선이 한 번 멈추게 했습니다. 마지막에 3kg 기준 사이즈 안내를 넣어 실물 크기 오해를 줄였습니다.",
+   "concept": "제주 밭의 초록·노랑을 살린 친근한 정보형 상세페이지",
+   "scope": [
+    "상세페이지 기획·카피 정리",
+    "제품 컷 배치·리터칭",
+    "움직이는 컷(GIF) 제작",
+    "모바일 세로형 레이아웃 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-hanbit-buhyangsoon-detail",
+   "title": "한빛수산 부향순 (4종죽) 상세페이지",
+   "subtitle": "4가지 죽을 같은 구성으로 반복해 비교가 쉬운 간편식 상세페이지",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "한빛수산",
+   "year": "2026",
+   "summary": "전복죽을 포함한 4종 죽 라인업을 같은 톤으로 묶어, 제품 소개부터 원물 표기, 데우는 방법, 제품 정보 표까지 한 흐름으로 정리한 상세페이지.",
+   "image": "/api/media/54c1e55ea6167f95a2d97ad9e555fcc5.jpg",
+   "gallery": [
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m1",
+     "type": "image",
+     "url": "/api/media/54c1e55ea6167f95a2d97ad9e555fcc5.jpg",
+     "name": "01. 표지 · 부향순 4종죽",
+     "isCover": true
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m2",
+     "type": "image",
+     "url": "/api/media/d28d54bc1a78ea110b34272088a5d1b4.jpg",
+     "name": "02. 첫 화면 · 4종 라인업 소개",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m3",
+     "type": "image",
+     "url": "/api/media/bfaf0a3eec8150c8274f4db8a1d57de2.jpg",
+     "name": "03. 제품 포인트",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m4",
+     "type": "image",
+     "url": "/api/media/9c9d77d442fa162c55df491ecfecacbf.jpg",
+     "name": "04. 데우는 방법",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m5",
+     "type": "image",
+     "url": "/api/media/d74d988175fedac5724c1195a204d4ab.jpg",
+     "name": "05. 신간계 매출 석류 안내",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m6",
+     "type": "image",
+     "url": "/api/media/99ea301b609ac0f46a5ff5826b7c2b22.jpg",
+     "name": "06. 원물과 함량",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m7",
+     "type": "image",
+     "url": "/api/media/482ca3212443356f79ad5a5e1ae7f051.jpg",
+     "name": "07. 제품 정보 표",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m8",
+     "type": "image",
+     "url": "/api/media/f421e30a460e35b8228a166700ae806b.jpg",
+     "name": "08. 단호박죽 라인업 컷",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m9",
+     "type": "image",
+     "url": "/api/media/bd475d45b86350d8ac241f2008cba469.jpg",
+     "name": "09. 흑미죽 라인업 컷",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m10",
+     "type": "image",
+     "url": "/api/media/655ab1558e50dc73413437ff6e00c810.jpg",
+     "name": "10. 해물죽 라인업 컷",
+     "isCover": false
+    },
+    {
+     "id": "proj-hanbit-buhyangsoon-detail-m11",
+     "type": "image",
+     "url": "/api/media/ed8222def4d4d8d222c2532fa332453c.jpg",
+     "name": "11. 4종 한 상 컷",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "간편식",
+    "4종 라인업",
+    "제품 정보 표"
+   ],
+   "overview": "한빛수산 부향순 4종죽 상세페이지입니다. 네 가지 맛을 한 컷에 모아 먼저 보여 주고, 맛별로 같은 구성(제품 컷 → 포인트 → 데우는 방법 → 제품 정보 표)을 반복해 어느 제품을 봐도 읽는 순서가 같도록 만들었습니다.",
+   "strategy": "4종을 비교해 고르는 상품이라 맛마다 정보 위치를 똑같이 맞췄습니다. 맨 위에 라인업 컷을 두고, 아래에서 각 맛의 대표 컷을 이어 붙여 스크롤만으로 전체 구성이 파악되게 했습니다.",
+   "concept": "반복형 정보 구조로 비교를 쉽게 만든 간편식 상세페이지",
+   "scope": [
+    "상세페이지 기획·카피 정리",
+    "4종 라인업 컷 배치",
+    "조리법·제품 정보 표 디자인",
+    "썸네일 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-cheonggyul-cheong-detail",
+   "title": "청귤감귤청 상세페이지",
+   "subtitle": "신맛부터 달콤함까지 — 라인업과 후기·FAQ를 한 번에 읽히게",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "청귤감귤청",
+   "year": "2026",
+   "summary": "청귤과 감귤로 만든 청 라인업을 소개하고, 품질 보증 단계와 실제 후기, 자주 묻는 질문, 제품 정보 표까지 담은 상세페이지.",
+   "image": "/api/media/833448333d1bfad9216661a2d21f17ad.jpg",
+   "gallery": [
+    {
+     "id": "proj-cheonggyul-cheong-detail-m1",
+     "type": "image",
+     "url": "/api/media/833448333d1bfad9216661a2d21f17ad.jpg",
+     "name": "01. 표지 · 청귤감귤청",
+     "isCover": true
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m2",
+     "type": "image",
+     "url": "/api/media/56505cee9317e38511a840b7dbc34140.jpg",
+     "name": "02. 인트로 · 첫 화면",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m3",
+     "type": "image",
+     "url": "/api/media/5d276d15334cc227314bf113eabe8ca5.jpg",
+     "name": "03. 제품 라인업",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m4",
+     "type": "image",
+     "url": "/api/media/47eac961dd981953b50ca88e3eaed224.jpg",
+     "name": "04. 제주 청귤 이야기",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m5",
+     "type": "image",
+     "url": "/api/media/8bd09c797b7f6d42591441819cfe4ab3.jpg",
+     "name": "05. 품질 보증 3단계",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m6",
+     "type": "image",
+     "url": "/api/media/05cd8cda044a223bfe0846e6ecba418b.webp",
+     "name": "06. 리얼 후기",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m7",
+     "type": "image",
+     "url": "/api/media/86a3520c7cdd86dd1a5906bc993c6e84.webp",
+     "name": "07. 활용 컷 · 움직이는 컷",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m8",
+     "type": "image",
+     "url": "/api/media/d4c0a0a33d6f5d3c8f87364e67162674.jpg",
+     "name": "08. 만족도 평가",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m9",
+     "type": "image",
+     "url": "/api/media/5149ae7b2b4b2982c94f586ab708258f.jpg",
+     "name": "09. 자주 하는 질문",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m10",
+     "type": "image",
+     "url": "/api/media/acfa1a978f165d7f266d8b5e9f33df39.jpg",
+     "name": "10. 선물 세트 안내",
+     "isCover": false
+    },
+    {
+     "id": "proj-cheonggyul-cheong-detail-m11",
+     "type": "image",
+     "url": "/api/media/ca81928e1e87ad0666c069b31b4888c5.jpg",
+     "name": "11. 제품 정보 표",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "식품",
+    "라인업",
+    "움직이는 컷"
+   ],
+   "overview": "청귤감귤청 상세페이지입니다. 제품 라인업과 제주 청귤 이야기로 시작해 품질 보증 3단계, 실제 후기, 만족도, 자주 하는 질문, 제품 정보 표까지 구매 판단에 필요한 정보를 순서대로 담았습니다.",
+   "strategy": "신맛이 강한 제품이라 '왜 신맛이 나는지'를 먼저 설명하고, 품질 보증과 후기로 신뢰를 쌓은 뒤 FAQ에서 보관·섭취 관련 의문을 정리했습니다. 빵에 발라 먹는 장면은 움직이는 컷으로 넣어 사용법을 짧게 보여 줍니다.",
+   "concept": "귤빛을 살린 밝은 톤의 신뢰형 상세페이지",
+   "scope": [
+    "상세페이지 기획·카피 정리",
+    "제품 라인업·후기 배치",
+    "움직이는 컷(GIF) 제작",
+    "제품 정보 표 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-02",
+   "title": "접이식 디딤대 · 이브 폴딩 선반 상세페이지",
+   "subtitle": "두 상품을 한 페이지에 담은 18컷 상세페이지",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "접이식 디딤대와 이브 원터치 폴딩 선반을 한 페이지에 담아, 위에서 아래로 한 번에 읽히게 만든 상세페이지.",
+   "image": "/api/media/f9638d2b47f8698e03cef0771ba923cc.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-02-m1",
+     "type": "image",
+     "url": "/api/media/3f0eb01b739b41ad812cc7bd8d580236.gif",
+     "name": "1 / 18",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-02-m2",
+     "type": "image",
+     "url": "/api/media/b482c0414d480e1c2a673d5163b354fb.jpg",
+     "name": "2 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m3",
+     "type": "image",
+     "url": "/api/media/cc3f1a00d1a5147b0d6a5ca751f8fc46.gif",
+     "name": "3 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m4",
+     "type": "image",
+     "url": "/api/media/d4816505959ed51f2fb91efc584fcfad.gif",
+     "name": "4 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m5",
+     "type": "image",
+     "url": "/api/media/019256d8d28e71b85c5aeafacb454f30.gif",
+     "name": "5 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m6",
+     "type": "image",
+     "url": "/api/media/0a54bbe89956d6497265083586e58267.jpg",
+     "name": "6 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m7",
+     "type": "image",
+     "url": "/api/media/913063d16708f09ae9b23b56e1cd6341.gif",
+     "name": "7 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m8",
+     "type": "image",
+     "url": "/api/media/9c43841905c56b54c31862f4560aa08e.gif",
+     "name": "8 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m9",
+     "type": "image",
+     "url": "/api/media/9e05362dbc83af45c33041b3efbce1a8.jpg",
+     "name": "9 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m10",
+     "type": "image",
+     "url": "/api/media/d3b9f7f12cb981e3ff6d3fe78a2aab55.jpg",
+     "name": "10 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m11",
+     "type": "image",
+     "url": "/api/media/e3681f26c507bb0d7193eafa36c3529f.gif",
+     "name": "11 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m12",
+     "type": "image",
+     "url": "/api/media/c89ce3c6b9b2a4583a97d5cf172647a7.jpg",
+     "name": "12 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m13",
+     "type": "image",
+     "url": "/api/media/1e07ee726399e5a95f37a6fc2e45d92d.webp",
+     "name": "13 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m14",
+     "type": "image",
+     "url": "/api/media/b95a32aaecedb141386360748238fb4b.jpg",
+     "name": "14 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m15",
+     "type": "image",
+     "url": "/api/media/feedac75790a241b6ce226e7be6cec71.webp",
+     "name": "15 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m16",
+     "type": "image",
+     "url": "/api/media/fa271387b1de7ff0126fe7ffe53feea4.jpg",
+     "name": "16 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m17",
+     "type": "image",
+     "url": "/api/media/8b6f4fabead431b3ae8081b291cdfd1d.gif",
+     "name": "17 / 18",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-02-m18",
+     "type": "image",
+     "url": "/api/media/444d0d3490a74ddae3abe94ef98b8666.jpg",
+     "name": "18 / 18",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "수납선반",
+    "디딤대",
+    "리뷰지표"
+   ],
+   "overview": "접이식 디딤대와 이브 원터치 폴딩 선반을 한 페이지에 담은 상세페이지입니다. 18장의 이미지를 순서대로 이어 붙여 스크롤만으로 두 상품을 모두 볼 수 있게 했습니다.",
+   "strategy": "앞부분은 \"1위를 할 수밖에 없는 이유\"라는 후킹 카피와 만족도 4.74/5, 누적 127,000건 같은 실제 리뷰 지표로 시작했습니다. 뒷부분은 설치 장면과 이브 시리즈 색상 옵션표로 정리하고, 움직이는 컷을 넣어 사용 장면을 짧게 보여 줍니다.",
+   "concept": "숫자로 먼저 설득하고, 설치 장면으로 마무리하는 구성",
+   "scope": [
+    "상세페이지 기획·카피",
+    "제품 컷 리터칭",
+    "색상 옵션표 디자인",
+    "움직이는 컷 8종 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Premiere Pro"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-04",
+   "title": "아치형 오픈 수납장 상세페이지",
+   "subtitle": "아치 도어를 연 화이트 수납장",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "아치 형태 도어를 연 화이트 수납장을 책장 겸 수납장으로 제안한 상세페이지.",
+   "image": "/api/media/bab71b02c5ea50355624343a7bacdd41.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-04-m1",
+     "type": "image",
+     "url": "/api/media/8d178a3fcd9594fc36906c967e4bddc7.webp",
+     "name": "1 / 6",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-04-m2",
+     "type": "image",
+     "url": "/api/media/e4a19bca07298a99b2e4d44da3ed6945.jpg",
+     "name": "2 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-04-m3",
+     "type": "image",
+     "url": "/api/media/4a0a6140e0429453a446af263fbb0ef7.gif",
+     "name": "3 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-04-m4",
+     "type": "image",
+     "url": "/api/media/521148bd839ce258b11b800c2e32c8f9.jpg",
+     "name": "4 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-04-m5",
+     "type": "image",
+     "url": "/api/media/7c64f2be9845fc194c713d15b4cc45ff.gif",
+     "name": "5 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-04-m6",
+     "type": "image",
+     "url": "/api/media/d4eb35a76d7d5f0c04a0a487bcf53559.jpg",
+     "name": "6 / 6",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "수납장",
+    "아치",
+    "화이트"
+   ],
+   "overview": "아치형 오픈 도어가 특징인 화이트 수납장 상세페이지입니다. 수납장 단품이 아니라 책과 오브제를 함께 둔 공간 컷으로 보여 주며, 집 안에서 어떻게 쓰이는지를 먼저 상상하게 했습니다.",
+   "strategy": "여백이 많은 화이트 톤을 살려 컷마다 여백을 충분히 두었고, 도어 형태와 내부 수납 구조를 차례로 클로즈업했습니다. 정지 컷과 짧은 움직이는 컷을 섞어 지루하지 않게 이어 갑니다.",
+   "concept": "여백을 살린 미니멀 스타일링",
+   "scope": [
+    "상세페이지 기획·구성",
+    "공간 연출 컷 리터칭",
+    "구조 설명 컷 디자인",
+    "움직이는 컷 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-05",
+   "title": "다이닝 테이블 3종 세트 상세페이지",
+   "subtitle": "화이트 테이블과 체어 조합을 정리한 다이닝 세트",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "화이트 다이닝 테이블과 그레이·화이트 체어 조합을 12컷으로 풀어낸 상세페이지.",
+   "image": "/api/media/0724c78cbcb2684cafe6b2c12c1491d6.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-05-m1",
+     "type": "image",
+     "url": "/api/media/641410173d8c88f57decbcc238b4d14f.jpg",
+     "name": "1 / 12",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-05-m2",
+     "type": "image",
+     "url": "/api/media/25fc883325f20471d59a4434051b6ee4.webp",
+     "name": "2 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m3",
+     "type": "image",
+     "url": "/api/media/e1e5ec884d9f2d13c222f3deb375a313.webp",
+     "name": "3 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m4",
+     "type": "image",
+     "url": "/api/media/897835cecd9c7c008fa4d8db567420fc.jpg",
+     "name": "4 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m5",
+     "type": "image",
+     "url": "/api/media/852916044062016ca5d84ebe66e7f862.webp",
+     "name": "5 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m6",
+     "type": "image",
+     "url": "/api/media/3372717b0dee300d6447790f2d8934e8.webp",
+     "name": "6 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m7",
+     "type": "image",
+     "url": "/api/media/9ae785274d4c478825a0402e604b4a51.webp",
+     "name": "7 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m8",
+     "type": "image",
+     "url": "/api/media/03dc403e36f6dda0c26a3380be43c56f.jpg",
+     "name": "8 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m9",
+     "type": "image",
+     "url": "/api/media/13a44a9a0e029cf4644b11069cc91df7.gif",
+     "name": "9 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m10",
+     "type": "image",
+     "url": "/api/media/88c4e6d4599450fe8a48063c7c2ee049.jpg",
+     "name": "10 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m11",
+     "type": "image",
+     "url": "/api/media/19decc882a963acd4f1b4ffd76fc7ec4.webp",
+     "name": "11 / 12",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-05-m12",
+     "type": "image",
+     "url": "/api/media/59139e1439eab808f8310e6284abdd7e.jpg",
+     "name": "12 / 12",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "다이닝",
+    "식탁",
+    "세트"
+   ],
+   "overview": "화이트 다이닝 테이블과 그레이·화이트 체어를 세트로 제안하는 상세페이지입니다. 컷을 가장 잘게 나눈 작업으로, 12장을 이어 붙여 식탁 주변의 분위기를 천천히 보여 줍니다.",
+   "strategy": "테이블 상판·다리 마감 같은 디테일을 짧은 컷으로 끊어 보여 주고, 세트 구성과 사이즈는 마지막에 표로 정리했습니다. 움직이는 컷으로 체어 배치를 바꾸는 장면을 넣었습니다.",
+   "concept": "공간 전체를 보여 주는 다이닝 스타일링",
+   "scope": [
+    "상세페이지 기획·구성",
+    "12컷 이미지 편집",
+    "세트 구성·사이즈 표 디자인",
+    "움직이는 컷 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-06",
+   "title": "핸드메이드 양복걸이 2종 상세페이지",
+   "subtitle": "벽돌벽 배경에 재킷을 걸어 연출한 소품가구",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "원목 핸드메이드 양복걸이 2종을 클래식한 연출 컷으로 소개한 상세페이지.",
+   "image": "/api/media/329207b30bb2aa1732dcf944808b22e1.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-06-m1",
+     "type": "image",
+     "url": "/api/media/95d3ec8cdc47681fb88a58d1844cd52f.jpg",
+     "name": "1 / 6",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-06-m2",
+     "type": "image",
+     "url": "/api/media/e84756d6c725647da63a788631c7f967.jpg",
+     "name": "2 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-06-m3",
+     "type": "image",
+     "url": "/api/media/d0cf4d873f4dc2f6bd4b084980650ac8.jpg",
+     "name": "3 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-06-m4",
+     "type": "image",
+     "url": "/api/media/b360fd8cad231dd85c50a83396c8a96f.gif",
+     "name": "4 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-06-m5",
+     "type": "image",
+     "url": "/api/media/485a992d1a122d6b3173ba2ef019ccb5.jpg",
+     "name": "5 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-06-m6",
+     "type": "image",
+     "url": "/api/media/c1a57527f884fa56d51fcf696c3fcbe0.jpg",
+     "name": "6 / 6",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "양복걸이",
+    "원목",
+    "소품가구"
+   ],
+   "overview": "원목으로 만든 핸드메이드 양복걸이 2종의 상세페이지입니다. 소품가구라 크기 비교가 어려운 점을 고려해, 재킷과 넥타이를 실제로 걸어 둔 컷으로 쓰임새를 바로 보여 주었습니다.",
+   "strategy": "벽돌벽과 조명을 배경으로 클래식한 분위기를 만들고, 높이와 걸이 구조는 도면형 컷으로 따로 정리했습니다. 회전하는 움직이는 컷으로 형태를 입체적으로 보여 줍니다.",
+   "concept": "클래식한 남성복 공간을 빌린 연출",
+   "scope": [
+    "상세페이지 기획·구성",
+    "연출 컷 리터칭",
+    "치수·구조 안내 디자인",
+    "움직이는 컷 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-07",
+   "title": "CLAY 860 원목 침실가구 상세페이지",
+   "subtitle": "서랍장과 협탁을 공간별로 보여 준 원목 시리즈",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "CLAY",
+   "year": "2025",
+   "summary": "CLAY 860 시리즈의 원목 서랍장·협탁을 침실과 거실 공간별로 소개한 상세페이지.",
+   "image": "/api/media/ddad032c7e25b8b3654194b97ab062f2.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-07-m1",
+     "type": "image",
+     "url": "/api/media/f4fa5a4ba434bac151cf8d220efa1394.gif",
+     "name": "1 / 4",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-07-m2",
+     "type": "image",
+     "url": "/api/media/fa5d5c2c7306e5ead497d54748c4669b.jpg",
+     "name": "2 / 4",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-07-m3",
+     "type": "image",
+     "url": "/api/media/7e3ca860645a12f18c9b82898745a379.jpg",
+     "name": "3 / 4",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-07-m4",
+     "type": "image",
+     "url": "/api/media/56021e8c84dce72f07336083fffb3267.jpg",
+     "name": "4 / 4",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "원목",
+    "침실가구",
+    "CLAY"
+   ],
+   "overview": "CLAY 860 시리즈의 원목 침실가구 상세페이지입니다. 리뷰 배너로 시작해 서랍장과 협탁을 침실·거실 등 실제 공간에 놓인 모습으로 보여 주고, 마지막에 소재와 마감 설명을 붙였습니다.",
+   "strategy": "원목 결을 살린 근접 컷을 크게 배치하고, 공간 컷 사이에 소재 설명을 끼워 읽는 흐름을 끊지 않았습니다. 리뷰 배너는 움직이는 컷으로 만들어 눈에 띄게 했습니다.",
+   "concept": "원목 결을 살린 차분한 침실 스타일링",
+   "scope": [
+    "상세페이지 기획·구성",
+    "공간별 연출 컷 정리",
+    "소재·마감 설명 디자인",
+    "리뷰 배너 모션 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Premiere Pro"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-09",
+   "title": "프렌치 스타일 침대 상세페이지",
+   "subtitle": "샹들리에와 몰딩으로 만든 프렌치 침실",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "퀼팅 헤드보드와 금장 라인이 특징인 프렌치 스타일 침대 상세페이지.",
+   "image": "/api/media/ef5c7efa9923f0a7f552a29337a25976.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-09-m1",
+     "type": "image",
+     "url": "/api/media/36a7855593322ffd7ea6613635529f4d.jpg",
+     "name": "1 / 2",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-09-m2",
+     "type": "image",
+     "url": "/api/media/a9dfadf96b68def952bc76491f158835.jpg",
+     "name": "2 / 2",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "침대",
+    "프렌치",
+    "침실"
+   ],
+   "overview": "프렌치 스타일 침대 상세페이지입니다. 샹들리에와 몰딩이 있는 침실을 배경으로, 헤드보드 퀼팅과 금장 라인을 차례로 클로즈업해 마감의 차이를 보여 줍니다.",
+   "strategy": "전체 공간 컷으로 분위기를 먼저 잡고, 헤드보드·다리·패브릭 순서로 디테일을 좁혀 갔습니다. 조명을 낮춘 컷과 밝은 컷을 번갈아 배치해 톤의 차이를 살렸습니다.",
+   "concept": "프렌치 무드의 로맨틱한 침실 연출",
+   "scope": [
+    "상세페이지 기획·구성",
+    "공간 연출 컷 리터칭",
+    "디테일 컷 편집"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-10",
+   "title": "핑크 화장대 상세페이지",
+   "subtitle": "곡선 다리와 서랍으로 구성한 핑크 화장대",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "핑크 곡선 다리 화장대와 블랙 철제 침대를 함께 연출한 4컷 상세페이지.",
+   "image": "/api/media/b5d3b6bf23828a3295bc1516bc0f3043.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-10-m1",
+     "type": "image",
+     "url": "/api/media/c23410e076a62d53e418806640e7549b.jpg",
+     "name": "1 / 4",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-10-m2",
+     "type": "image",
+     "url": "/api/media/a0a5292eacbf1c0ce4f05acc25473a48.webp",
+     "name": "2 / 4",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-10-m3",
+     "type": "image",
+     "url": "/api/media/1fc0495dcacbfed65871a5c0272a94d9.jpg",
+     "name": "3 / 4",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-10-m4",
+     "type": "image",
+     "url": "/api/media/0326beee99612524189c897cf7b2923d.jpg",
+     "name": "4 / 4",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "화장대",
+    "핑크",
+    "침실"
+   ],
+   "overview": "핑크 화장대 상세페이지입니다. 곡선 다리와 서랍 구조가 특징이라, 화장대만 떼어 보여 주기보다 침실 전체 연출 컷으로 분위기를 먼저 전달했습니다.",
+   "strategy": "핑크와 블랙의 대비를 살려 컷마다 색이 겹치지 않게 배치했고, 서랍 내부 수납 예시를 움직이는 컷으로 보여 주었습니다.",
+   "concept": "핑크와 블랙의 대비를 살린 침실 연출",
+   "scope": [
+    "상세페이지 기획·구성",
+    "연출 컷 리터칭",
+    "수납 예시 모션 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Premiere Pro"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-11",
+   "title": "화이트 다이닝 세트 상세페이지",
+   "subtitle": "헤링본 마루 위 화이트 다이닝 세트",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "화이트 다이닝 테이블과 체어 세트를 헤링본 마루·드레스룸 배경으로 담은 상세페이지.",
+   "image": "/api/media/c705f9e7dcc202190d8b540ff7b0f0d8.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-11-m1",
+     "type": "image",
+     "url": "/api/media/64cfa1147c0ce247a0c7dd7705a47f78.jpg",
+     "name": "1 / 3",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-11-m2",
+     "type": "image",
+     "url": "/api/media/48fb29292f6fbc935033533b66b9c641.jpg",
+     "name": "2 / 3",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-11-m3",
+     "type": "image",
+     "url": "/api/media/af4d3c2c31a17062ee1e84beceedfc8c.jpg",
+     "name": "3 / 3",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "다이닝",
+    "화이트",
+    "세트"
+   ],
+   "overview": "화이트 다이닝 세트 상세페이지입니다. 헤링본 마루와 화이트 드레스룸을 배경으로, 같은 공간 안에서 테이블과 체어가 어떻게 어울리는지 보여 주는 데 초점을 두었습니다.",
+   "strategy": "공간 컷을 크게 쓰고 소재 설명은 짧게 끊어 배치했습니다. 상판 마감과 다리 형태를 확대한 컷을 넣어 마감 품질을 확인할 수 있게 했습니다.",
+   "concept": "화이트 톤으로 통일한 다이닝 공간",
+   "scope": [
+    "상세페이지 기획·구성",
+    "공간 연출 컷 리터칭",
+    "소재 설명 컷 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-12",
+   "title": "라탄 도어 원형 수납장 상세페이지",
+   "subtitle": "원형 라탄 도어를 단 화이트 수납장",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "원형 라탄 도어가 달린 화이트 수납장을 7컷으로 소개한 상세페이지.",
+   "image": "/api/media/a196bd480b52c9107dca5f1ee79faa6b.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-12-m1",
+     "type": "image",
+     "url": "/api/media/82f51e2d0c541fa9c67a291f4852bc62.jpg",
+     "name": "1 / 7",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-12-m2",
+     "type": "image",
+     "url": "/api/media/44216bf765e3df2d9b8d85a4af206746.gif",
+     "name": "2 / 7",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-12-m3",
+     "type": "image",
+     "url": "/api/media/0a2fed020d0fe3e38af5dd67ef3c8bda.jpg",
+     "name": "3 / 7",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-12-m4",
+     "type": "image",
+     "url": "/api/media/5bd6c94901e1bcf1bf69f62ef6ad72f1.webp",
+     "name": "4 / 7",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-12-m5",
+     "type": "image",
+     "url": "/api/media/75cc1432b13074a82ad247e0f9ff37d2.jpg",
+     "name": "5 / 7",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-12-m6",
+     "type": "image",
+     "url": "/api/media/b94cde950f1fac3122afd55905b71e82.jpg",
+     "name": "6 / 7",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-12-m7",
+     "type": "image",
+     "url": "/api/media/af4d3c2c31a17062ee1e84beceedfc8c.jpg",
+     "name": "7 / 7",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "수납장",
+    "라탄",
+    "화이트"
+   ],
+   "overview": "원형 라탄 도어 수납장 상세페이지입니다. 도어 형태가 이 제품의 핵심이라, 정면·측면·내부 순서로 각도를 바꿔 가며 보여 주었습니다.",
+   "strategy": "라탄 짜임의 질감이 잘 보이도록 근접 컷을 넣고, 수납 예시를 움직이는 컷으로 보여 주었습니다. 하단에는 원목 소재 설명을 따로 배치했습니다.",
+   "concept": "라탄 질감을 살린 내추럴 스타일링",
+   "scope": [
+    "상세페이지 기획·구성",
+    "도어·내부 컷 편집",
+    "수납 예시 모션 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Premiere Pro"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-13",
+   "title": "라탄 2도어 수납장 상세페이지",
+   "subtitle": "타원형 라탄 2도어 수납장",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "타원형 라탄 2도어가 달린 화이트 수납장을 6컷으로 정리한 상세페이지.",
+   "image": "/api/media/cf7aa035d0bef9c8f4c1188045f662d3.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-13-m1",
+     "type": "image",
+     "url": "/api/media/dd82441ee6f97fb176ce38cab1e86db3.jpg",
+     "name": "1 / 6",
+     "isCover": true
+    },
+    {
+     "id": "cl-detail-13-m2",
+     "type": "image",
+     "url": "/api/media/968bb4e02ca8862b5a6dd3470e33e7fa.webp",
+     "name": "2 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-13-m3",
+     "type": "image",
+     "url": "/api/media/9454ec82b5839fcf05d6f0e17d8ff701.jpg",
+     "name": "3 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-13-m4",
+     "type": "image",
+     "url": "/api/media/7109be9b1141ed7112d0d5793c3397e1.jpg",
+     "name": "4 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-13-m5",
+     "type": "image",
+     "url": "/api/media/30a05ad9d0073a1954ef008c42625c6b.jpg",
+     "name": "5 / 6",
+     "isCover": false
+    },
+    {
+     "id": "cl-detail-13-m6",
+     "type": "image",
+     "url": "/api/media/af4d3c2c31a17062ee1e84beceedfc8c.jpg",
+     "name": "6 / 6",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "상세페이지",
+    "수납장",
+    "라탄",
+    "2도어"
+   ],
+   "overview": "타원형 라탄 2도어 수납장 상세페이지입니다. 도어 두 짝이 여는 방식과 내부 수납 구조를 순서대로 설명해, 사진만으로는 알기 어려운 부분을 채워 넣었습니다.",
+   "strategy": "도어를 닫은 컷과 연 컷을 나란히 두어 개폐 방식을 한눈에 이해하게 했고, 수납 예시는 움직이는 컷으로 처리했습니다.",
+   "concept": "개폐 방식까지 보여 주는 구조 중심 상세페이지",
+   "scope": [
+    "상세페이지 기획·구성",
+    "도어 개폐 컷 편집",
+    "수납 구조 안내 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-detail-14",
+   "title": "MOAMO 아동 데님 룩북",
+   "subtitle": "데님 재킷과 미니스커트를 담은 아동복 룩북",
+   "category": "web",
+   "categoryLabel": "01. WEB DESIGN",
+   "client": "MOAMO",
+   "year": "2021",
+   "summary": "아동 데님 재킷과 데님 미니스커트를 컬러 배경과 라커 소품으로 연출한 룩북 이미지.",
+   "image": "/api/media/e58a64a7f8882c9c04346a0e22ea6506.jpg",
+   "gallery": [
+    {
+     "id": "cl-detail-14-m1",
+     "type": "image",
+     "url": "/api/media/bbaf010b5c37364dd02d723fae2586f3.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "룩북",
+    "아동복",
+    "데님",
+    "MOAMO"
+   ],
+   "overview": "MOAMO의 아동 데님 재킷·미니스커트 룩북입니다. 노란 라커와 컬러 배경을 세트처럼 꾸며, 옷의 색과 배경이 서로 튀지 않게 맞췄습니다.",
+   "strategy": "한 장의 긴 이미지 안에서 전신 컷과 디테일 컷을 번갈아 배치했습니다. 데님의 워싱과 스티치가 보이도록 근접 컷을 넣고, 하단에 착용 정보를 정리했습니다.",
+   "concept": "컬러 배경을 활용한 키즈 룩북",
+   "scope": [
+    "룩북 이미지 기획·연출",
+    "촬영 컷 편집·리터칭",
+    "룩북 레이아웃 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-06",
+   "title": "9월 가구대축제 시즌 프로모션",
+   "subtitle": "롯데아울렛과 함께한 9월 가구대축제 페이지",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬 × 롯데아울렛",
+   "year": "2024",
+   "summary": "Sale·Review·Gift 세 가지로 구성한 9월 가구대축제 시즌 프로모션 페이지.",
+   "image": "/api/media/19a91a5fb624abad1ec728fb0212a154.gif",
+   "gallery": [
+    {
+     "id": "cl-event-06-m1",
+     "type": "image",
+     "url": "/api/media/fbad9a69d7ed07c9a8386d2b57207479.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "시즌프로모션",
+    "가구대축제",
+    "롯데아울렛",
+    "키비주얼"
+   ],
+   "overview": "유캐슬과 롯데아울렛이 함께 진행한 9월 가구대축제 프로모션 페이지입니다. 세일, 리뷰 이벤트, 사은품을 세 덩어리로 나눠 긴 페이지에서도 길을 잃지 않게 했습니다.",
+   "strategy": "상단에 시즌 키비주얼을 크게 두고, 배달의민족 상품권 리뷰 이벤트 → 매장(쇼룸) 안내 → BEST 3 → MD PICK 3 순서로 구매까지 이어지게 구성했습니다. 같은 템플릿을 시즌 컬러만 바꿔 3·5·7월에도 이어서 사용했습니다.",
+   "concept": "시즌마다 재사용하는 프로모션 템플릿",
+   "scope": [
+    "시즌 프로모션 페이지 기획·디자인",
+    "키비주얼 아트워크",
+    "BEST·MD PICK 상품 정리",
+    "매장 안내 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": true
+  },
+  {
+   "id": "cl-event-25",
+   "title": "CN shop 두근두근 화이트데이",
+   "subtitle": "카툰네트워크 캐릭터로 만든 화이트데이 배너",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "CN shop",
+   "year": "2020",
+   "summary": "아기상어 등 카툰네트워크 캐릭터를 활용해 초콜릿 증정 이벤트를 알린 화이트데이 배너.",
+   "image": "/api/media/e6c0b55855fe8b05f0141b5ed3107ed4.gif",
+   "gallery": [
+    {
+     "id": "cl-event-25-m1",
+     "type": "image",
+     "url": "/api/media/c0145e5154607191aa7838c1bc0306a2.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "CN shop",
+    "화이트데이",
+    "캐릭터",
+    "이벤트"
+   ],
+   "overview": "카툰네트워크샵(CN shop)의 화이트데이 이벤트 배너입니다. 캐릭터 상품을 파는 쇼핑몰이라, 캐릭터를 전면에 내세워 시선을 잡았습니다.",
+   "strategy": "핑크와 하늘색을 나눠 배경을 만들고 캐릭터를 크게 배치했습니다. \"100% 증정\" 같은 혜택 문구는 말풍선에 담아 캐릭터가 말하는 것처럼 보이게 했습니다.",
+   "concept": "캐릭터가 말하는 이벤트 배너",
+   "scope": [
+    "이벤트 배너 디자인",
+    "캐릭터 배치·합성",
+    "혜택 카피 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": true
+  },
+  {
+   "id": "cl-event-02",
+   "title": "포토리뷰 이벤트 팝업",
+   "subtitle": "스타벅스 기프티콘 증정 포토리뷰 팝업",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "리나플란 & 디아브",
+   "year": "2025",
+   "summary": "다이브 소파 구매 후 포토리뷰를 남기면 스타벅스 기프티콘을 주는 이벤트 팝업.",
+   "image": "/api/media/7223e2cff0136933a1c3608c18743fbd.gif",
+   "gallery": [
+    {
+     "id": "cl-event-02-m1",
+     "type": "image",
+     "url": "/api/media/94c4349ab8c8b85e5a1f4e819180a365.gif",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "포토리뷰",
+    "이벤트팝업",
+    "기프티콘"
+   ],
+   "overview": "다이브 소파 구매 고객에게 포토리뷰 작성 혜택을 안내하는 팝업 이미지입니다. 팝업 크기 안에서 혜택과 참여 방법이 한 번에 보이도록 구성했습니다.",
+   "strategy": "혜택 문구를 가장 크게 두고, 실제 후기 화면을 작게 겹쳐 신뢰를 보탰습니다. 참여 조건은 하단에 짧게 정리해 스크롤 없이 읽히게 했습니다.",
+   "concept": "한 화면에서 끝나는 팝업형 이벤트 안내",
+   "scope": [
+    "이벤트 팝업 디자인",
+    "혜택·참여 방법 카피 정리",
+    "움직이는 컷(GIF) 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-01",
+   "title": "인테리어 소파 실제 리뷰 페이지",
+   "subtitle": "포토리뷰 4건을 모아 만든 가죽소파 리뷰 페이지",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "리나플란 & 디아브",
+   "year": "2023",
+   "summary": "가성비·편리함·포근함·세탁 편의성 키워드로 실제 구매 후기를 정리한 리뷰 이벤트 페이지.",
+   "image": "/api/media/59c5944cb9fc3486b5f204627a99a313.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-01-m1",
+     "type": "image",
+     "url": "/api/media/c22f18114e97abbb990b522e4cdeba45.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "리뷰이벤트",
+    "가죽소파",
+    "포토리뷰"
+   ],
+   "overview": "리나플란&디아브 가죽소파의 실제 구매 리뷰를 모은 이벤트 페이지입니다. 매장 공간, 세탁 편의성, 제작 후기, 가죽 인테리어까지 네 가지 후기를 한 장에 담았습니다.",
+   "strategy": "리뷰마다 키워드를 하나씩 붙여 어떤 점이 좋았는지 먼저 읽히게 했고, 실제 후기 사진을 크게 배치해 광고 문구보다 사진이 설득하도록 만들었습니다.",
+   "concept": "실사용 후기 중심의 신뢰형 리뷰 페이지",
+   "scope": [
+    "리뷰 콘텐츠 정리",
+    "리뷰 페이지 레이아웃 디자인",
+    "키워드 배지 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-03",
+   "title": "식기건조대 판매 이미지 세트",
+   "subtitle": "네이버쇼핑 최저가를 강조한 판매 이미지 10종",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유씨엠",
+   "year": "2023",
+   "summary": "유씨엠 식기건조대를 네이버쇼핑 최저가와 누적 판매·리뷰 지표로 소개한 판매 이미지 세트.",
+   "image": "/api/media/b6d88d8fb2a821f0ead736e16aef4326.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-03-m1",
+     "type": "image",
+     "url": "/api/media/97530e067b88b84f86ba41b3481f5213.gif",
+     "name": "1 / 10",
+     "isCover": true
+    },
+    {
+     "id": "cl-event-03-m2",
+     "type": "image",
+     "url": "/api/media/216c846e704bd5ef0038f3e5c450c59d.jpg",
+     "name": "2 / 10",
+     "isCover": false
+    },
+    {
+     "id": "cl-event-03-m3",
+     "type": "image",
+     "url": "/api/media/cf0d60d38c75a7477e2f930d5c20e4b6.gif",
+     "name": "3 / 10",
+     "isCover": false
+    },
+    {
+     "id": "cl-event-03-m4",
+     "type": "image",
+     "url": "/api/media/4ed0659a6fcb9ccbc4b5dfc30e1424de.jpg",
+     "name": "4 / 10",
+     "isCover": false
+    },
+    {
+     "id": "cl-event-03-m5",
+     "type": "image",
+     "url": "/api/media/63ceabbdc20f396f0e36ed91ec08a748.gif",
+     "name": "5 / 10",
+     "isCover": false
+    },
+    {
+     "id": "cl-event-03-m6",
+     "type": "image",
+     "url": "/api/media/10352f17cde7572501da4bec5f879781.jpg",
+     "name": "6 / 10",
+     "isCover": false
+    },
+    {
+     "id": "cl-event-03-m7",
+     "type": "image",
+     "url": "/api/media/995382f4c9ac89d332de4ff829c3be42.jpg",
+     "name": "7 / 10",
+     "isCover": false
+    },
+    {
+     "id": "cl-event-03-m8",
+     "type": "image",
+     "url": "/api/media/91f0254e1c6b0bdd465fe0b1d4a4341c.jpg",
+     "name": "8 / 10",
+     "isCover": false
+    },
+    {
+     "id": "cl-event-03-m9",
+     "type": "image",
+     "url": "/api/media/1ac5b5b2e9069cfd8098e19b66025a4b.gif",
+     "name": "9 / 10",
+     "isCover": false
+    },
+    {
+     "id": "cl-event-03-m10",
+     "type": "image",
+     "url": "/api/media/1c476067207f3489a397c7335767feea.jpg",
+     "name": "10 / 10",
+     "isCover": false
+    }
+   ],
+   "tags": [
+    "판매이미지",
+    "네이버쇼핑",
+    "최저가",
+    "식기건조대"
+   ],
+   "overview": "유씨엠 식기건조대(베니제 시리즈)의 판매용 이미지 세트입니다. \"왜 배너를 선택할까요?\"라는 질문으로 시작해, 최저가·누적판매·리뷰 평점·포인트 적립 순서로 구매 이유를 쌓아 올렸습니다.",
+   "strategy": "가격과 판매량, 리뷰 수 같은 숫자를 큰 글자로 먼저 보여 주고, 조립이 필요 없는 구조를 움직이는 컷으로 확인시켰습니다. 각 이미지는 쇼핑몰 상세 영역에 순서대로 올릴 수 있게 나눴습니다.",
+   "concept": "숫자로 설득하는 이커머스 판매 이미지",
+   "scope": [
+    "판매 이미지 10종 디자인",
+    "가격·리뷰 지표 시각화",
+    "제품 컷 리터칭",
+    "움직이는 컷 제작"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Premiere Pro"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-04",
+   "title": "쿠팡 포토리뷰 이벤트 — 피에르 골드체어",
+   "subtitle": "리뷰 작성 시 최대 2만원 상당 증정",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "피에르 골드체어 리뷰 작성 고객에게 스타벅스·포토리뷰·영양상담 기프티콘을 주는 이벤트 배너.",
+   "image": "/api/media/8e268f2304effcd299ba1d6606ab927c.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-04-m1",
+     "type": "image",
+     "url": "/api/media/c9335c5eb3d84309cc84b3b3d112ad5d.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "쿠팡",
+    "포토리뷰",
+    "기프티콘",
+    "배너"
+   ],
+   "overview": "쿠팡에서 판매하는 피에르 골드체어의 포토리뷰 이벤트 배너입니다. 혜택 세 가지를 카드처럼 나란히 두어 한눈에 비교할 수 있게 했습니다.",
+   "strategy": "체어 5색을 상단에 배열해 상품을 먼저 각인시키고, 혜택 카드와 참여 조건을 아래에 정리했습니다. 쿠팡 안에서만 진행된다는 점을 제목에 넣어 채널을 분명히 했습니다.",
+   "concept": "혜택을 카드로 나눈 리뷰 이벤트 배너",
+   "scope": [
+    "이벤트 배너 디자인",
+    "혜택 카드 3종 디자인",
+    "제품 컬러 컷 편집"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-05",
+   "title": "패브릭 소파 포토리뷰 이벤트 배너",
+   "subtitle": "리뷰 작성 시 치킨 기프티콘 증정",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "패브릭 소파 구매 고객의 포토리뷰 작성 방법과 치킨 기프티콘 혜택을 담은 가로 배너.",
+   "image": "/api/media/8163a3dcb35706e00af76df86b09d39c.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-05-m1",
+     "type": "image",
+     "url": "/api/media/8e5c22ecc361543a7a6cf07734b330cb.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "쿠팡",
+    "포토리뷰",
+    "치킨",
+    "배너"
+   ],
+   "overview": "패브릭 소파 포토리뷰 이벤트를 알리는 가로형 배너입니다. 상품 컷과 리뷰 작성 안내를 좌우로 나눠, 배너를 본 뒤 바로 참여할 수 있게 했습니다.",
+   "strategy": "파란 배경에 상품 컷을 띄워 시선을 잡고, 오른쪽에 리뷰 작성 3단계를 넣었습니다. 혜택은 한 줄로 짧게 적어 멀리서도 읽히게 했습니다.",
+   "concept": "상품과 참여 방법을 좌우로 나눈 배너",
+   "scope": [
+    "이벤트 배너 디자인",
+    "참여 방법 안내 디자인",
+    "제품 컷 편집"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-07",
+   "title": "터져라 썸머혜택 BOMB! 프로모션",
+   "subtitle": "7·8월 여름 시즌 프로모션 페이지",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "100% 당첨 이벤트와 배달의민족·메가커피 리뷰 이벤트를 담은 여름 시즌 페이지.",
+   "image": "/api/media/134a2d29cf8bc77751dbe364f537f5a0.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-07-m1",
+     "type": "image",
+     "url": "/api/media/bcfbd428ae8889dfc4b7b3262a9aff1a.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "시즌프로모션",
+    "여름",
+    "배달의민족",
+    "메가커피"
+   ],
+   "overview": "7~8월 여름 시즌 프로모션 페이지입니다. 3월·5월 페이지와 같은 템플릿을 쓰되, 여름에 맞춰 시원한 색과 물방울 그래픽으로 분위기를 바꿨습니다.",
+   "strategy": "당첨 이벤트를 먼저 보여 주고, 리뷰 이벤트와 매장 안내, BEST 3, MD PICK 3 순서로 이어집니다. 시즌마다 같은 구조를 유지해 고객이 매번 같은 자리에서 혜택을 찾게 했습니다.",
+   "concept": "템플릿을 계절 컬러로 갈아 끼운 시리즈물",
+   "scope": [
+    "시즌 프로모션 페이지 디자인",
+    "시즌 키비주얼 제작",
+    "이벤트 안내 섹션 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-08",
+   "title": "5월 가정의 달 프로모션 — 마음을 전하세요",
+   "subtitle": "가정의 달 시즌 프로모션 페이지",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "배달의민족 상품권과 메가커피 기프티콘 이벤트로 구성한 5월 가정의 달 페이지.",
+   "image": "/api/media/295248b4ce62b1a237d45af397596b69.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-08-m1",
+     "type": "image",
+     "url": "/api/media/9fb80dd55c09741455c06507c0e40a38.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "시즌프로모션",
+    "가정의달",
+    "5월",
+    "선물"
+   ],
+   "overview": "5월 가정의 달 시즌 프로모션 페이지입니다. 선물을 고르는 고객이 많은 시기라, 이벤트 두 가지를 앞세우고 선물하기 좋은 상품을 뒤에 배치했습니다.",
+   "strategy": "연한 핑크와 꽃 그래픽으로 시즌 무드를 만들고, EVENT 1·2를 큰 카드로 나눠 배치했습니다. 하단은 매장 안내와 BEST 3, MD PICK 3으로 마무리했습니다.",
+   "concept": "선물하는 마음을 담은 봄 시즌 디자인",
+   "scope": [
+    "시즌 프로모션 페이지 디자인",
+    "시즌 키비주얼 제작",
+    "이벤트 카드 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-09",
+   "title": "설레는 봄맞이 기획전 (3월)",
+   "subtitle": "3월 봄맞이 시즌 기획전 페이지",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "100% 당첨 이벤트 2종과 BEST 3, MD PICK 3으로 구성한 3월 봄 기획전.",
+   "image": "/api/media/1b379f3ebaae11dd6b5e871cce3b117d.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-09-m1",
+     "type": "image",
+     "url": "/api/media/31a751b9abb91ed537041a98e50eadec.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "시즌프로모션",
+    "봄",
+    "3월",
+    "기획전"
+   ],
+   "overview": "3월 봄맞이 기획전 페이지입니다. 시즌 프로모션 시리즈의 첫 번째 버전으로, 이후 5·7·9월 페이지의 기본 구조가 되었습니다.",
+   "strategy": "봄을 상징하는 꽃 그래픽과 파스텔 컬러로 페이지 전체 톤을 잡고, 당첨 이벤트를 상단에 몰아 배치했습니다. 상품 소개는 짧은 컷으로 끊어 지루하지 않게 했습니다.",
+   "concept": "봄 시즌 프로모션 템플릿의 기준 버전",
+   "scope": [
+    "시즌 프로모션 페이지 디자인",
+    "시즌 키비주얼 제작",
+    "이벤트·상품 섹션 구성"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-10",
+   "title": "가을 앤틱가구 스타일링 배너",
+   "subtitle": "가을 침실 앤틱 세트 연출 배너",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "가을에 어울리는 앤틱 침실 가구를 한 컷으로 보여 주는 시즌 배너.",
+   "image": "/api/media/56a1727a8744643ddbd67744906176ef.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-10-m1",
+     "type": "image",
+     "url": "/api/media/2791450c3c7344388f69c15aaaa12ffb.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "시즌배너",
+    "가을",
+    "앤틱",
+    "스타일링"
+   ],
+   "overview": "가을 시즌에 맞춘 앤틱가구 스타일링 배너입니다. 침대·화장대·수납장을 한 공간에 놓고, 가을 조명으로 분위기를 잡았습니다.",
+   "strategy": "문구는 \"가을에는 감성적인 앤틱가구 스타일링\" 한 줄로 줄이고, 나머지는 공간 사진이 말하게 했습니다. 하단 버튼으로 상품 목록으로 바로 이동하게 했습니다.",
+   "concept": "한 컷으로 완성한 가을 앤틱 공간",
+   "scope": [
+    "시즌 배너 디자인",
+    "공간 연출 컷 리터칭",
+    "카피 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-11",
+   "title": "여름을 위한 준비 배너",
+   "subtitle": "시원한 블루 톤의 여름 준비 배너",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "리조트 이미지와 블루 톤으로 여름 시즌 할인을 알린 배너.",
+   "image": "/api/media/c0e67ae543e12d26874442bd95813804.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-11-m1",
+     "type": "image",
+     "url": "/api/media/fda9d0a4614ff04571701e68760d972c.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "시즌배너",
+    "여름",
+    "할인"
+   ],
+   "overview": "여름 시즌을 준비하는 고객을 위한 할인 배너입니다. 시원한 블루 배경과 리조트 컷으로 계절감을 먼저 전달했습니다.",
+   "strategy": "할인 폭을 큰 원형 배지로 강조하고, 상품 컷은 작게 여러 개 늘어놓아 선택의 폭을 보여 주었습니다. 짧은 문구와 큰 숫자로 구성해 배너 안에서 바로 읽히게 했습니다.",
+   "concept": "블루 톤으로 만든 여름 시즌 할인 배너",
+   "scope": [
+    "시즌 배너 디자인",
+    "할인 배지 디자인",
+    "제품 컷 편집"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-12",
+   "title": "22컬 수납 선반 프로모션 배너",
+   "subtitle": "세우기만 하면 되는 접이식 수납 선반",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유씨엠",
+   "year": "2023",
+   "summary": "조립 없이 펼치기만 하면 되는 22컬 수납 선반의 편리함을 움직이는 컷으로 보여 준 배너.",
+   "image": "/api/media/5e6e11647798f332052bbd2ef80684f7.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-12-m1",
+     "type": "image",
+     "url": "/api/media/cf0d60d38c75a7477e2f930d5c20e4b6.gif",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "배너",
+    "수납선반",
+    "GIF모션"
+   ],
+   "overview": "22컬 접이식 수납 선반의 프로모션 배너입니다. 조립이 필요 없다는 점이 핵심이라, 펼치는 동작 자체를 움직이는 컷으로 만들었습니다.",
+   "strategy": "\"간단하게 세우기만 하면\"이라는 문구와 함께 펼침 동작을 반복 재생해 이해를 돕고, 수납 예시 컷으로 활용도를 덧붙였습니다.",
+   "concept": "동작으로 설명하는 제품 배너",
+   "scope": [
+    "프로모션 배너 디자인",
+    "움직이는 컷(GIF) 제작",
+    "카피 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator",
+    "Premiere Pro"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-13",
+   "title": "공식사이트 최저가 찬스 페이지",
+   "subtitle": "판매처별 가격을 비교해 보여 주는 최저가 페이지",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유씨엠",
+   "year": "2023",
+   "summary": "유씨엠 공식사이트 단독 최저가를 판매처별 가격 비교표로 증명한 프로모션 페이지.",
+   "image": "/api/media/32d863a380eb5461e96867dfdc1b48b9.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-13-m1",
+     "type": "image",
+     "url": "/api/media/cf4a0da94394fc0a5d4851347a4045db.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "최저가",
+    "가격비교",
+    "공식몰"
+   ],
+   "overview": "유씨엠 공식사이트의 최저가 프로모션 페이지입니다. \"최저가\"라는 말을 그냥 쓰지 않고, 판매처별 가격을 표로 나란히 놓아 직접 비교할 수 있게 했습니다.",
+   "strategy": "가격 비교표를 페이지 중심에 두고, 즉시할인과 포인트를 합산한 최종 혜택 금액을 계산해 보여 주었습니다. 숫자가 많아 표의 열을 단순하게 유지하는 데 신경 썼습니다.",
+   "concept": "가격 비교표로 증명하는 최저가",
+   "scope": [
+    "프로모션 페이지 기획·디자인",
+    "가격 비교표 디자인",
+    "혜택 계산 안내 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-14",
+   "title": "여름 시즌 프로모션 — 룸 스타일링",
+   "subtitle": "룸별 컷 5장으로 구성한 여름 프로모션",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "거실·침실 등 룸별 스타일링 컷과 리뷰 이벤트로 구성한 여름 시즌 배너.",
+   "image": "/api/media/1297b116e40ecc36c13343e4eecbf6f3.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-14-m1",
+     "type": "image",
+     "url": "/api/media/618f29aee55c8fc9ae2f2446b97123da.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "시즌프로모션",
+    "룸스타일링",
+    "리뷰이벤트"
+   ],
+   "overview": "여름 시즌 프로모션 배너입니다. 상품을 하나씩 나열하는 대신 방별로 꾸민 공간 컷 5장을 이어 붙여, 고객이 자기 집을 상상하게 했습니다.",
+   "strategy": "룸 컷마다 다른 조명과 소품을 써서 같은 브랜드라도 공간이 달라 보이게 했고, 하단에 리뷰 이벤트 안내를 붙여 참여를 유도했습니다.",
+   "concept": "방별 스타일링으로 보여 주는 시즌 프로모션",
+   "scope": [
+    "시즌 배너 기획·디자인",
+    "룸별 연출 컷 정리",
+    "리뷰 이벤트 섹션 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-15",
+   "title": "CLAY SERIES 마호가니 원목 컬렉션",
+   "subtitle": "침실·거실 베스트를 나눠 보여 준 원목 라인 소개",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "U-CASTLE × LOTTE MALL",
+   "year": "2025",
+   "summary": "CLAY SERIES 마호가니 원목 컬렉션을 침실 베스트 5와 거실 베스트 5로 나눠 소개한 페이지.",
+   "image": "/api/media/f7946e1b7e3153cc4954c98729c4eba4.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-15-m1",
+     "type": "image",
+     "url": "/api/media/417335659956740f9b2476c4b83991fc.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "브랜드라인",
+    "CLAY",
+    "원목",
+    "카탈로그"
+   ],
+   "overview": "CLAY SERIES 마호가니 원목 컬렉션 소개 페이지입니다. 라인 전체를 한 번에 보여 주기보다, 침실과 거실로 나눠 실제로 쓰는 공간 기준으로 정리했습니다.",
+   "strategy": "공간별 베스트 상품을 5개씩 묶고, 각 상품은 이름과 한 줄 설명만 붙여 컷이 주인공이 되게 했습니다. 상단에는 라인 소개 문구를 짧게 두었습니다.",
+   "concept": "공간별로 나눈 원목 컬렉션 카탈로그",
+   "scope": [
+    "라인 소개 페이지 기획·디자인",
+    "제품 컷 편집",
+    "공간별 베스트 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-16",
+   "title": "공식몰 X 앤틱가구 라인 소개",
+   "subtitle": "수납장·화장대·콘솔을 담은 앤틱 라인 배너",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "Etnick Furniture",
+   "year": "2025",
+   "summary": "Etnick Furniture 앤틱 라인의 수납장·화장대·콘솔을 소개한 브랜드 배너.",
+   "image": "/api/media/2ddd1e54d1947b36f813832551d1d868.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-16-m1",
+     "type": "image",
+     "url": "/api/media/1dc499845d400f8da463674647f84b70.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "브랜드소개",
+    "앤틱",
+    "수납장"
+   ],
+   "overview": "Etnick Furniture 앤틱가구 라인을 소개하는 배너입니다. 공식몰에서 새로 선보이는 라인이라, 대표 상품 세 가지를 골라 컷과 스타일링 팁을 함께 담았습니다.",
+   "strategy": "상단에 라인 이름과 짧은 소개를 두고, 하단은 상품 컷을 격자로 배치해 여러 제품을 한 번에 보게 했습니다. 텍스처 배경으로 앤틱 무드를 살렸습니다.",
+   "concept": "앤틱 무드를 살린 라인 소개 배너",
+   "scope": [
+    "브랜드 배너 디자인",
+    "제품 컷 편집",
+    "스타일링 팁 카피"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-17",
+   "title": "NEW 소파 1차 특가 — 원픽 기념 이벤트",
+   "subtitle": "14만원대 100% 환급과 5만원 할인",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유씨엠",
+   "year": "2024",
+   "summary": "신상 소파 특가와 환급·할인 혜택 두 가지를 카드로 정리한 프로모션 배너.",
+   "image": "/api/media/e350ea857d3274a12e30adf7de8cc3f3.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-17-m1",
+     "type": "image",
+     "url": "/api/media/64f3076a3df55ad6d3ba8c05326a4e7a.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "신상품",
+    "소파",
+    "할인",
+    "쿠팡"
+   ],
+   "overview": "신상 소파 1차 특가를 알리는 프로모션 배너입니다. 혜택이 두 가지로 나뉘어 있어, 카드 두 장으로 분리해 각각의 조건을 읽기 쉽게 했습니다.",
+   "strategy": "혜택 금액을 가장 큰 글자로 두고, 조건은 카드 안에 작게 정리했습니다. 쿠팡 단독 표기를 넣어 판매 채널을 분명히 했습니다.",
+   "concept": "혜택 두 가지를 카드로 나눈 특가 배너",
+   "scope": [
+    "프로모션 배너 디자인",
+    "혜택 카드 디자인",
+    "제품 컷 편집"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-18",
+   "title": "유캐슬 라프브 매장 오픈 배너",
+   "subtitle": "오프라인 매장 오픈 기념 최대 90% 세일",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬",
+   "year": "2024",
+   "summary": "유캐슬 라프브 오프라인 매장 오픈을 알리는 최대 90% 세일 배너.",
+   "image": "/api/media/3bdc93f1b8b745d8d3ffd84da364d7f8.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-18-m1",
+     "type": "image",
+     "url": "/api/media/989ce76ac8deff2b536e019f414615d3.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "매장오픈",
+    "오프라인",
+    "세일"
+   ],
+   "overview": "유캐슬 라프브 오프라인 매장 오픈을 알리는 배너입니다. 온라인이 아닌 매장 방문을 목표로 해서, 매장 사진과 오픈 혜택을 함께 담았습니다.",
+   "strategy": "\"OPEN\" 글자를 크게 두고 세일 폭을 숫자로 강조했습니다. 하단에 매장 위치와 영업 안내를 짧게 붙여 방문까지 이어지게 했습니다.",
+   "concept": "오프라인 매장 오픈을 알리는 세일 배너",
+   "scope": [
+    "오픈 배너 디자인",
+    "매장 사진 리터칭",
+    "매장 안내 카피"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-19",
+   "title": "WINTER SALE 배너 (12.01–12.31)",
+   "subtitle": "12월 한 달 겨울 세일 배너",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "12월 한 달간 진행한 겨울 세일과 1만원 할인 쿠폰을 알린 시즌 배너.",
+   "image": "/api/media/6d546891fa58fa6d521f8d331d748fb6.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-19-m1",
+     "type": "image",
+     "url": "/api/media/7add1e26b25f9c43f73592411c0c365d.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "시즌배너",
+    "겨울",
+    "세일",
+    "쿠폰"
+   ],
+   "overview": "12월 겨울 세일 배너입니다. 연말에 짧게 몰아서 진행하는 세일이라, 기간과 혜택만 남기고 문구를 최대한 줄였습니다.",
+   "strategy": "눈 내리는 풍경을 배경으로 겨울 무드를 만들고, \"단 12일간\" 같은 기간 조건을 눈에 띄게 표시했습니다. 쿠폰 혜택은 하단에 따로 정리했습니다.",
+   "concept": "기간과 혜택만 남긴 겨울 세일 배너",
+   "scope": [
+    "시즌 배너 디자인",
+    "쿠폰 안내 디자인",
+    "카피 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-20",
+   "title": "주말특가 배너 — 최대 64% 할인",
+   "subtitle": "금·토·일 72시간 한정 주말특가",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "금·토·일 사흘간 최대 64% 할인을 강조한 다크 톤 주말특가 배너.",
+   "image": "/api/media/65826b16d9b288566c30e0459b15df45.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-20-m1",
+     "type": "image",
+     "url": "/api/media/a50fb0b1b7b5c4e5a31ffb579f2f5675.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "주말특가",
+    "할인",
+    "배너"
+   ],
+   "overview": "주말 사흘간 진행하는 특가 배너입니다. 짧은 기간에 집중적으로 노출되는 배너라, 멀리서도 읽히는 굵은 타이포를 중심으로 만들었습니다.",
+   "strategy": "검정 배경에 노란 글자로 대비를 크게 주고, 할인율을 가장 크게 배치했습니다. 조건은 \"금·토·일 72시간\"처럼 시간으로 표현해 급박함을 전했습니다.",
+   "concept": "대비를 극대화한 주말 특가 배너",
+   "scope": [
+    "프로모션 배너 디자인",
+    "타이포그래피 디자인",
+    "카피 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-21",
+   "title": "HAPPY NEW YEAR 2024 배너",
+   "subtitle": "산수화풍 일러스트로 만든 새해 인사",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유씨엠",
+   "year": "2024",
+   "summary": "산수화 느낌의 일러스트와 감사 문구로 만든 2024년 새해 인사 배너.",
+   "image": "/api/media/b40410de832266b83777418c5e8a4fd4.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-21-m1",
+     "type": "image",
+     "url": "/api/media/a73803792b28b36f0d5134ca46ee76bf.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "새해",
+    "인사배너",
+    "일러스트"
+   ],
+   "overview": "2024년 새해를 맞아 고객에게 보내는 인사 배너입니다. 판매 문구 없이 감사 인사만 담은 배너로, 브랜드 톤을 유지하는 데 목적이 있었습니다.",
+   "strategy": "산수화풍 일러스트와 먹선 타이포로 차분한 새해 분위기를 만들고, 브랜드 로고는 작게 하단에 두었습니다. 정사각형 비율로 SNS에도 그대로 쓸 수 있게 했습니다.",
+   "concept": "차분한 산수화 무드의 새해 인사",
+   "scope": [
+    "시즌 인사 배너 디자인",
+    "일러스트 편집",
+    "타이포그래피 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-22",
+   "title": "새해 쿠폰 이벤트 (01.01–01.31)",
+   "subtitle": "최대 5천원 10% 할인 쿠폰 이벤트",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "청룡 캐릭터와 함께 새해 쿠폰 할인을 알린 1월 이벤트 배너.",
+   "image": "/api/media/2ec7b4e846ed004b50d1acaded4779e8.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-22-m1",
+     "type": "image",
+     "url": "/api/media/fd60fca516c0ff0310d64d95404e5b67.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "새해",
+    "쿠폰",
+    "일러스트",
+    "청룡"
+   ],
+   "overview": "1월 새해 쿠폰 이벤트 배너입니다. 2024년 청룡의 해에 맞춰 청룡 캐릭터를 직접 그려 넣고, 파스텔 톤으로 새해 분위기를 냈습니다.",
+   "strategy": "쿠폰 금액과 할인율을 먼저 보여 주고, 사용 조건과 기간을 아래에 정리했습니다. 캐릭터를 반복 배치해 페이지 하단까지 같은 리듬이 이어지게 했습니다.",
+   "concept": "청룡 캐릭터로 만든 새해 쿠폰 배너",
+   "scope": [
+    "이벤트 배너 디자인",
+    "캐릭터 일러스트 제작",
+    "쿠폰 안내 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-23",
+   "title": "1월 베스트 리뷰 당첨자 발표",
+   "subtitle": "당첨자 아이디와 포인트 지급 안내",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2024",
+   "summary": "1월 베스트 리뷰 당첨자를 공지하는 배너로, 아이디 일부를 가리고 포인트 지급을 안내했습니다.",
+   "image": "/api/media/88d6552eb3fe4cf1c0a407760610b11f.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-23-m1",
+     "type": "image",
+     "url": "/api/media/087e4728d23b899640e1354b51b5beb6.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "리뷰",
+    "당첨발표",
+    "공지"
+   ],
+   "overview": "1월 베스트 리뷰 당첨자를 알리는 공지 배너입니다. 개인정보가 노출되지 않도록 아이디 일부를 가림 처리하고, 지급 포인트를 함께 안내했습니다.",
+   "strategy": "당첨자 목록을 표 형태로 정리해 한눈에 확인하게 했고, 하단에 지급 일정과 유의 사항을 작게 붙였습니다. 매달 같은 형식으로 이어 쓸 수 있는 구조입니다.",
+   "concept": "매달 반복되는 당첨자 공지 템플릿",
+   "scope": [
+    "공지 배너 디자인",
+    "당첨자 목록 표 디자인",
+    "개인정보 가림 처리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-24",
+   "title": "Merry Christmas 인사 배너",
+   "subtitle": "빨강·초록 대비의 크리스마스 인사",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "유캐슬가구",
+   "year": "2023",
+   "summary": "눈밭 일러스트와 빨강·초록 대비로 만든 크리스마스 인사 배너.",
+   "image": "/api/media/08740f13601d8de228d57147d4281910.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-24-m1",
+     "type": "image",
+     "url": "/api/media/8fc35ee88b54c5672bfc4d64db5aff79.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "크리스마스",
+    "인사배너",
+    "일러스트"
+   ],
+   "overview": "크리스마스 인사 배너입니다. 연말 프로모션 사이에 들어가는 인사 배너라, 판매 정보 없이 계절 분위기만 담았습니다.",
+   "strategy": "빨강과 초록을 크게 나눠 대비를 주고, 눈사람과 눈밭 일러스트를 직접 그려 넣었습니다. 메시지는 한 줄로 짧게 두었습니다.",
+   "concept": "직접 그린 일러스트로 만든 크리스마스 인사",
+   "scope": [
+    "시즌 인사 배너 디자인",
+    "일러스트 제작",
+    "가로형 레이아웃 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-26",
+   "title": "CN shop 앱 친구초대 이벤트",
+   "subtitle": "친구 초대하고 자이언트 인형 받기",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "CN shop",
+   "year": "2020",
+   "summary": "앱 친구 초대 방법을 3단계 화면으로 설명한 CN shop 프로모션 이미지.",
+   "image": "/api/media/c1e7187245032bb8171671fab6041418.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-26-m1",
+     "type": "image",
+     "url": "/api/media/967782a16f1cbe2f372320f2d3bc8187.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "CN shop",
+    "앱이벤트",
+    "친구초대"
+   ],
+   "overview": "CN shop 앱의 친구 초대 이벤트 안내 이미지입니다. 참여 방법이 여러 단계라, 화면 캡처를 순서대로 배치해 따라 하기 쉽게 만들었습니다.",
+   "strategy": "혜택(자이언트 인형)을 맨 위에 크게 두고, 초대 방법을 1·2·3번 카드로 나눴습니다. 파란 배경과 둥근 카드로 앱 화면과 비슷한 톤을 맞췄습니다.",
+   "concept": "따라 하기 쉬운 3단계 안내형 프로모션",
+   "scope": [
+    "앱 프로모션 이미지 디자인",
+    "참여 방법 카드 디자인",
+    "캐릭터 합성"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-27",
+   "title": "MOAMO HEART FLEECE JACKET 프로모션",
+   "subtitle": "2021년 9월 하트 플리스 재킷 프로모션",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "MOAMO",
+   "year": "2021",
+   "summary": "아동 모델 컷과 손글씨 타이포로 만든 하트 플리스 재킷 시즌 프로모션.",
+   "image": "/api/media/65236a8e7e5a3c6db2f51301155fcdfb.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-27-m1",
+     "type": "image",
+     "url": "/api/media/0ead56db3e0c52d2bd73d872d0027ff5.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "MOAMO",
+    "아동복",
+    "프로모션",
+    "시즌"
+   ],
+   "overview": "MOAMO의 2021년 9월 하트 플리스 재킷 프로모션 이미지입니다. 아동복 브랜드라 모델 컷의 표정과 색감이 가장 중요해, 사진을 크게 쓰고 글자는 최소로 줄였습니다.",
+   "strategy": "손글씨 느낌의 타이포로 \"HURRY UP!\"을 얹어 급한 시즌 세일임을 전하고, 기간을 함께 적었습니다. 파란 하늘 배경과 빨간 체크로 플리스의 색을 살렸습니다.",
+   "concept": "아이의 표정을 살린 키즈 프로모션",
+   "scope": [
+    "시즌 프로모션 이미지 디자인",
+    "모델 컷 리터칭",
+    "손글씨 타이포 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-28",
+   "title": "MOAMO 아이스크림 트랙수트 배송 안내",
+   "subtitle": "신상 트랙수트 출시·배송 안내 이미지",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "MOAMO",
+   "year": "2021",
+   "summary": "핑크 배경에 아동 모델을 세워 아이스크림 트랙수트 출시와 배송 일정을 알린 이미지.",
+   "image": "/api/media/5bcf715002602342a6013c5022f9d72b.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-28-m1",
+     "type": "image",
+     "url": "/api/media/b89c86358e18b56bdcc818116006d6b2.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "MOAMO",
+    "아동복",
+    "신상품",
+    "배송안내"
+   ],
+   "overview": "MOAMO 아이스크림 트랙수트의 출시와 배송 일정을 알리는 안내 이미지입니다. 신상품 공지와 배송 안내를 한 장에 담아야 해서, 정보는 하단에 모아 두었습니다.",
+   "strategy": "파스텔 핑크 배경과 아이스크림 소품으로 제품 이름을 시각화하고, 배송 일정은 표 형태로 정리했습니다. 정사각형 비율로 인스타그램에도 그대로 쓸 수 있게 했습니다.",
+   "concept": "제품 이름을 배경으로 풀어낸 신상품 안내",
+   "scope": [
+    "신상품 안내 이미지 디자인",
+    "모델 컷 리터칭",
+    "배송 일정 표 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-29",
+   "title": "앱 다운로드 유지 이벤트 안내",
+   "subtitle": "매달 5명 추첨 증정 이벤트",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "CN shop",
+   "year": "2019",
+   "summary": "앱을 지우지 않고 유지하면 매달 5명을 추첨해 선물을 주는 이벤트 안내 이미지.",
+   "image": "/api/media/46a4c1faa5f62d0a9593019fdbcb303c.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-29-m1",
+     "type": "image",
+     "url": "/api/media/1799cdae214e1a09120c7e526399a820.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "앱이벤트",
+    "추첨",
+    "안내이미지"
+   ],
+   "overview": "앱 다운로드 유지 이벤트 안내 이미지입니다. 조건이 \"앱을 지우지 않기\"라 설명이 헷갈릴 수 있어, 네 개의 카드로 나눠 차례로 읽히게 했습니다.",
+   "strategy": "혜택, 참여 조건, 추첨 인원, 발표 일정을 카드로 분리하고, 빨간 배경으로 이벤트 성격을 분명히 했습니다. 하단에는 앱 화면 목업을 넣어 실제 앱을 보여 주었습니다.",
+   "concept": "조건을 카드로 쪼갠 이벤트 안내",
+   "scope": [
+    "앱 이벤트 이미지 디자인",
+    "조건 안내 카드 디자인",
+    "앱 목업 합성"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-30",
+   "title": "MOAMO LOVE 이벤트 배너",
+   "subtitle": "파란 격자 배경의 LOVE 이벤트",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "MOAMO",
+   "year": "2021",
+   "summary": "아동 모델 두 명과 파란 격자 배경으로 만든 MOAMO LOVE 이벤트 이미지.",
+   "image": "/api/media/5a3e8ff6c32ba964c53f348b9115caf8.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-30-m1",
+     "type": "image",
+     "url": "/api/media/51cb5bbfe6dbe51c6aaf82d1d67e9a15.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "MOAMO",
+    "이벤트",
+    "아동복"
+   ],
+   "overview": "MOAMO의 LOVE 이벤트 이미지입니다. 브랜드 이름처럼 사랑을 주제로 한 시즌 이벤트라, 모델 두 명이 함께 나오는 컷을 골랐습니다.",
+   "strategy": "파란 격자 배경에 LOVE 글자를 크게 얹고, 모델 컷은 배경과 겹치지 않게 배치했습니다. 글자는 손글씨 느낌으로 눕혀 캐주얼한 톤을 냈습니다.",
+   "concept": "격자 배경과 손글씨로 만든 캐주얼 이벤트",
+   "scope": [
+    "이벤트 이미지 디자인",
+    "모델 컷 편집",
+    "타이포그래피 디자인"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "cl-event-31",
+   "title": "CN shop 베스트 프렌즈 상품 배너",
+   "subtitle": "카툰네트워크샵 인기 상품 소개 배너",
+   "category": "promotion",
+   "categoryLabel": "02. PROMOTION DESIGN",
+   "client": "CN shop",
+   "year": "2020",
+   "summary": "카툰네트워크샵 인기 캐릭터 상품 \"베스트 친구들\"을 소개한 정사각 배너.",
+   "image": "/api/media/f2910e0df6e9a270b52fc92294b914e9.jpg",
+   "gallery": [
+    {
+     "id": "cl-event-31-m1",
+     "type": "image",
+     "url": "/api/media/210674915106774bc30de2cfa78a1f45.jpg",
+     "name": "1 / 1",
+     "isCover": true
+    }
+   ],
+   "tags": [
+    "CN shop",
+    "카툰네트워크",
+    "캐릭터"
+   ],
+   "overview": "카툰네트워크샵 인기 상품 \"베스트 친구들\"을 소개하는 배너입니다. 캐릭터가 주인공이라 배경은 어둡게 눌러 캐릭터 색을 살렸습니다.",
+   "strategy": "곰 캐릭터 세 마리를 가운데 모으고, 상품명을 아래에 두었습니다. 작은 사이즈로도 보이도록 글자 수를 최소화했습니다.",
+   "concept": "캐릭터를 돋보이게 한 상품 소개 배너",
+   "scope": [
+    "상품 소개 배너 디자인",
+    "캐릭터 배치·합성",
+    "카피 정리"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-magamdalin-1",
+   "title": "더득 - 마감할인",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "/api/media/256ee2abebb6b6f203c19ebe4d8af7df.gif",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-magamdalin-1-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/jx99TJHwQoo",
+     "name": "더득 - 마감할인",
+     "thumbnail": "https://i.ytimg.com/vi/jx99TJHwQoo/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "제주 할인",
+    "정보형 숏폼"
+   ],
+   "overview": "제주 할인 플랫폼 '더득'의 마감할인 서비스를 소개하는 세로형 쇼츠입니다. 매장에서 남은 상품을 할인된 가격에 받는 흐름을 짧게 설명합니다.",
+   "strategy": "할인 금액과 조건을 큰 자막으로 먼저 보여 주고, 매장 컷을 따라가며 사용 방법을 이해하게 했습니다. 세로 9:16에서 숫자가 잘 보이도록 배치했습니다.",
+   "concept": "혜택이 바로 보이는 정보형 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": true
+  },
+  {
+   "id": "proj-aitamla-promo",
+   "title": "아이탐라 - 홍보영상",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "/api/media/9b2bfe4efc970110759b3e41e57a20e8.gif",
+   "gallery": [
+    {
+     "id": "proj-aitamla-promo-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/uZuZbLZhbT8",
+     "name": "아이탐라 - 홍보영상",
+     "thumbnail": "https://i.ytimg.com/vi/uZuZbLZhbT8/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "브랜드 홍보영상",
+    "세로 9:16",
+    "제주 생활정보"
+   ],
+   "overview": "제주 생활정보 플랫폼 '아이탐라'의 서비스 범위를 한 편에 담은 세로형 브랜드 홍보영상입니다.",
+   "strategy": "플랫폼이 다루는 영역(부동산·중고차·구인구직·맛집)을 화면 전환으로 빠르게 보여 주고, 마지막에 브랜드 메시지를 남겼습니다. 세로 9:16에 맞춰 카피를 다시 배치했습니다.",
+   "concept": "제주 생활의 모든 것을 한 화면에",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": true
+  },
+  {
+   "id": "proj-njd-dombe-hansang-2",
+   "title": "나는제주다 - 돔베한상 2",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "나는제주다",
+   "year": "2026",
+   "image": "/api/media/4d7ddc762b3e9714633f3add244f8920.gif",
+   "gallery": [
+    {
+     "id": "proj-njd-dombe-hansang-2-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/z0GWYXwXc88",
+     "name": "나는제주다 - 돔베한상 2",
+     "thumbnail": "https://i.ytimg.com/vi/z0GWYXwXc88/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "제주 로컬",
+    "먹거리"
+   ],
+   "overview": "제주 돔베(수육)와 갓 담근 김치를 한 상에 차린 모습을 담은 세로형 쇼츠입니다. 제주 현지 식당의 상차림을 짧은 호흡으로 보여 줍니다.",
+   "strategy": "첫 프레임에서 수육과 김치를 클로즈업해 시선을 붙잡고, 큰 자막으로 메뉴와 핵심 문구를 빠르게 전달했습니다. 세로 9:16에서 잘리지 않도록 구도를 다시 잡고 현장음을 살렸습니다.",
+   "concept": "제주 로컬 먹거리 다큐 톤의 세로 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-franchise-ad",
+   "title": "아이탐라 - 가맹점 홍보영상",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/liaNBI3I9Fg/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-franchise-ad-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/liaNBI3I9Fg",
+     "name": "아이탐라 - 가맹점 홍보영상",
+     "thumbnail": "https://i.ytimg.com/vi/liaNBI3I9Fg/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "가맹점 홍보영상",
+    "세로 9:16",
+    "제주 생활정보"
+   ],
+   "overview": "제주 생활정보 플랫폼 '아이탐라'의 가맹점 모집을 알리는 세로형 홍보영상입니다. 가게를 운영하는 사장님께 플랫폼 입점의 의미를 짧고 분명하게 전합니다.",
+   "strategy": "첫 프레임에서 가맹점이라는 대상과 혜택을 큰 자막으로 먼저 보여 주고, 매장 장면을 따라가며 이용 흐름을 이해하게 했습니다. 세로 9:16에서 자막과 인물이 잘리지 않도록 구도를 다시 잡았습니다.",
+   "concept": "사장님께 바로 닿는 가맹점 모집 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-ai-shorts-seongsan-ocean",
+   "title": "제주 성산일출봉이 보이는 오션뷰 팬션 풍경",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "큐블리",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/jIAXyJNWh1s/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-ai-shorts-seongsan-ocean-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/jIAXyJNWh1s",
+     "name": "제주 성산일출봉이 보이는 오션뷰 팬션 풍경",
+     "thumbnail": "https://i.ytimg.com/vi/jIAXyJNWh1s/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "제주 풍경",
+    "숏폼"
+   ],
+   "overview": "성산일출봉이 보이는 오션뷰 숙소의 풍경을 담은 세로형 쇼츠입니다. 생성형 AI로 만든 바다·숙소 컷을 이어 붙여 여행지의 분위기를 전합니다.",
+   "strategy": "세로 9:16 화면에서 일출봉과 바다가 함께 잡히도록 구도를 잡고, 컷마다 같은 색감을 유지해 한 편처럼 이어지게 했습니다.",
+   "concept": "여행지 풍경 중심의 무드 숏폼",
+   "scope": [
+    "AI 영상 생성",
+    "세로 9:16 편집",
+    "썸네일 적용",
+    "유튜브 업로드 (일부공개)"
+   ],
+   "tools": [
+    "생성형 AI",
+    "영상 편집",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-ai-shorts-tangerine-harvest",
+   "title": "제주 귤밭에서 감귤 수확하는 겨울 풍경",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "큐블리",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/pqHDCScjj94/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-ai-shorts-tangerine-harvest-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/pqHDCScjj94",
+     "name": "제주 귤밭에서 감귤 수확하는 겨울 풍경",
+     "thumbnail": "https://i.ytimg.com/vi/pqHDCScjj94/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "제주 겨울",
+    "숏폼"
+   ],
+   "overview": "겨울 제주 귤밭에서 감귤을 수확하는 장면을 담은 세로형 쇼츠입니다. 생성형 AI로 만든 수확 장면을 이어 붙여 제주 겨울의 분위기를 전합니다.",
+   "strategy": "귤의 주황색이 화면에서 가장 먼저 보이도록 배경 대비를 살피고, 수확 동작이 이어지도록 컷 순서를 맞췄습니다.",
+   "concept": "계절감을 살린 풍경 숏폼",
+   "scope": [
+    "AI 영상 생성",
+    "세로 9:16 편집",
+    "썸네일 적용",
+    "유튜브 업로드 (일부공개)"
+   ],
+   "tools": [
+    "생성형 AI",
+    "영상 편집",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-ai-shorts-baedohraji-juice",
+   "title": "옛날 방식 그대로 무배도라지즙 만드는 풍경",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "큐블리",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/qKCxp2BHaRw/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-ai-shorts-baedohraji-juice-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/qKCxp2BHaRw",
+     "name": "옛날 방식 그대로 무배도라지즙 만드는 풍경",
+     "thumbnail": "https://i.ytimg.com/vi/qKCxp2BHaRw/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "전통 방식",
+    "숏폼"
+   ],
+   "overview": "옛날 방식으로 배도라지즙을 만드는 과정을 담은 세로형 쇼츠입니다. 생성형 AI로 만든 제작 장면을 이어 붙여 정성스러운 분위기를 전합니다.",
+   "strategy": "재료를 다루는 손과 도구가 화면 가운데 오도록 구도를 잡고, 작업 순서대로 컷을 이어 붙여 과정이 한눈에 읽히게 했습니다.",
+   "concept": "제작 과정을 따라가는 정보형 풍경 숏폼",
+   "scope": [
+    "AI 영상 생성",
+    "세로 9:16 편집",
+    "썸네일 적용",
+    "유튜브 업로드 (일부공개)"
+   ],
+   "tools": [
+    "생성형 AI",
+    "영상 편집",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-ai-shorts-cafe-barista",
+   "title": "카페 바리스타가 에스프레소 내리는 순간",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "큐블리",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/_ctHEThSQpQ/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-ai-shorts-cafe-barista-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/_ctHEThSQpQ",
+     "name": "카페 바리스타가 에스프레소 내리는 순간",
+     "thumbnail": "https://i.ytimg.com/vi/_ctHEThSQpQ/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "AI 영상",
+    "카페",
+    "숏폼"
+   ],
+   "overview": "카페 바리스타가 에스프레소를 내리는 순간을 담은 세로형 쇼츠입니다. 생성형 AI로 만든 추출 장면을 이어 붙여 짧은 순간의 긴장감을 전합니다.",
+   "strategy": "추출되는 커피 줄기가 화면 중심에 오도록 세로 구도를 잡고, 손동작과 증기 컷을 번갈아 넣어 흐름을 만들었습니다.",
+   "concept": "한 순간을 확대한 무드 숏폼",
+   "scope": [
+    "AI 영상 생성",
+    "세로 9:16 편집",
+    "썸네일 적용",
+    "유튜브 업로드 (일부공개)"
+   ],
+   "tools": [
+    "생성형 AI",
+    "영상 편집",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-njd-dombe-camping",
+   "title": "나는제주다 - 돔베한상 캠핑",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "나는제주다",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/1o2CihjnP-E/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-njd-dombe-camping-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/1o2CihjnP-E",
+     "name": "나는제주다 - 돔베한상 캠핑",
+     "thumbnail": "https://i.ytimg.com/vi/1o2CihjnP-E/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "캠핑",
+    "제주 로컬"
+   ],
+   "overview": "돔베한상을 캠핑 현장에서 즐기는 장면을 담은 세로형 쇼츠입니다. 야외에서 차린 한 상과 캠핑 분위기를 함께 보여 줍니다.",
+   "strategy": "야외 자연광 컷을 중심으로 장면을 이어 붙이고, 자막으로 어떤 음식인지 바로 알 수 있게 정리했습니다. 세로 화면에 인물과 음식이 함께 들어오도록 구도를 잡았습니다.",
+   "concept": "캠핑에서 만난 제주 로컬 한 상",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-njd-donflix",
+   "title": "나는제주다 - 돈플릭스",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "나는제주다",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/Ml0OeyMdHp4/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-njd-donflix-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/Ml0OeyMdHp4",
+     "name": "나는제주다 - 돈플릭스",
+     "thumbnail": "https://i.ytimg.com/vi/Ml0OeyMdHp4/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "먹방",
+    "일상 콘텐츠"
+   ],
+   "overview": "집에서 차린 고기 요리를 먹는 일상 먹방 장면을 담은 세로형 쇼츠입니다. '돈플릭스'라는 제목처럼 편하게 즐기는 한 끼를 짧게 담았습니다.",
+   "strategy": "먹는 동작과 접시 클로즈업을 번갈아 배치해 리듬을 만들고, 자막을 최소한으로 두어 장면에 집중하게 했습니다. 세로 9:16 구도로 다시 잡았습니다.",
+   "concept": "집밥 먹방형 라이프 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-njd-baedohraji",
+   "title": "나는제주다 - 배도라지즙",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "나는제주다",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/BFAPmNySwik/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-njd-baedohraji-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/BFAPmNySwik",
+     "name": "나는제주다 - 배도라지즙",
+     "thumbnail": "https://i.ytimg.com/vi/BFAPmNySwik/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "제품 소개",
+    "제주 로컬"
+   ],
+   "overview": "배도라지즙을 소개하는 세로형 쇼츠입니다. 제품을 직접 보여 주고 마시는 장면으로 구성했습니다.",
+   "strategy": "제품컷과 섭취 장면을 번갈아 넣어 정보와 사용감을 함께 전달했습니다. 큰 자막으로 제품명을 먼저 보여 주고, 세로 화면에서 제품이 잘리지 않게 배치했습니다.",
+   "concept": "제품 소개형 세로 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-jeongga-1",
+   "title": "더득 - 정가할인",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/PHsuIg2Mui4/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-jeongga-1-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/PHsuIg2Mui4",
+     "name": "더득 - 정가할인",
+     "thumbnail": "https://i.ytimg.com/vi/PHsuIg2Mui4/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "제주 할인",
+    "가격 비교"
+   ],
+   "overview": "'더득'의 정가할인 서비스를 소개하는 세로형 쇼츠입니다. 정가 상품을 할인가로 살 수 있다는 점을 짧게 전달합니다.",
+   "strategy": "정가와 할인가를 나란히 보여 주는 자막으로 차이를 한눈에 비교하게 하고, 매장 장면을 짧게 끊어 템포를 살렸습니다.",
+   "concept": "숫자로 비교하는 정보형 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-jeongga-2",
+   "title": "더득 - 정가할인 2",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/oe4DiQhcWKc/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-jeongga-2-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/oe4DiQhcWKc",
+     "name": "더득 - 정가할인 2",
+     "thumbnail": "https://i.ytimg.com/vi/oe4DiQhcWKc/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "시리즈 콘텐츠",
+    "제주 할인"
+   ],
+   "overview": "정가할인 편을 다른 매장과 상품으로 다시 구성한 두 번째 세로형 쇼츠입니다. 같은 메시지를 새 장면으로 풀어 반복 시청에도 지루하지 않게 했습니다.",
+   "strategy": "첫 편과 같은 자막 구조를 유지해 브랜드 톤을 이어 가고, 장면과 상품만 바꿔 정보가 겹치지 않게 했습니다.",
+   "concept": "시리즈로 이어지는 정보형 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-jeju-travel",
+   "title": "더득 - 제주여행 할인은 어디?",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/IRttVWwYDjA/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-jeju-travel-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/IRttVWwYDjA",
+     "name": "더득 - 제주여행 할인은 어디?",
+     "thumbnail": "https://i.ytimg.com/vi/IRttVWwYDjA/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "제주 여행",
+    "정보형 숏폼"
+   ],
+   "overview": "제주 여행 중 할인을 받을 수 있는 곳을 '더득'으로 찾는 방법을 담은 세로형 쇼츠입니다. 여행자 눈높이의 질문으로 시작합니다.",
+   "strategy": "'어디서 할인받지?'라는 질문을 첫 자막으로 던지고, 앱 화면과 매장 컷으로 답을 따라가게 구성했습니다. 세로 화면에서 자막과 화면 녹화가 겹치지 않도록 배치했습니다.",
+   "concept": "여행자 질문형 정보 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-cafe",
+   "title": "더득 - 카페",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/janrB42ViDs/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-cafe-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/janrB42ViDs",
+     "name": "더득 - 카페",
+     "thumbnail": "https://i.ytimg.com/vi/janrB42ViDs/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "가맹점 홍보",
+    "카페"
+   ],
+   "overview": "카페 사장님이 '더득' 덕분에 손님이 늘었다는 이야기를 전하는 세로형 광고 쇼츠입니다. 바리스타가 커피를 내리는 장면으로 시작합니다.",
+   "strategy": "사장님의 말을 앞세운 구성에 매장 컷을 겹쳐 신뢰를 만들고, 핵심 문구('저희 카페 손님이 늘었어요')를 자막으로 고정했습니다.",
+   "concept": "가맹점 증언형 광고 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-magamdalin-2",
+   "title": "더득 - 마감할인 2",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/BSA8fO0baM4/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-magamdalin-2-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/BSA8fO0baM4",
+     "name": "더득 - 마감할인 2",
+     "thumbnail": "https://i.ytimg.com/vi/BSA8fO0baM4/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "제주 할인",
+    "매장 콘텐츠"
+   ],
+   "overview": "마감할인 편을 다른 매장으로 다시 만든 두 번째 세로형 쇼츠입니다. 마감 시간대에 남은 상품을 할인해 받는 흐름을 짧게 담았습니다.",
+   "strategy": "시간과 할인율을 자막으로 강조하고, 매장 진열대 컷을 빠르게 넘겨 실제 이용 장면을 보여 줬습니다. 맞춤 썸네일 없이 영상 프레임을 그대로 썸네일로 썼습니다.",
+   "concept": "반복 시청을 염두에 둔 정보형 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "유튜브 기본 프레임 썸네일",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-franchise-vertical",
+   "title": "더득 - 가맹점 홍보영상 (세로)",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/KNkjkeuW6Wg/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-franchise-vertical-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/KNkjkeuW6Wg",
+     "name": "더득 - 가맹점 홍보영상 (세로)",
+     "thumbnail": "https://i.ytimg.com/vi/KNkjkeuW6Wg/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "가맹점 모집",
+    "세로 리사이즈"
+   ],
+   "overview": "'더득' 가맹점 모집을 위한 세로형 홍보영상입니다. 제주 사장님께 할인 앱 '더득'을 소개하는 내용을 9:16 세로 화면으로 편집했습니다.",
+   "strategy": "가로 원본을 세로로 재구성하면서 로고와 핵심 카피가 중앙에 오도록 배치했습니다. 세로 화면에서 글자가 잘리지 않게 자막 위치를 다시 잡았습니다.",
+   "concept": "가맹점 모집 세로 버전",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "유튜브 기본 프레임 썸네일",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-franchise-wide",
+   "title": "더득 - 가맹점 홍보영상 (가로)",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/XgC2VgIGzfc/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-franchise-wide-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/XgC2VgIGzfc",
+     "name": "더득 - 가맹점 홍보영상 (가로)",
+     "thumbnail": "https://i.ytimg.com/vi/XgC2VgIGzfc/hq720.jpg",
+     "orientation": "landscape"
+    }
+   ],
+   "tags": [
+    "브랜드 홍보영상",
+    "가로 16:9",
+    "가맹점 모집",
+    "제주"
+   ],
+   "overview": "'더득' 가맹점 모집 홍보영상의 가로(16:9) 버전입니다. 제주 사장님께 '더득'을 알리는 브랜드 소개 영상입니다.",
+   "strategy": "가로 화면의 넓은 여백을 살려 로고와 카피를 크게 배치하고, 장면 전환에 리듬을 줬습니다. 유튜브 링크는 쇼츠 주소로 올라갔지만 원본 영상이 가로라, 포트폴리오에서도 가로 16:9로 보여 줍니다.",
+   "concept": "가로형 브랜드 홍보영상",
+   "scope": [
+    "영상 편집(16:9)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-realestate",
+   "title": "아이탐라 - 부동산",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/Q2-UwtZepVw/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-realestate-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/Q2-UwtZepVw",
+     "name": "아이탐라 - 부동산",
+     "thumbnail": "https://i.ytimg.com/vi/Q2-UwtZepVw/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "부동산",
+    "제주 생활정보"
+   ],
+   "overview": "'아이탐라'에서 부동산 정보를 찾는 방법을 소개하는 세로형 쇼츠입니다.",
+   "strategy": "매물 화면과 지역 컷을 번갈아 보여 주고, 핵심 정보를 자막으로 먼저 제시해 짧은 시간에도 이해가 남게 했습니다.",
+   "concept": "제주 부동산 정보 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-usedcar",
+   "title": "아이탐라 - 중고차",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/Dn2K06_KcnE/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-usedcar-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/Dn2K06_KcnE",
+     "name": "아이탐라 - 중고차",
+     "thumbnail": "https://i.ytimg.com/vi/Dn2K06_KcnE/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "중고차",
+    "제주 생활정보"
+   ],
+   "overview": "'아이탐라'의 중고차 정보를 소개하는 세로형 쇼츠입니다. 차량 컷과 앱 화면으로 매물을 찾는 흐름을 보여 줍니다.",
+   "strategy": "차량 외관과 내부 컷을 짧게 끊어 보여 주고, 조건 정보를 자막으로 정리했습니다. 세로 화면에서 차량이 잘리지 않게 프레이밍했습니다.",
+   "concept": "제주 중고차 정보 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-free-listing",
+   "title": "아이탐라 - 사업장 무료 등록에 광고까지?",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/3zCQvH1cPJ4/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-free-listing-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/3zCQvH1cPJ4",
+     "name": "아이탐라 - 사업장 무료 등록에 광고까지?",
+     "thumbnail": "https://i.ytimg.com/vi/3zCQvH1cPJ4/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "가맹점 모집",
+    "정보형 숏폼",
+    "제주"
+   ],
+   "overview": "사업장을 무료로 등록하면 광고까지 가능하다는 '아이탐라'의 장점을 사장님께 알리는 세로형 쇼츠입니다.",
+   "strategy": "질문형 제목으로 시작해 '무료'라는 핵심을 자막으로 반복 강조하고, 등록 화면을 실제로 보여 줘 행동으로 이어지게 했습니다.",
+   "concept": "가맹점 모집 정보형 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-free-ad",
+   "title": "아이탐라 - 입점비도 광고도 무료라고?",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/4BjAeIlqiQs/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-free-ad-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/4BjAeIlqiQs",
+     "name": "아이탐라 - 입점비도 광고도 무료라고?",
+     "thumbnail": "https://i.ytimg.com/vi/4BjAeIlqiQs/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "가맹점 모집",
+    "비용 안내",
+    "제주"
+   ],
+   "overview": "입점비와 광고비가 없다는 '아이탐라'의 혜택을 확인하는 세로형 쇼츠입니다.",
+   "strategy": "사장님이 궁금해할 비용 항목을 하나씩 짚어 자막으로 답하고, 화면 전환으로 리듬을 만들었습니다.",
+   "concept": "비용 걱정을 없애는 정보 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-shop-owner",
+   "title": "아이탐라 - 우리 가게도 유명해지려면",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/7P5vs1Xh-zY/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-shop-owner-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/7P5vs1Xh-zY",
+     "name": "아이탐라 - 우리 가게도 유명해지려면",
+     "thumbnail": "https://i.ytimg.com/vi/7P5vs1Xh-zY/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "가맹점 모집",
+    "정보형 숏폼",
+    "제주"
+   ],
+   "overview": "제주에서 가게를 운영하는 사장님께 '아이탐라'로 가게를 알리는 방법을 제안하는 세로형 쇼츠입니다.",
+   "strategy": "사장님 입장의 고민을 첫 자막으로 던지고, 해결 과정을 장면으로 따라가게 했습니다. 핵심 행동(무료 등록)을 마지막에 한 번 더 강조했습니다.",
+   "concept": "사장님 고민에서 시작하는 제안형 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-cafe",
+   "title": "아이탐라 - 제주 카페 손님이 늘어난 이유",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/GwuOr7pDxcU/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-cafe-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/GwuOr7pDxcU",
+     "name": "아이탐라 - 제주 카페 손님이 늘어난 이유",
+     "thumbnail": "https://i.ytimg.com/vi/GwuOr7pDxcU/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "가맹점 홍보",
+    "카페",
+    "제주"
+   ],
+   "overview": "제주 카페에 손님이 늘어난 이유를 '아이탐라' 홍보 효과로 풀어낸 세로형 쇼츠입니다.",
+   "strategy": "매장 컷과 손님 장면을 중심으로 장면을 이어 붙이고, 결과를 자막으로 먼저 보여 줘 마지막까지 시청을 이끌었습니다.",
+   "concept": "카페 사례형 가맹점 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-all-in-one",
+   "title": "아이탐라 - 구인구직부터 맛집까지",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/gwTz_JYeb9U/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-all-in-one-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/gwTz_JYeb9U",
+     "name": "아이탐라 - 구인구직부터 맛집까지",
+     "thumbnail": "https://i.ytimg.com/vi/gwTz_JYeb9U/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "브랜드 홍보영상",
+    "제주 생활정보",
+    "세로 9:16"
+   ],
+   "overview": "구인구직부터 맛집 정보까지 제주 생활정보를 한곳에서 볼 수 있다는 점을 담은 세로형 광고 쇼츠입니다.",
+   "strategy": "여러 카테고리를 화면 전환으로 빠르게 보여 주고, 마지막에 플랫폼 이름을 각인시켰습니다. 세로 9:16 기준으로 카피를 재배치했습니다.",
+   "concept": "제주 생활정보 통합 브랜드 숏폼",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-wide-promo",
+   "title": "아이탐라 - 제주에서 살거나 여행한다면",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/rRB2YM_fMmQ/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-wide-promo-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/rRB2YM_fMmQ",
+     "name": "아이탐라 - 제주에서 살거나 여행한다면",
+     "thumbnail": "https://i.ytimg.com/vi/rRB2YM_fMmQ/hq720.jpg",
+     "orientation": "landscape"
+    }
+   ],
+   "tags": [
+    "브랜드 홍보영상",
+    "가로 16:9",
+    "제주 여행",
+    "제주 생활정보"
+   ],
+   "overview": "'아이탐라'를 소개하는 가로(16:9) 홍보영상입니다. 제주에서 살거나 여행하는 사람이 알아 두면 좋은 생활정보를 담았습니다.",
+   "strategy": "가로 화면의 넓이를 살려 제주 풍경과 플랫폼 화면을 넓게 배치하고, 카피를 크게 읽히도록 정리했습니다. 유튜브에는 일반 동영상(가로)으로 올라간 원본입니다.",
+   "concept": "가로형 제주 생활정보 홍보영상",
+   "scope": [
+    "영상 편집(16:9)",
+    "자막·타이포그래피 정리",
+    "맞춤 썸네일 적용",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-deodeuk-franchise-ad",
+   "title": "더득 - 가맹점 구하는 광고",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "더득",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/YqW-5iwf0g8/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-deodeuk-franchise-ad-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/YqW-5iwf0g8",
+     "name": "더득 - 가맹점 구하는 광고",
+     "thumbnail": "https://i.ytimg.com/vi/YqW-5iwf0g8/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "숏폼 편집",
+    "가맹점 모집",
+    "제주 할인"
+   ],
+   "overview": "제주 카페·베이커리 매장을 예로 들어, 더득 앱에 입점하면 손님에게 어떤 할인 정보가 보이는지 보여 주는 30초 세로형 광고입니다. 앱 화면과 매장 메뉴 사진을 함께 배치해 가맹점 입점을 제안합니다.",
+   "strategy": "첫 장면에서 앱 화면을 세로로 크게 띄우고, 주변에 제주 오션뷰 카페 사진과 \"비싼 제주 대신 득 하자\" 같은 큰 자막을 겹쳐 메시지를 바로 전달했습니다. 할인율과 가격을 숫자로 크게 보여 주어 입점 문의로 이어지게 구성했습니다.",
+   "concept": "제주 로컬 할인 앱의 가맹점 모집형 세로 광고",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "앱 화면 목업 합성",
+    "자막·타이포그래피 정리",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  },
+  {
+   "id": "proj-aitamla-promo-silent",
+   "title": "아이탐라 - 가맹점 홍보영상 (무음)",
+   "category": "video",
+   "categoryLabel": "03. VIDEO DESIGN",
+   "client": "아이탐라",
+   "year": "2026",
+   "image": "https://i.ytimg.com/vi/h5pQv3wt2Ns/hq720.jpg",
+   "gallery": [
+    {
+     "id": "proj-aitamla-promo-silent-v1",
+     "type": "video",
+     "url": "https://youtube.com/shorts/h5pQv3wt2Ns",
+     "name": "아이탐라 - 가맹점 홍보영상 (무음)",
+     "thumbnail": "https://i.ytimg.com/vi/h5pQv3wt2Ns/hq720.jpg",
+     "orientation": "portrait"
+    }
+   ],
+   "tags": [
+    "유튜브 쇼츠",
+    "브랜드 홍보영상",
+    "무음 자막",
+    "제주 생활정보"
+   ],
+   "overview": "아이탐라 앱의 축제·벚꽃 명소·중고차 정보 화면을 겹쳐 보여 주는 31초 세로형 홍보영상입니다. 음원 없이 자막과 화면 전환만으로 내용을 전달하는 무음 버전으로 만들었습니다.",
+   "strategy": "소리 없이도 이해되도록 정보를 모두 자막과 화면 캡처로 전달했습니다. 여러 화면을 겹쳐 배치해 앱 안에 제주 정보가 얼마나 모여 있는지 한눈에 보이게 했고, 세로 9:16에서 앱 화면이 잘리지 않도록 목업 비율을 맞췄습니다.",
+   "concept": "무음으로 보는 제주 생활정보 앱 소개",
+   "scope": [
+    "쇼츠 편집(9:16)",
+    "무음 자막 구성",
+    "앱 화면 목업 합성",
+    "유튜브 업로드·메타데이터 세팅"
+   ],
+   "tools": [
+    "영상 편집",
+    "자막 디자인",
+    "썸네일 제작"
+   ],
+   "featured": false
+  }
+ ]
+}

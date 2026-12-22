@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/content", "destination": "https://soa-eight.vercel.app/api/content" },
+    { "source": "/api/media/:path*", "destination": "https://soa-eight.vercel.app/api/media/:path*" }
+  ]
+}

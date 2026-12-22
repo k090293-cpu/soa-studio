@@ -1,0 +1,29 @@
+{
+  "name": "soa-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "sync:snapshot": "node scripts/sync-snapshot.mjs",
+    "predev": "node scripts/sync-snapshot.mjs",
+    "dev": "vite --port=5180 --host=0.0.0.0",
+    "prebuild": "node scripts/sync-snapshot.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port=5181 --host=0.0.0.0",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.546.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  }
+}
