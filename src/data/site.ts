@@ -126,6 +126,7 @@ export const SERVICE_LINES: ServiceLine[] = [
 
 export const NAV_LINKS = [
   { href: '#work', label: 'WORK' },
+  { href: '#performance', label: 'PERFORMANCE' },
   { href: '#career', label: 'CAREER' },
   { href: '#services', label: 'SERVICES' },
   { href: '#about', label: 'ABOUT' },

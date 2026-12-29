@@ -55,7 +55,7 @@ export default function Nav() {
             </span>
           </a>
 
-          <nav className="hidden items-center gap-8 md:flex" aria-label="주요 메뉴">
+          <nav className="hidden items-center gap-4 md:flex lg:gap-8" aria-label="주요 메뉴">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}

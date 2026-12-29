@@ -16,7 +16,7 @@ export default function About() {
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <SectionHead
-              index="05"
+              index="06"
               kicker="ABOUT"
               title={
                 <>

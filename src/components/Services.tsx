@@ -7,7 +7,7 @@ export default function Services() {
     <section id="services" className="relative border-t border-white/10 bg-base py-20 md:py-28">
       <div className="mx-auto w-full max-w-[1440px] px-5 md:px-10">
         <SectionHead
-          index="04"
+          index="05"
           kicker="SERVICES"
           title={
             <>

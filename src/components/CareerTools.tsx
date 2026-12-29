@@ -9,7 +9,7 @@ export default function CareerTools({ projects }: { projects: Project[] }) {
     <section id="career" className="relative border-t border-white/10 bg-base py-20 md:py-28">
       <div className="mx-auto w-full max-w-[1440px] px-5 md:px-10">
         <SectionHead
-          index="03"
+          index="04"
           kicker="CAREER & TOOLS"
           title={
             <>

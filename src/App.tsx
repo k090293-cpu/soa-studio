@@ -4,6 +4,7 @@ import CareerTools from './components/CareerTools';
 import Footer from './components/Footer';
 import Hero from './components/Hero';
 import Nav from './components/Nav';
+import Performance from './components/Performance';
 import Proof from './components/Proof';
 import Services from './components/Services';
 import Work from './components/Work';
@@ -39,6 +40,7 @@ export default function App() {
         <Hero projects={projects} />
         <Proof projects={projects} />
         <Work projects={projects} updatedAt={updatedAt} />
+        <Performance />
         <CareerTools projects={projects} />
         <Services />
         <About />
