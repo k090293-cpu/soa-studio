@@ -4,6 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
+    { "source": "/note", "destination": "/index.html" },
     { "source": "/api/content", "destination": "https://soa-eight.vercel.app/api/content" },
     { "source": "/api/media/:path*", "destination": "https://soa-eight.vercel.app/api/media/:path*" }
   ]

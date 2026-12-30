@@ -1,5 +1,5 @@
 import { ArrowUpRight, Figma, MessageSquareText, ShoppingBag, Sparkles } from 'lucide-react';
-import { MAILTO, PROCESS_STEPS, SERVICE_LINES, TOOL_TILES } from '../data/site';
+import { PROCESS_STEPS, SERVICE_LINES, TOOL_TILES } from '../data/site';
 import Asterisk from './Asterisk';
 
 function ToolIcon({ icon }: { icon: NonNullable<(typeof TOOL_TILES)[number]['icon']> }) {
@@ -66,7 +66,7 @@ export default function Services() {
               </ul>
 
               <a
-                href={`${MAILTO}&body=${encodeURIComponent(`[${service.title}] 문의드립니다.`)}`}
+                href="#note"
                 className="mt-auto inline-flex items-center gap-1.5 pt-8 text-[13.5px] font-semibold text-ink transition-colors hover:text-accent"
               >
                 이 작업 쪽지 남기기 <ArrowUpRight size={15} aria-hidden="true" />

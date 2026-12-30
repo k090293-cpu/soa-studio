@@ -48,7 +48,7 @@ export default function Hero() {
             <ArrowDownRight size={16} aria-hidden="true" />
           </a>
           <a
-            href="#contact"
+            href="#note"
             className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-[13.5px] font-semibold text-white transition-colors hover:bg-accent-strong md:text-[14.5px]"
           >
             쪽지 남기기

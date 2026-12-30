@@ -61,7 +61,7 @@ export default function Nav() {
           </a>
 
           <nav className="hidden items-center gap-8 md:flex" aria-label="주요 메뉴">
-            {NAV_LINKS.filter((link) => link.href !== '#contact').map((link) => (
+            {NAV_LINKS.filter((link) => link.href !== '#note').map((link) => (
               <a
                 key={link.href}
                 href={link.href}
@@ -71,7 +71,7 @@ export default function Nav() {
               </a>
             ))}
             <a
-              href="#contact"
+              href="#note"
               className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-2.5 text-[13.5px] font-semibold text-white transition-colors hover:bg-accent-strong"
             >
               쪽지 남기기

@@ -117,7 +117,7 @@ export default function Contact() {
 
               <div className="mt-7 flex flex-col gap-2.5 sm:flex-row">
                 <a
-                  href={MAILTO}
+                  href="#note"
                   className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-accent px-5 py-3.5 text-[14px] font-semibold text-white transition-colors hover:bg-accent-strong"
                 >
                   <Mail size={16} aria-hidden="true" />

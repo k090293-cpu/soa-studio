@@ -124,5 +124,5 @@ export const TOOL_TILES: ToolTile[] = [
 export const NAV_LINKS = [
   { href: '#work', label: '작업물' },
   { href: '#services', label: '서비스' },
-  { href: '#contact', label: '쪽지 남기기' },
+  { href: '#note', label: '쪽지 남기기' },
 ];
