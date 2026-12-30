@@ -47,6 +47,7 @@ export default function Note({ onBack }: { onBack: () => void }) {
   const [honey, setHoney] = useState('');
   const [status, setStatus] = useState<Status>('idle');
   const [errorDetail, setErrorDetail] = useState('');
+  const [needsActivation, setNeedsActivation] = useState(false);
   const [copied, setCopied] = useState(false);
   const copyTimer = useRef<number | null>(null);
 
@@ -81,6 +82,7 @@ export default function Note({ onBack }: { onBack: () => void }) {
 
     setStatus('sending');
     setErrorDetail('');
+    setNeedsActivation(false);
 
     try {
       // multipart/form-data(FormData)로 보내 preflight(OPTIONS) 없이 전송합니다.
@@ -120,9 +122,14 @@ export default function Note({ onBack }: { onBack: () => void }) {
         return;
       }
 
-      setErrorDetail(
-        data?.message ? String(data.message) : `서버 응답 오류 (${response.status})`,
-      );
+      const serverMessage = data?.message ? String(data.message) : '';
+      if (/activation|activat/i.test(serverMessage)) {
+        setNeedsActivation(true);
+        setErrorDetail('');
+        setStatus('error');
+        return;
+      }
+      setErrorDetail(serverMessage || `서버 응답 오류 (${response.status})`);
       setStatus('error');
     } catch {
       setErrorDetail('네트워크 연결을 확인한 뒤 다시 시도해 주세요.');
@@ -133,6 +140,7 @@ export default function Note({ onBack }: { onBack: () => void }) {
   const resetForm = () => {
     setStatus('idle');
     setErrorDetail('');
+    setNeedsActivation(false);
   };
 
   return (
@@ -294,10 +302,16 @@ export default function Note({ onBack }: { onBack: () => void }) {
                 role="alert"
                 className="mt-5 rounded-xl border border-accent/30 bg-accent/5 p-4 text-[13.5px] leading-[1.7] text-ink"
               >
-                <p className="font-semibold text-accent">쪽지를 보내지 못했어요.</p>
+                <p className="font-semibold text-accent">
+                  {needsActivation ? '쪽지함이 아직 활성화 전이에요.' : '쪽지를 보내지 못했어요.'}
+                </p>
                 <p className="mt-1 break-keep text-muted">
-                  잠시 후 다시 시도하거나, 아래 이메일로 같은 내용을 보내 주세요.
-                  {errorDetail ? <span className="block text-[12px] text-subtle">({errorDetail})</span> : null}
+                  {needsActivation
+                    ? '소아디자이너가 메일함에서 활성화 링크를 확인하고 있어요. 급한 문의는 아래 이메일로 보내 주세요.'
+                    : '잠시 후 다시 시도하거나, 아래 이메일로 같은 내용을 보내 주세요.'}
+                  {errorDetail && !needsActivation ? (
+                    <span className="block text-[12px] text-subtle">({errorDetail})</span>
+                  ) : null}
                 </p>
                 <div className="mt-3 flex flex-wrap items-center gap-2">
                   <a
