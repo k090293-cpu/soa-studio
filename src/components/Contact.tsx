@@ -1,6 +1,7 @@
 import { Check, Copy, Mail, Phone } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { EMAIL, MAILTO, PHONE, PHONE_TEL, TOTAL_CAREER } from '../data/site';
+import Asterisk from './Asterisk';
 
 async function copyText(text: string): Promise<boolean> {
   try {
@@ -53,16 +54,24 @@ export default function Contact() {
       <div className="mx-auto w-full max-w-6xl px-5 md:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-6">
-            <p className="text-[13px] font-semibold text-accent md:text-[14px]">문의하기</p>
-            <h2 className="mt-2 break-keep text-[clamp(1.8rem,3.4vw,2.6rem)] font-extrabold leading-[1.2] tracking-[-0.035em] text-ink">
+            <div className="flex items-center gap-3">
+              <Asterisk spokes={7} className="h-7 w-7 shrink-0 text-accent md:h-9 md:w-9" />
+              <h2 className="font-display text-[clamp(2rem,4.6vw,3.5rem)] font-bold leading-none tracking-[-0.02em] text-ink">
+                Contact.
+              </h2>
+              <span className="pb-0.5 text-[13.5px] font-semibold text-subtle md:text-[15px]">
+                문의하기
+              </span>
+            </div>
+            <p className="mt-6 break-keep text-[clamp(1.35rem,2.6vw,2rem)] font-extrabold leading-[1.3] tracking-[-0.03em] text-ink">
               작업 의뢰는 편하게 연락 주세요
-            </h2>
+            </p>
             <p className="mt-4 max-w-[520px] break-keep text-[15px] leading-[1.75] text-muted md:text-[16px]">
               메일이나 전화로 작업 내용과 일정, 참고 자료를 알려 주시면 확인하는 대로 빠르게
               답장드립니다.
             </p>
 
-            <dl className="mt-8 grid grid-cols-2 gap-4 border-t border-hair pt-6 text-[14px] sm:grid-cols-3">
+            <dl className="mt-8 grid grid-cols-2 gap-4 border-t border-ink/80 pt-6 text-[14px] sm:grid-cols-3">
               <div>
                 <dt className="text-[12px] text-subtle">이름</dt>
                 <dd className="mt-1 font-semibold text-ink">김소아</dd>
@@ -99,8 +108,8 @@ export default function Contact() {
                     aria-live="polite"
                     className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-[12px] font-medium transition-colors ${
                       copied === 'email'
-                        ? 'border-ink bg-ink text-white'
-                        : 'border-hair text-muted hover:border-ink/40 hover:text-ink'
+                        ? 'border-accent bg-accent text-white'
+                        : 'border-hair text-muted hover:border-accent hover:text-accent'
                     }`}
                   >
                     {copied === 'email' ? <Check size={13} /> : <Copy size={13} />}
@@ -124,8 +133,8 @@ export default function Contact() {
                     aria-live="polite"
                     className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-[12px] font-medium transition-colors ${
                       copied === 'phone'
-                        ? 'border-ink bg-ink text-white'
-                        : 'border-hair text-muted hover:border-ink/40 hover:text-ink'
+                        ? 'border-accent bg-accent text-white'
+                        : 'border-hair text-muted hover:border-accent hover:text-accent'
                     }`}
                   >
                     {copied === 'phone' ? <Check size={13} /> : <Copy size={13} />}
@@ -137,16 +146,16 @@ export default function Contact() {
               <div className="mt-7 flex flex-col gap-2.5 sm:flex-row">
                 <a
                   href={MAILTO}
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-ink px-5 py-3.5 text-[14px] font-semibold text-white transition-colors hover:bg-[#2a2a2a]"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-accent px-5 py-3.5 text-[14px] font-semibold text-white transition-colors hover:bg-accent-strong"
                 >
-                  <Mail size={16} />
+                  <Mail size={16} aria-hidden="true" />
                   메일 보내기
                 </a>
                 <a
                   href={PHONE_TEL}
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-hair bg-white px-5 py-3.5 text-[14px] font-semibold text-ink transition-colors hover:border-ink/40"
+                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-ink bg-white px-5 py-3.5 text-[14px] font-semibold text-ink transition-colors hover:bg-ink hover:text-white"
                 >
-                  <Phone size={16} />
+                  <Phone size={16} aria-hidden="true" />
                   전화 걸기
                 </a>
               </div>

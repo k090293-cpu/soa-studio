@@ -3,6 +3,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Hero from './components/Hero';
 import Nav from './components/Nav';
+import Profile from './components/Profile';
 import Services from './components/Services';
 import Work from './components/Work';
 import snapshot from './data/projectsSnapshot.json';
@@ -34,7 +35,8 @@ export default function App() {
     <div className="min-h-screen bg-base text-ink">
       <Nav />
       <main>
-        <Hero projects={projects} />
+        <Hero />
+        <Profile projectCount={projects.length} />
         <Work projects={projects} updatedAt={updatedAt} />
         <Services />
         <Contact />

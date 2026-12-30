@@ -90,6 +90,38 @@ export const CATEGORY_KO: Record<string, string> = {
   ai: 'AI',
 };
 
+/** 작업물 상세 스펙 표의 '역할' 문구 — 카테고리별 */
+export const ROLE_BY_CATEGORY: Record<string, string> = {
+  web: '상세페이지 · 웹 디자이너',
+  promotion: '배너 · 마케팅 디자이너',
+  video: '영상 기획 · 편집 디자이너',
+  ai: 'AI 콘텐츠 디자이너',
+};
+
+export interface ToolTile {
+  /** 타일 안 글자 표기 (Adobe 계열은 Ps·Ai·Pr·Ae) */
+  mark: string;
+  /** 글자 대신 아이콘을 쓸 때 */
+  icon?: 'figma' | 'store' | 'sparkles' | 'chat';
+  name: string;
+  usage: string;
+}
+
+/**
+ * 실제 작업물 데이터와 이력서에서 확인된 툴만 표시합니다.
+ *  · 가짜 숙련도 퍼센트 수치는 넣지 않습니다.
+ */
+export const TOOL_TILES: ToolTile[] = [
+  { mark: 'Ps', name: 'Adobe Photoshop', usage: '제품 컷 보정 · 합성' },
+  { mark: 'Ai', name: 'Adobe Illustrator', usage: '배너 · 상세페이지 그래픽' },
+  { mark: 'Pr', name: 'Adobe Premiere Pro', usage: '영상 컷 편집 · 자막' },
+  { mark: 'Ae', name: 'Adobe After Effects', usage: '모션 그래픽 · 전환 효과' },
+  { icon: 'figma', mark: 'Figma', name: 'Figma', usage: '웹 · UI 레이아웃' },
+  { icon: 'store', mark: 'Cafe24', name: 'Cafe24 · 스마트스토어', usage: '쇼핑몰 상세페이지' },
+  { icon: 'sparkles', mark: 'AI', name: 'AI 이미지 · 영상', usage: '생성형 컷 · 숏폼' },
+  { icon: 'chat', mark: 'GPT', name: 'ChatGPT', usage: '카피 · 기획 정리' },
+];
+
 /** 상단 메뉴 — 3개만 깔끔하게 */
 export const NAV_LINKS = [
   { href: '#work', label: '작업물' },

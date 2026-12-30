@@ -1,22 +1,43 @@
 @import "tailwindcss";
 
 /* ============================================================================
-   Soa Studio — 밝고 깔끔한 프리랜서 포트폴리오
+   Soa Studio — 블랙 & 레드 프리랜서 포트폴리오
    · 한글 본문: Pretendard (index.html CDN)
-   · 배경 #FFFFFF / #F8F8F7 · 텍스트 #111111 / #525252 · 헤어라인 #EAEAE6
-   · 포인트 #1C5D4C (절제해서 사용)
+   · 영문 디스플레이: Fredoka · 서명 스크립트: Caveat (public/fonts 자체 호스팅)
+   · 배경 #FFFFFF / #F7F7F5 · 잉크 #111111 · 보조 #555555 · 헤어라인 #E5E5E5
+   · 포인트 레드 #D92B2B (호버 #B91C1C)
    ========================================================================== */
+@font-face {
+  font-family: 'Fredoka';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/fredoka-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/caveat-latin.woff2') format('woff2');
+}
+
 @theme {
   --color-base: #ffffff;
-  --color-surface: #f8f8f7;
+  --color-surface: #f7f7f5;
   --color-ink: #111111;
-  --color-muted: #525252;
-  --color-subtle: #8a8a85;
-  --color-hair: #eaeae6;
-  --color-accent: #1c5d4c;
+  --color-muted: #555555;
+  --color-subtle: #8a8a8a;
+  --color-hair: #e5e5e5;
+  --color-accent: #d92b2b;
+  --color-accent-strong: #b91c1c;
 
   --font-sans: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui,
     Roboto, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  --font-display: 'Fredoka', 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont,
+    system-ui, sans-serif;
+  --font-script: 'Caveat', 'Pretendard Variable', cursive;
 }
 
 @layer base {
@@ -53,7 +74,7 @@
   }
 
   ::selection {
-    background: #111111;
+    background: #d92b2b;
     color: #ffffff;
   }
 

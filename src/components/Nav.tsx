@@ -1,6 +1,7 @@
 import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { EMAIL, NAV_LINKS, PHONE } from '../data/site';
+import Asterisk from './Asterisk';
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
@@ -47,10 +48,16 @@ export default function Nav() {
         <div className="mx-auto flex h-[68px] w-full max-w-6xl items-center justify-between px-5 md:h-[76px] md:px-8">
           <a
             href="#home"
-            className="text-[18px] font-extrabold leading-none tracking-[-0.02em] text-ink md:text-[19px]"
+            className="group inline-flex items-center gap-2 leading-none"
             aria-label="Soa Studio 홈으로"
           >
-            Soa Studio
+            <Asterisk
+              spokes={8}
+              className="h-[17px] w-[17px] text-accent transition-transform duration-500 group-hover:rotate-90"
+            />
+            <span className="font-display text-[19px] font-semibold tracking-[-0.01em] text-ink md:text-[20px]">
+              Soa Studio
+            </span>
           </a>
 
           <nav className="hidden items-center gap-8 md:flex" aria-label="주요 메뉴">
@@ -58,14 +65,14 @@ export default function Nav() {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-[14px] font-medium text-muted transition-colors hover:text-ink"
+                className="text-[14px] font-medium text-muted transition-colors hover:text-accent"
               >
                 {link.label}
               </a>
             ))}
             <a
               href="#contact"
-              className="inline-flex items-center justify-center rounded-full bg-ink px-5 py-2.5 text-[13.5px] font-semibold text-white transition-colors hover:bg-[#2a2a2a]"
+              className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-2.5 text-[13.5px] font-semibold text-white transition-colors hover:bg-accent-strong"
             >
               문의하기
             </a>
@@ -74,7 +81,7 @@ export default function Nav() {
           <button
             type="button"
             onClick={() => setOpen((value) => !value)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-hair text-ink transition-colors hover:border-ink/40 md:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-hair text-ink transition-colors hover:border-accent hover:text-accent md:hidden"
             aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
             aria-expanded={open}
             aria-controls="mobile-menu"
@@ -95,17 +102,18 @@ export default function Nav() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="border-b border-hair py-5 text-[22px] font-bold tracking-[-0.02em] text-ink"
+                className="flex items-center justify-between border-b border-hair py-5 text-[22px] font-bold tracking-[-0.02em] text-ink transition-colors hover:text-accent"
               >
                 {link.label}
+                <Asterisk spokes={7} className="h-4 w-4 text-accent" />
               </a>
             ))}
           </nav>
           <div className="mt-auto pt-8 text-[13px] leading-[1.8] text-muted">
-            <a href={`mailto:${EMAIL}`} className="block hover:text-ink">
+            <a href={`mailto:${EMAIL}`} className="block hover:text-accent">
               {EMAIL}
             </a>
-            <a href={`tel:${PHONE.replace(/[^0-9]/g, '')}`} className="block hover:text-ink">
+            <a href={`tel:${PHONE.replace(/[^0-9]/g, '')}`} className="block hover:text-accent">
               {PHONE}
             </a>
           </div>
