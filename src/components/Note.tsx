@@ -83,27 +83,33 @@ export default function Note({ onBack }: { onBack: () => void }) {
     setErrorDetail('');
 
     try {
+      // multipart/form-data(FormData)로 보내 preflight(OPTIONS) 없이 전송합니다.
+      const formData = new FormData();
+      formData.append('이름 / 업체명', name.trim());
+      formData.append('회신 연락처', contact.trim());
+      formData.append('문의 종류', type || '기타');
+      formData.append('쪽지 내용', message.trim());
+      formData.append(
+        '_subject',
+        `[Soa Studio] 새 쪽지 — ${name.trim()}${type ? ` / ${type}` : ''} [${new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' })}]`,
+      );
+      formData.append('_template', 'table');
+      formData.append('_captcha', 'false');
+      formData.append('_honey', honey);
+
       const response = await fetch(FORM_ENDPOINT, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({
-          '이름 / 업체명': name.trim(),
-          '회신 연락처': contact.trim(),
-          '문의 종류': type || '기타',
-          '쪽지 내용': message.trim(),
-          _subject: `[Soa Studio] 새 쪽지 — ${name.trim()}${type ? ` / ${type}` : ''}`,
-          _template: 'table',
-          _captcha: 'false',
-          _honey: honey,
-        }),
+        headers: { Accept: 'application/json' },
+        body: formData,
       });
 
-      const data = (await response.json().catch(() => null)) as
-        | { success?: string | boolean; message?: string }
-        | null;
+      const raw = await response.text().catch(() => '');
+      let data: { success?: string | boolean; message?: string } | null = null;
+      try {
+        data = raw ? (JSON.parse(raw) as { success?: string | boolean; message?: string }) : null;
+      } catch {
+        data = null;
+      }
 
       if (response.ok && data && String(data.success) === 'true') {
         setStatus('success');
