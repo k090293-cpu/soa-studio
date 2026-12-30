@@ -54,7 +54,7 @@ export default function Nav() {
           </a>
 
           <nav className="hidden items-center gap-8 md:flex" aria-label="주요 메뉴">
-            {NAV_LINKS.slice(0, 3).map((link) => (
+            {NAV_LINKS.filter((link) => link.href !== '#contact').map((link) => (
               <a
                 key={link.href}
                 href={link.href}

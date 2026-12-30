@@ -40,7 +40,7 @@ export default function Hero({ projects }: { projects: Project[] }) {
           </a>
         </div>
 
-        <dl className="mt-14 grid max-w-[640px] grid-cols-3 gap-4 border-t border-hair pt-8 md:mt-20 md:gap-8 md:pt-10">
+        <dl className="mt-14 grid max-w-[440px] grid-cols-2 gap-4 border-t border-hair pt-8 md:mt-20 md:gap-8 md:pt-10">
           <div>
             <dt className="sr-only">경력</dt>
             <dd className="text-[28px] font-extrabold leading-none tracking-[-0.04em] text-ink md:text-[42px]">
@@ -55,13 +55,6 @@ export default function Hero({ projects }: { projects: Project[] }) {
               <span className="align-baseline text-[0.62em] font-bold">+</span>
             </dd>
             <dd className="mt-2.5 text-[13px] text-muted md:text-[14px]">프로젝트</dd>
-          </div>
-          <div>
-            <dt className="sr-only">운영 채널</dt>
-            <dd className="text-[28px] font-extrabold leading-none tracking-[-0.04em] text-ink md:text-[42px]">
-              4개
-            </dd>
-            <dd className="mt-2.5 text-[13px] text-muted md:text-[14px]">운영 채널</dd>
           </div>
         </dl>
       </div>

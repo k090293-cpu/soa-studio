@@ -3,7 +3,6 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Hero from './components/Hero';
 import Nav from './components/Nav';
-import Performance from './components/Performance';
 import Services from './components/Services';
 import Work from './components/Work';
 import snapshot from './data/projectsSnapshot.json';
@@ -37,7 +36,6 @@ export default function App() {
       <main>
         <Hero projects={projects} />
         <Work projects={projects} updatedAt={updatedAt} />
-        <Performance />
         <Services />
         <Contact />
       </main>

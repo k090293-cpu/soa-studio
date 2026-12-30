@@ -90,10 +90,9 @@ export const CATEGORY_KO: Record<string, string> = {
   ai: 'AI',
 };
 
-/** 상단 메뉴 — 4개만 깔끔하게 */
+/** 상단 메뉴 — 3개만 깔끔하게 */
 export const NAV_LINKS = [
   { href: '#work', label: '작업물' },
-  { href: '#performance', label: '성과' },
   { href: '#services', label: '서비스' },
   { href: '#contact', label: '문의하기' },
 ];
