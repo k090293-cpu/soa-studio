@@ -1,6 +1,6 @@
 import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { EMAIL, NAV_LINKS, PHONE } from '../data/site';
+import { EMAIL, NAV_LINKS } from '../data/site';
 import Asterisk from './Asterisk';
 
 export default function Nav() {
@@ -74,7 +74,7 @@ export default function Nav() {
               href="#contact"
               className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-2.5 text-[13.5px] font-semibold text-white transition-colors hover:bg-accent-strong"
             >
-              문의하기
+              쪽지 남기기
             </a>
           </nav>
 
@@ -112,9 +112,6 @@ export default function Nav() {
           <div className="mt-auto pt-8 text-[13px] leading-[1.8] text-muted">
             <a href={`mailto:${EMAIL}`} className="block hover:text-accent">
               {EMAIL}
-            </a>
-            <a href={`tel:${PHONE.replace(/[^0-9]/g, '')}`} className="block hover:text-accent">
-              {PHONE}
             </a>
           </div>
         </div>

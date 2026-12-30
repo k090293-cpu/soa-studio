@@ -69,7 +69,7 @@ export default function Services() {
                 href={`${MAILTO}&body=${encodeURIComponent(`[${service.title}] 문의드립니다.`)}`}
                 className="mt-auto inline-flex items-center gap-1.5 pt-8 text-[13.5px] font-semibold text-ink transition-colors hover:text-accent"
               >
-                이 작업 문의하기 <ArrowUpRight size={15} aria-hidden="true" />
+                이 작업 쪽지 남기기 <ArrowUpRight size={15} aria-hidden="true" />
               </a>
             </article>
           ))}

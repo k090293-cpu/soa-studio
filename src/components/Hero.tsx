@@ -5,7 +5,7 @@ import ContactStrip from './ContactStrip';
 /**
  * PDF 1페이지(표지) 오마주 —
  * 화이트 여백 · 레드 트래킹 라벨 · 초대형 레드 "Portfoli✱" 워드마크 위에
- * 겹치는 블랙 스크립트 서명 "Soa Kim" · 하단 연락처 바.
+ * 겹치는 블랙 스크립트 서명 "Soa Designer" · 하단 연락처 바.
  */
 export default function Hero() {
   return (
@@ -18,7 +18,7 @@ export default function Hero() {
         <div className="relative mt-8 md:mt-12">
           <h1
             className="flex items-center justify-center whitespace-nowrap font-display text-[clamp(3.3rem,13.2vw,11.5rem)] font-bold leading-[0.88] tracking-[-0.045em] text-accent"
-            aria-label="Portfoli — 프리랜서 디자이너 김소아 포트폴리오"
+            aria-label="Portfoli — 프리랜서 디자이너 소아디자이너 포트폴리오"
           >
             <span aria-hidden="true">Portfoli</span>
             <Asterisk
@@ -30,7 +30,7 @@ export default function Hero() {
             aria-hidden="true"
             className="pointer-events-none absolute left-1/2 top-[84%] -translate-x-1/2 -translate-y-1/2 -rotate-[5deg] whitespace-nowrap font-script text-[clamp(2.2rem,6.8vw,5.8rem)] font-semibold leading-none text-ink md:top-[70%]"
           >
-            Soa Kim
+            Soa Designer
           </span>
         </div>
 
@@ -51,7 +51,7 @@ export default function Hero() {
             href="#contact"
             className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-[13.5px] font-semibold text-white transition-colors hover:bg-accent-strong md:text-[14.5px]"
           >
-            작업 의뢰하기
+            쪽지 남기기
             <ArrowRight size={16} aria-hidden="true" />
           </a>
         </div>

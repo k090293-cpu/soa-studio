@@ -5,8 +5,6 @@
  */
 
 export const EMAIL = 'cuvely_@naver.com';
-export const PHONE = '010-7302-9392';
-export const PHONE_TEL = 'tel:01073029392';
 export const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent('작업 문의 — Soa Studio')}`;
 export const TOTAL_CAREER = '7년';
 
@@ -63,7 +61,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
   {
     step: '01',
     title: '문의',
-    description: '메일이나 전화로 작업 내용과 일정, 참고 자료를 보내 주세요.',
+    description: '쪽지로 작업 내용과 일정, 참고 자료를 보내 주세요.',
   },
   {
     step: '02',
@@ -126,5 +124,5 @@ export const TOOL_TILES: ToolTile[] = [
 export const NAV_LINKS = [
   { href: '#work', label: '작업물' },
   { href: '#services', label: '서비스' },
-  { href: '#contact', label: '문의하기' },
+  { href: '#contact', label: '쪽지 남기기' },
 ];

@@ -4,7 +4,7 @@ import ContactStrip from './ContactStrip';
 
 /**
  * PDF 2페이지(프로필) 오마주 —
- * 왼쪽 타원형 프레임 안 김소아 실제 증명사진 · 오른쪽 "✱디자이너 김소아입니다." 헤드라인,
+ * 왼쪽 타원형 프레임 안 소아디자이너 실제 증명사진 · 오른쪽 "✱소아디자이너입니다." 헤드라인,
  * 담백한 소개 4줄, 레드 원형 아이콘 연락처, 요약 배지.
  */
 export default function Profile({ projectCount }: { projectCount: number }) {
@@ -15,7 +15,7 @@ export default function Profile({ projectCount }: { projectCount: number }) {
           <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[50%] border border-hair bg-surface">
             <img
               src="/profile-soa.jpg"
-              alt="프리랜서 디자이너 김소아 프로필 사진"
+              alt="프리랜서 디자이너 소아디자이너 프로필 사진"
               width={1000}
               height={1500}
               loading="eager"
@@ -36,7 +36,7 @@ export default function Profile({ projectCount }: { projectCount: number }) {
               spokes={7}
               className="mr-2 inline-block h-[0.66em] w-[0.66em] -translate-y-[0.05em] text-accent lg:hidden"
             />
-            디자이너 <span className="text-accent">김소아</span>입니다.
+            <span className="text-accent">소아디자이너</span>입니다.
           </h2>
 
           <div className="mt-6 space-y-1 text-[14.5px] leading-[1.8] text-muted md:mt-8 md:text-[17px] md:leading-[1.85]">

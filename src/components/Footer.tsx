@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="inline-flex items-center gap-2 text-[13px] text-muted">
           <Asterisk spokes={8} className="h-3.5 w-3.5 shrink-0 text-accent" />
           <span>
-            © 2026 Soa Studio · 김소아 ·{' '}
+            © 2026 Soa Studio · 소아디자이너 ·{' '}
             <a href={`mailto:${EMAIL}`} className="transition-colors hover:text-accent">
               {EMAIL}
             </a>
