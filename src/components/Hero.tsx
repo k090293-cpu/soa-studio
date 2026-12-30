@@ -154,9 +154,6 @@ export default function Hero({ projects }: { projects: Project[] }) {
           <p className="hero-rise hero-rise-delay-3 mt-7 max-w-[460px] break-keep text-[14.5px] leading-[1.78] text-white/70 md:mt-8 md:text-[16.5px]">
             상세페이지·프로모션·숏폼·AI 이미지·영상까지 — 7년 차 디자이너 김소아의 스튜디오.
           </p>
-          <p className="hero-rise hero-rise-delay-3 mt-3 font-mono text-[10.5px] tracking-[0.14em] text-white/45 md:text-[11px]">
-            ( 사람들이 멈춰 서는 디자인 )
-          </p>
         </div>
 
         <div className="hero-rise hero-rise-delay-3 mt-9 flex flex-col gap-5 md:mt-14 md:flex-row md:items-end md:justify-between">
