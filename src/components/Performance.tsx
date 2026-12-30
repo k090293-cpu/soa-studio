@@ -17,6 +17,13 @@ import SectionHead from './SectionHead';
  *  · 수치는 src/data/performance.ts 의 원문 값만 그대로 출력합니다 (임의 추정 없음)
  */
 
+const platformWithKo = (platform: string): string => {
+  const key = platform.toLowerCase();
+  if (key === 'youtube') return 'YOUTUBE (유튜브)';
+  if (key === 'instagram') return 'INSTAGRAM (인스타그램)';
+  return platform.toUpperCase();
+};
+
 const NoteLines = ({ lines }: { lines: string[] }) => (
   <>
     {lines.map((line) => (
@@ -40,7 +47,7 @@ function SummaryCard({ channel: c }: { channel: PerformanceChannel }) {
               {c.name}
             </h3>
             <div className="mt-1 font-mono text-[10.5px] leading-snug tracking-[0.06em] text-white/40">
-              {c.platform.toUpperCase()} · {c.channelName}
+              {platformWithKo(c.platform)} · {c.channelName}
             </div>
           </div>
         </div>
@@ -126,7 +133,7 @@ function DetailCard({ channel: c }: { channel: PerformanceChannel }) {
 
       <div className="mt-4 md:mt-5">
         <div className="font-mono text-[10.5px] tracking-[0.14em] text-white/40">
-          {c.platform.toUpperCase()} · {c.channelName}
+          {platformWithKo(c.platform)} · {c.channelName}
         </div>
         <h3 className="mt-1.5 text-[24px] font-extrabold leading-[1.1] tracking-[-0.035em] text-ink md:text-[30px]">
           {c.name}
@@ -238,7 +245,7 @@ export default function Performance() {
       <div className="mx-auto w-full max-w-[1440px] px-5 md:px-10">
         <SectionHead
           index="03"
-          kicker="PERFORMANCE"
+          kicker="PERFORMANCE (성과)"
           title={
             <span id="performance-title">
               광고 없이 만든{' '}
@@ -246,7 +253,7 @@ export default function Performance() {
             </span>
           }
           desc="유튜브 3개 채널과 인스타그램 릴스를 직접 운영·제작하며 남긴 기록입니다. 유튜브 3개 채널은 모두 광고 없이 운영했습니다."
-          aside={`YOUTUBE ${PERFORMANCE_BASIS.youtube} · INSTAGRAM ${PERFORMANCE_BASIS.instagram}`}
+          aside={`YOUTUBE (유튜브) ${PERFORMANCE_BASIS.youtube} · INSTAGRAM (인스타그램) ${PERFORMANCE_BASIS.instagram}`}
         />
 
         {/* 기준일 · 운영 원칙 */}
@@ -268,10 +275,10 @@ export default function Performance() {
         {/* ── 1. 한눈에 보는 성과 요약표 ─────────────────────────────── */}
         <div className="mt-10 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 md:mt-12">
           <div className="font-mono text-[10.5px] tracking-[0.2em] text-white/40 md:text-[11px]">
-            <span className="text-white/75">PERFORMANCE TABLE</span> — 한눈에 보는 성과표
+            <span className="text-white/75">PERFORMANCE TABLE</span> (성과표) — 한눈에 보는 성과표
           </div>
           <div className="font-mono text-[10px] tracking-[0.16em] text-white/35">
-            4 CHANNELS · 유튜브 3 · 인스타그램 1
+            4 CHANNELS (채널 4) · 유튜브 3 · 인스타그램 1
           </div>
         </div>
 
@@ -322,7 +329,7 @@ export default function Performance() {
                           {c.name}
                         </div>
                         <div className="mt-1 font-mono text-[10.5px] leading-[1.5] tracking-[0.06em] text-white/40">
-                          {c.platform.toUpperCase()} · {c.channelName}
+                          {platformWithKo(c.platform)} · {c.channelName}
                         </div>
                       </div>
                     </div>
@@ -399,7 +406,7 @@ export default function Performance() {
         <div className="mt-12 md:mt-16">
           <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-white/10 pb-3">
             <div className="font-mono text-[10.5px] tracking-[0.2em] text-white/40 md:text-[11px]">
-              <span className="text-white/75">CHANNEL DETAIL</span> — 채널별 상세 성과
+              <span className="text-white/75">CHANNEL DETAIL</span> (채널 상세) — 채널별 상세 성과
             </div>
             <div className="font-mono text-[10px] tracking-[0.16em] text-white/35">01 — 04</div>
           </div>

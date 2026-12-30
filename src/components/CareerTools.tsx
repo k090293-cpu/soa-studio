@@ -10,7 +10,7 @@ export default function CareerTools({ projects }: { projects: Project[] }) {
       <div className="mx-auto w-full max-w-[1440px] px-5 md:px-10">
         <SectionHead
           index="04"
-          kicker="CAREER & TOOLS"
+          kicker="CAREER & TOOLS (경력 · 툴)"
           title={
             <>
               함께한 브랜드 &amp; 사용하는{' '}
@@ -24,7 +24,7 @@ export default function CareerTools({ projects }: { projects: Project[] }) {
           <div className="lg:col-span-7">
             <div className="flex items-center justify-between font-mono text-[10px] tracking-[0.2em] text-white/40">
               <span>CAREER — 실무 경력 5곳</span>
-              <span className="text-white/30">2018 — NOW</span>
+              <span className="text-white/30">2018 — NOW (현재)</span>
             </div>
             <ul className="mt-5 border-t border-white/10">
               {CAREERS.map((career, index) => (
@@ -78,7 +78,7 @@ export default function CareerTools({ projects }: { projects: Project[] }) {
         <div className="mt-14 border-t border-white/10 pt-10 md:mt-16">
           <div className="flex items-center justify-between font-mono text-[10px] tracking-[0.2em] text-white/40">
             <span>TOGETHER WITH — 함께한 브랜드</span>
-            <span className="text-white/30">{BRANDS.length} BRANDS</span>
+            <span className="text-white/30">{BRANDS.length} BRANDS (브랜드 {BRANDS.length})</span>
           </div>
           <div className="mt-5 flex flex-wrap gap-2">
             {BRANDS.map((brand) => (

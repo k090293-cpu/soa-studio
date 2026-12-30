@@ -131,7 +131,7 @@ export default function Hero({ projects }: { projects: Project[] }) {
 
       <div className="relative z-10 mx-auto flex min-h-[100svh] w-full max-w-[1440px] flex-col px-5 pb-7 pt-[104px] md:px-10 md:pb-10 md:pt-[128px]">
         <div className="hero-rise hidden justify-end font-mono text-[10px] tracking-[0.22em] text-white/45 md:flex">
-          SELECTED WORKS · 2018 — 2026 · {projects.length} WORKS
+          SELECTED WORKS (선별 작업물) · 2018 — 2026 · {projects.length} WORKS ({projects.length}건)
         </div>
 
         <div className="flex-1" aria-hidden="true" />
@@ -153,6 +153,9 @@ export default function Hero({ projects }: { projects: Project[] }) {
 
           <p className="hero-rise hero-rise-delay-3 mt-7 max-w-[460px] break-keep text-[14.5px] leading-[1.78] text-white/70 md:mt-8 md:text-[16.5px]">
             상세페이지·프로모션·숏폼·AI 이미지·영상까지 — 7년 차 디자이너 김소아의 스튜디오.
+          </p>
+          <p className="hero-rise hero-rise-delay-3 mt-3 font-mono text-[10.5px] tracking-[0.14em] text-white/45 md:text-[11px]">
+            ( 사람들이 멈춰 서는 디자인 )
           </p>
         </div>
 
@@ -201,7 +204,7 @@ export default function Hero({ projects }: { projects: Project[] }) {
             href="#proof"
             className="hidden shrink-0 items-center gap-3 font-mono text-[10px] tracking-[0.2em] text-white/50 transition-colors hover:text-white md:inline-flex"
           >
-            <span>SCROLL TO EXPLORE</span>
+            <span>SCROLL TO EXPLORE (아래로 스크롤)</span>
             <span className="relative inline-block h-10 w-px overflow-hidden bg-white/20">
               <span className="absolute inset-x-0 top-0 h-1/2 animate-bounce bg-white/80" />
             </span>

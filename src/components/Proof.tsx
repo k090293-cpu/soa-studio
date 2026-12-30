@@ -29,14 +29,14 @@ export default function Proof({ projects }: { projects: Project[] }) {
   const stats: Stat[] = [
     {
       code: 'A / 01',
-      en: 'EXPERIENCE',
+      en: 'EXPERIENCE (경력)',
       value: TOTAL_CAREER,
       label: '실무 경력',
       note: 'SINCE 2018 · 경력표 기준',
     },
     {
       code: 'A / 02',
-      en: 'ARCHIVE',
+      en: 'ARCHIVE (작업물)',
       value: String(projects.length),
       unit: '건',
       label: '누적 포트폴리오',
@@ -44,7 +44,7 @@ export default function Proof({ projects }: { projects: Project[] }) {
     },
     {
       code: 'A / 03',
-      en: 'VIDEO',
+      en: 'VIDEO (영상)',
       value: String(videoCount),
       unit: '편',
       label: '영상 · AI 숏폼',
@@ -52,11 +52,11 @@ export default function Proof({ projects }: { projects: Project[] }) {
     },
     {
       code: 'A / 04',
-      en: 'FIELDS',
+      en: 'FIELDS (분야)',
       value: String(fieldCount),
       unit: '개',
       label: '핵심 분야',
-      note: 'DETAIL · PROMOTION · VIDEO · AI',
+      note: 'DETAIL · PROMOTION · VIDEO · AI (상세·프로모션·영상·AI)',
     },
   ];
 
@@ -65,7 +65,7 @@ export default function Proof({ projects }: { projects: Project[] }) {
       <div className="mx-auto w-full max-w-[1440px] px-5 md:px-10">
         <SectionHead
           index="01"
-          kicker="PROOF"
+          kicker="PROOF (핵심 지표)"
           title={
             <>
               숫자로 보는{' '}

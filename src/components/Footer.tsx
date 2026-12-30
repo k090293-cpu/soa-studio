@@ -51,7 +51,7 @@ export default function Footer() {
       <div className="mx-auto w-full max-w-[1440px] px-5 py-16 md:px-10 md:py-20">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <div className="font-mono text-[10px] tracking-[0.24em] text-white/40">CONTACT</div>
+            <div className="font-mono text-[10px] tracking-[0.24em] text-white/40">CONTACT (연락처)</div>
             <h2 className="mt-5 max-w-[720px] break-keep text-[clamp(2rem,4.4vw,3.9rem)] font-extrabold leading-[1.04] tracking-[-0.045em] text-ink">
               함께{' '}
               <span className="font-serif font-normal italic tracking-[-0.01em]">stop</span> 할
@@ -60,7 +60,7 @@ export default function Footer() {
           </div>
 
           <div className="w-full lg:col-span-5 lg:justify-self-end">
-            <div className="font-mono text-[10px] tracking-[0.24em] text-white/40">EMAIL</div>
+            <div className="font-mono text-[10px] tracking-[0.24em] text-white/40">EMAIL (이메일)</div>
             <div className="mt-3 flex flex-wrap items-center gap-2.5">
               <a
                 href={MAILTO}
@@ -109,7 +109,7 @@ export default function Footer() {
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[10px] tracking-[0.16em] text-white/45">
             {NAV_LINKS.map((link) => (
               <a key={link.href} href={link.href} className="transition-colors hover:text-white">
-                {link.label}
+                {link.label} ({link.ko})
               </a>
             ))}
             <a
@@ -121,7 +121,7 @@ export default function Footer() {
               soa-eight.vercel.app ↗
             </a>
             <a href="#home" className="transition-colors hover:text-white">
-              BACK TO TOP ↑
+              BACK TO TOP (맨 위로) ↑
             </a>
           </div>
         </div>

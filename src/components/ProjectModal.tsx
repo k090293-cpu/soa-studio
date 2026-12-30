@@ -1,6 +1,7 @@
 import { ArrowUpRight, X } from 'lucide-react';
 import { useEffect, useMemo, useRef } from 'react';
 import { getGalleryImages, getVideoInfo, mediaUrl } from '../lib/projects';
+import { CATEGORY_KO } from '../data/site';
 import type { Project } from '../types';
 
 export default function ProjectModal({
@@ -57,15 +58,18 @@ export default function ProjectModal({
       <div className="relative flex h-[94svh] w-full max-w-[1180px] flex-col overflow-hidden rounded-2xl border border-white/15 bg-[#111114] shadow-[0_30px_120px_rgba(0,0,0,0.7)] md:h-[min(88svh,840px)]">
         <div className="flex shrink-0 items-center justify-between gap-4 border-b border-white/10 px-4 py-3 md:px-6 md:py-3.5">
           <div className="flex min-w-0 items-center gap-3 font-mono text-[10px] tracking-[0.2em] text-white/45">
-            <span className="text-white/75">( {isVideo ? 'VIDEO' : 'DESIGN'} )</span>
-            <span className="truncate">{project.categoryLabel}</span>
+            <span className="text-white/75">( {isVideo ? 'VIDEO · 영상' : 'DESIGN · 디자인'} )</span>
+            <span className="truncate">
+              {project.categoryLabel}
+              {CATEGORY_KO[project.category] ? ` (${CATEGORY_KO[project.category]})` : ''}
+            </span>
             <span className="hidden text-white/25 sm:inline">/</span>
             <span className="hidden truncate text-white/40 sm:inline">
               {isVideo
                 ? video?.orientation === 'portrait'
                   ? '9:16 세로'
                   : '16:9 가로'
-                : `${images.length} IMAGES`}
+                : `${images.length} IMAGES (이미지)`}
             </span>
           </div>
           <button
@@ -147,7 +151,7 @@ export default function ProjectModal({
 
             {project.overview ? (
               <div className="mt-6">
-                <div className="font-mono text-[9.5px] tracking-[0.2em] text-white/35">OVERVIEW</div>
+                <div className="font-mono text-[9.5px] tracking-[0.2em] text-white/35">OVERVIEW (개요)</div>
                 <p className="mt-2 break-keep text-[13.5px] leading-[1.8] text-white/70">
                   {project.overview}
                 </p>
@@ -156,7 +160,7 @@ export default function ProjectModal({
 
             {project.strategy ? (
               <div className="mt-5">
-                <div className="font-mono text-[9.5px] tracking-[0.2em] text-white/35">STRATEGY</div>
+                <div className="font-mono text-[9.5px] tracking-[0.2em] text-white/35">STRATEGY (기획)</div>
                 <p className="mt-2 break-keep text-[13.5px] leading-[1.8] text-white/70">
                   {project.strategy}
                 </p>
@@ -167,7 +171,7 @@ export default function ProjectModal({
               <div className="mt-6 grid grid-cols-2 gap-5 border-t border-white/10 pt-5">
                 {scope.length > 0 ? (
                   <div>
-                    <div className="font-mono text-[9.5px] tracking-[0.2em] text-white/35">SCOPE</div>
+                    <div className="font-mono text-[9.5px] tracking-[0.2em] text-white/35">SCOPE (작업 범위)</div>
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {scope.map((item) => (
                         <span
@@ -182,7 +186,7 @@ export default function ProjectModal({
                 ) : null}
                 {tools.length > 0 ? (
                   <div>
-                    <div className="font-mono text-[9.5px] tracking-[0.2em] text-white/35">TOOLS</div>
+                    <div className="font-mono text-[9.5px] tracking-[0.2em] text-white/35">TOOLS (사용 툴)</div>
                     <div className="mt-2 flex flex-wrap gap-1.5">
                       {tools.map((item) => (
                         <span

@@ -88,7 +88,7 @@ export interface ServiceLine {
 export const SERVICE_LINES: ServiceLine[] = [
   {
     index: '01',
-    tag: 'DETAIL · PROMOTION',
+    tag: 'DETAIL · PROMOTION (상세·프로모션)',
     title: '상세페이지 · 프로모션',
     description:
       '제품의 강점이 한눈에 읽히도록 상세페이지를 설계하고, 시즌·기획전·이벤트에 맞는 배너와 팝업을 만듭니다.',
@@ -100,7 +100,7 @@ export const SERVICE_LINES: ServiceLine[] = [
   },
   {
     index: '02',
-    tag: 'SHORT-FORM · BRAND FILM',
+    tag: 'SHORT-FORM · BRAND FILM (숏폼·브랜드 영상)',
     title: '숏폼 · 브랜드 영상',
     description:
       '9:16 숏폼부터 브랜드 홍보영상까지, 기획·컷편집·자막·모션을 한 흐름으로 제작합니다.',
@@ -112,7 +112,7 @@ export const SERVICE_LINES: ServiceLine[] = [
   },
   {
     index: '03',
-    tag: 'AI IMAGE · VIDEO',
+    tag: 'AI IMAGE · VIDEO (AI 이미지·영상)',
     title: 'AI 이미지 · 영상 제작',
     description:
       '생성형 AI로 상품·인물·배경 이미지를 만들고, AI 숏폼과 드라마형 영상으로 확장합니다.',
@@ -124,10 +124,19 @@ export const SERVICE_LINES: ServiceLine[] = [
   },
 ];
 
+/** 작업물 카테고리 한글 병기 (카드·상세의 카테고리 라벨 옆에 붙입니다) */
+export const CATEGORY_KO: Record<string, string> = {
+  web: '웹·상세페이지',
+  promotion: '프로모션·마케팅',
+  video: '영상·콘텐츠',
+  ai: 'AI 디자인',
+};
+
+/** 상단 메뉴 — 영문 라벨 옆에 (한글) 병기를 함께 보여 줍니다. (WORK 바로 옆에 PERFORMANCE) */
 export const NAV_LINKS = [
-  { href: '#work', label: 'WORK' },
-  { href: '#performance', label: 'PERFORMANCE' },
-  { href: '#career', label: 'CAREER' },
-  { href: '#services', label: 'SERVICES' },
-  { href: '#about', label: 'ABOUT' },
+  { href: '#work', label: 'WORK', ko: '작업물' },
+  { href: '#performance', label: 'PERFORMANCE', ko: '성과' },
+  { href: '#career', label: 'CAREER', ko: '경력' },
+  { href: '#services', label: 'SERVICES', ko: '서비스' },
+  { href: '#about', label: 'ABOUT', ko: '소개' },
 ];

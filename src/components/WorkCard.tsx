@@ -49,7 +49,7 @@ export default function WorkCard({ project, index, variant, onOpen }: WorkCardPr
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-70" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
               </span>
-              MOTION
+              MOTION (모션)
             </>
           ) : variant === 'video' ? (
             '9:16'
@@ -66,7 +66,7 @@ export default function WorkCard({ project, index, variant, onOpen }: WorkCardPr
           </span>
         ) : (
           <span className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center justify-between p-3 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-            <span className="font-mono text-[9px] tracking-[0.16em] text-white/80">VIEW WORK</span>
+            <span className="font-mono text-[9px] tracking-[0.1em] text-white/80">VIEW WORK (작업 보기)</span>
             <span className="font-mono text-[9px] tracking-[0.16em] text-white/60">↗</span>
           </span>
         )}

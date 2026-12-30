@@ -55,14 +55,15 @@ export default function Nav() {
             </span>
           </a>
 
-          <nav className="hidden items-center gap-4 md:flex lg:gap-8" aria-label="주요 메뉴">
+          <nav className="hidden items-center gap-3 md:flex lg:gap-5 xl:gap-8" aria-label="주요 메뉴">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="text-[12px] font-semibold tracking-[0.16em] text-white/65 transition-colors hover:text-white"
+                className="whitespace-nowrap text-[11px] font-semibold tracking-[0.08em] text-white/65 transition-colors hover:text-white lg:text-[11.5px] lg:tracking-[0.1em] xl:text-[12px] xl:tracking-[0.16em]"
               >
-                {link.label}
+                {link.label}{' '}
+                <span className="font-medium tracking-[-0.01em] text-white/40">({link.ko})</span>
               </a>
             ))}
           </nav>
@@ -101,7 +102,12 @@ export default function Nav() {
                 onClick={() => setOpen(false)}
                 className="flex items-center justify-between border-b border-white/10 py-5 text-[22px] font-bold tracking-[-0.02em] text-ink"
               >
-                <span>{link.label}</span>
+                <span>
+                  {link.label}{' '}
+                  <span className="text-[15px] font-semibold tracking-[-0.01em] text-white/45">
+                    ({link.ko})
+                  </span>
+                </span>
                 <span className="font-mono text-[10px] tracking-[0.16em] text-white/35">
                   ( {String(index + 1).padStart(2, '0')} )
                 </span>

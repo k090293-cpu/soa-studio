@@ -3,10 +3,10 @@ import { EMAIL, OLD_PORTFOLIO_URL, TOTAL_CAREER } from '../data/site';
 import SectionHead from './SectionHead';
 
 const FACTS = [
-  { label: 'NAME', value: '김소아', sub: 'KIM SOA' },
-  { label: 'BASE', value: '제주시', sub: 'JEJU, KR' },
-  { label: 'EXPERIENCE', value: TOTAL_CAREER, sub: 'SINCE 2018' },
-  { label: 'EMAIL', value: EMAIL, sub: 'CONTACT' },
+  { label: 'NAME (이름)', value: '김소아', sub: 'KIM SOA' },
+  { label: 'BASE (거주지)', value: '제주시', sub: 'JEJU, KR' },
+  { label: 'EXPERIENCE (경력)', value: TOTAL_CAREER, sub: 'SINCE 2018' },
+  { label: 'EMAIL (이메일)', value: EMAIL, sub: 'CONTACT (연락처)' },
 ];
 
 export default function About() {
@@ -17,7 +17,7 @@ export default function About() {
           <div className="lg:col-span-4">
             <SectionHead
               index="06"
-              kicker="ABOUT"
+              kicker="ABOUT (소개)"
               title={
                 <>
                   멈춰 보는 장면을{' '}

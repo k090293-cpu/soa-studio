@@ -8,7 +8,7 @@ export default function Services() {
       <div className="mx-auto w-full max-w-[1440px] px-5 md:px-10">
         <SectionHead
           index="05"
-          kicker="SERVICES"
+          kicker="SERVICES (서비스)"
           title={
             <>
               세 가지{' '}

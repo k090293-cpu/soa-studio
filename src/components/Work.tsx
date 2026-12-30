@@ -39,7 +39,7 @@ const DESIGN_TABS: Tab[] = [
   { key: 'all', label: '전체', match: () => true },
   { key: 'web', label: '상세페이지', match: (p) => p.category === 'web' },
   { key: 'promotion', label: '프로모션 · 배너', match: (p) => p.category === 'promotion' },
-  { key: 'ai', label: 'AI', match: (p) => p.category === 'ai' },
+  { key: 'ai', label: 'AI (AI 디자인)', match: (p) => p.category === 'ai' },
 ];
 
 const INITIAL_VISIBLE = 10;
@@ -117,7 +117,7 @@ function WorkBlock({
             <span aria-hidden="true">·</span>
             <span>{meta}</span>
             <span aria-hidden="true">·</span>
-            <span className="text-white/65">MOTION {animatedTotal}</span>
+            <span className="text-white/65">MOTION (모션) {animatedTotal}</span>
           </div>
         </div>
 
@@ -185,7 +185,7 @@ function WorkBlock({
 
         <div className="flex items-center justify-between gap-3 md:justify-end">
           <span className="font-mono text-[10px] tracking-[0.1em] text-white/40">
-            SHOWING <span className="text-white/75">{Math.min(visible, filtered.length)}</span> /{' '}
+            SHOWING (표시) <span className="text-white/75">{Math.min(visible, filtered.length)}</span> /{' '}
             {filtered.length}
           </span>
           <div className="relative inline-flex items-center">
@@ -289,7 +289,7 @@ export default function Work({
       <div className="mx-auto w-full max-w-[1440px] px-5 md:px-10">
         <SectionHead
           index="02"
-          kicker="WORK"
+          kicker="WORK (작업물)"
           title={
             <>
               최근{' '}
@@ -297,7 +297,7 @@ export default function Work({
             </>
           }
           desc="기존 포트폴리오와 같은 라이브 아카이브를 그대로 보여 줍니다. 카드를 누르면 영상이 재생되거나 원본 이미지를 세로로 이어 볼 수 있습니다."
-          aside={`LIVE ARCHIVE · ${projects.length} WORKS · SYNC ${formatUpdatedDate(updatedAt)}`}
+          aside={`LIVE ARCHIVE (라이브 아카이브) · ${projects.length} WORKS (${projects.length}건) · SYNC (동기화) ${formatUpdatedDate(updatedAt)}`}
         />
 
         <div className="mt-12 md:mt-16">
