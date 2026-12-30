@@ -1,81 +1,73 @@
 import { ArrowUpRight } from 'lucide-react';
-import { MAILTO, SERVICE_LINES } from '../data/site';
-import SectionHead from './SectionHead';
+import { MAILTO, PROCESS_STEPS, SERVICE_LINES } from '../data/site';
 
 export default function Services() {
   return (
-    <section id="services" className="relative border-t border-white/10 bg-base py-20 md:py-28">
-      <div className="mx-auto w-full max-w-[1440px] px-5 md:px-10">
-        <SectionHead
-          index="05"
-          kicker="SERVICES (서비스)"
-          title={
-            <>
-              세 가지{' '}
-              <span className="font-serif font-normal italic tracking-[-0.01em]">제작</span> 라인
-            </>
-          }
-          desc="상세페이지와 프로모션, 숏폼과 브랜드 영상, 그리고 AI 이미지·영상까지 — 필요한 범위를 골라 의뢰할 수 있습니다."
-        />
+    <section id="services" className="border-t border-hair bg-base py-20 md:py-28">
+      <div className="mx-auto w-full max-w-6xl px-5 md:px-8">
+        <p className="text-[13px] font-semibold text-accent md:text-[14px]">서비스</p>
+        <h2 className="mt-2 break-keep text-[clamp(1.8rem,3.4vw,2.6rem)] font-extrabold leading-[1.2] tracking-[-0.035em] text-ink">
+          맡길 수 있는 세 가지 작업
+        </h2>
+        <p className="mt-3 max-w-[620px] break-keep text-[14.5px] leading-[1.7] text-muted md:text-[15.5px]">
+          상세페이지와 웹 디자인, 배너와 마케팅 디자인, 숏폼과 AI 영상까지 — 필요한 범위를 골라
+          의뢰할 수 있습니다.
+        </p>
 
-        <div className="mt-10 grid gap-3.5 md:mt-12 md:grid-cols-3 md:gap-5">
+        <div className="mt-10 grid gap-4 md:mt-12 md:grid-cols-3 md:gap-5">
           {SERVICE_LINES.map((service) => (
             <article
               key={service.index}
-              className="group flex flex-col rounded-2xl border border-white/10 bg-[#0F0F12] p-6 transition-colors duration-300 hover:border-white/25 hover:bg-[#131317] md:p-8"
+              className="flex flex-col rounded-2xl border border-hair bg-white p-6 md:p-7"
             >
-              <div className="flex items-start justify-between gap-4">
-                <span className="font-display text-[44px] font-extrabold leading-none tracking-[-0.05em] text-white/20 transition-colors group-hover:text-white/35 md:text-[54px]">
-                  {service.index}
-                </span>
-                <span className="mt-1 rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 font-mono text-[9px] tracking-[0.16em] text-white/50">
-                  {service.tag}
-                </span>
-              </div>
-
-              <h3 className="mt-7 break-keep text-[22px] font-extrabold tracking-[-0.03em] text-ink md:text-[26px]">
+              <span className="text-[12.5px] font-semibold text-accent">{service.index}</span>
+              <h3 className="mt-4 break-keep text-[20px] font-extrabold leading-[1.3] tracking-[-0.03em] text-ink md:text-[22px]">
                 {service.title}
               </h3>
-              <p className="mt-3 break-keep text-[13.5px] leading-[1.8] text-white/60">
+              <p className="mt-3 break-keep text-[14px] leading-[1.75] text-muted">
                 {service.description}
               </p>
 
-              <dl className="mt-7 border-t border-white/10">
-                {service.specs.map((spec) => (
-                  <div
-                    key={spec.label}
-                    className="flex items-baseline justify-between gap-4 border-b border-white/10 py-3"
-                  >
-                    <dt className="shrink-0 font-mono text-[9.5px] tracking-[0.18em] text-white/35">
-                      {spec.label}
-                    </dt>
-                    <dd className="break-keep text-right text-[12.5px] text-white/75">
-                      {spec.value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-
-              <ul className="mt-6 space-y-2.5">
-                {service.bullets.map((bullet) => (
+              <ul className="mt-6 space-y-2.5 border-t border-hair pt-5">
+                {service.items.map((item) => (
                   <li
-                    key={bullet}
-                    className="flex items-start gap-2.5 break-keep text-[12.5px] leading-[1.6] text-white/65"
+                    key={item}
+                    className="flex items-start gap-2.5 break-keep text-[13.5px] leading-[1.6] text-ink"
                   >
-                    <span className="mt-[7px] inline-block h-[5px] w-[5px] shrink-0 rounded-full bg-white/30" />
-                    <span>{bullet}</span>
+                    <span className="mt-[8px] inline-block h-1 w-1 shrink-0 rounded-full bg-accent" />
+                    <span>{item}</span>
                   </li>
                 ))}
               </ul>
 
               <a
                 href={`${MAILTO}&body=${encodeURIComponent(`[${service.title}] 문의드립니다.`)}`}
-                className="mt-auto inline-flex items-center gap-1.5 pt-8 text-[12.5px] font-semibold text-white/85 transition-all duration-300 group-hover:gap-2.5 group-hover:text-white"
+                className="mt-auto inline-flex items-center gap-1.5 pt-8 text-[13.5px] font-semibold text-ink transition-colors hover:text-accent"
               >
-                이 라인 문의하기 <ArrowUpRight size={15} />
+                이 작업 문의하기 <ArrowUpRight size={15} />
               </a>
             </article>
           ))}
+        </div>
+
+        {/* 진행 방식 */}
+        <div className="mt-16 md:mt-20">
+          <h3 className="text-[16px] font-bold tracking-[-0.02em] text-ink md:text-[17px]">
+            진행 방식
+          </h3>
+          <ol className="mt-5 grid gap-6 border-t border-hair pt-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+            {PROCESS_STEPS.map((step) => (
+              <li key={step.step} className="flex flex-col">
+                <span className="text-[12.5px] font-semibold text-accent">{step.step}</span>
+                <span className="mt-2 text-[17px] font-bold tracking-[-0.02em] text-ink">
+                  {step.title}
+                </span>
+                <span className="mt-1.5 break-keep text-[13.5px] leading-[1.7] text-muted">
+                  {step.description}
+                </span>
+              </li>
+            ))}
+          </ol>
         </div>
       </div>
     </section>

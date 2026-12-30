@@ -1,142 +1,99 @@
 /**
- * SOA STUDIO 사이트에 쓰는 검증된 경력·툴·브랜드·서비스 정보.
- *  · 경력: 2026-12-22 이력서 갱신 기준, 검증된 5곳만 (연봉·거주지 세부 등은 넣지 않음)
- *  · 총 실무 경력: 7년 0개월 (경력표 합계, 2026.12 기준)
- *  · 툴: 실제로 쓰는 10개만
+ * Soa Studio 프리랜서 포트폴리오에 쓰는 연락처·서비스·메뉴 정보.
+ *  · 가짜 후기·단가·성과 수치는 넣지 않습니다.
+ *  · 총 실무 경력: 7년 (경력표 합계, 2026.12 기준)
  */
 
 export const EMAIL = 'cuvely_@naver.com';
-export const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent('프로젝트 문의 — SOA STUDIO')}`;
-export const OLD_PORTFOLIO_URL = 'https://soa-eight.vercel.app';
-export const TOTAL_CAREER = '7년 0개월';
-
-export interface CareerItem {
-  company: string;
-  period: string;
-  role: string;
-}
-
-export const CAREERS: CareerItem[] = [
-  {
-    company: '나는제주다(주)',
-    period: '2026.07 — 재직중',
-    role: '디자인팀 대리 · 시각디자이너',
-  },
-  {
-    company: '(주) 인트로제주',
-    period: '2026.04 — 2026.07',
-    role: '사원 · 시각디자이너',
-  },
-  {
-    company: 'MOAMO',
-    period: '2020.09 — 2021.10',
-    role: '웹디자인팀 사원',
-  },
-  {
-    company: 'B.H.TEX',
-    period: '2019.05 — 2019.12',
-    role: '웹디자이너 사원',
-  },
-  {
-    company: '이안워크스컴퍼니',
-    period: '2018.08 — 2019.04',
-    role: '웹디자인팀 사원',
-  },
-];
-
-export const TOOLS = [
-  'Photoshop',
-  'Illustrator',
-  'Premiere Pro',
-  'After Effects',
-  'Figma',
-  'Cafe24',
-  '스마트스토어',
-  'AI 이미지 생성',
-  'AI 영상 제작',
-  'ChatGPT · 프롬프트',
-];
-
-/** 작업물 클라이언트에서 뽑은 함께한 브랜드 (중복·자체 제작 제외) */
-export const BRANDS = [
-  '유캐슬가구',
-  '아이탐라',
-  '더득',
-  '나는제주다',
-  '유씨엠',
-  'MOAMO',
-  'CN shop',
-  '큐블리',
-  '마스타하이볼',
-  '리나플란 & 디아브',
-  'CLAY',
-  '한빛수산',
-  '청귤감귤청',
-  'Etnick Furniture',
-  '제주 유기촌 농원',
-];
+export const PHONE = '010-7302-9392';
+export const PHONE_TEL = 'tel:01073029392';
+export const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent('작업 문의 — Soa Studio')}`;
+export const TOTAL_CAREER = '7년';
 
 export interface ServiceLine {
   index: string;
-  tag: string;
   title: string;
   description: string;
-  specs: { label: string; value: string }[];
-  bullets: string[];
+  items: string[];
 }
 
 export const SERVICE_LINES: ServiceLine[] = [
   {
     index: '01',
-    tag: 'DETAIL · PROMOTION (상세·프로모션)',
-    title: '상세페이지 · 프로모션',
+    title: '상세페이지 · 웹 디자인',
     description:
-      '제품의 강점이 한눈에 읽히도록 상세페이지를 설계하고, 시즌·기획전·이벤트에 맞는 배너와 팝업을 만듭니다.',
-    specs: [
-      { label: '분량', value: '상세페이지 · 배너 · 팝업' },
-      { label: '채널', value: '쇼핑몰 · 스마트스토어 · SNS' },
+      '제품의 강점이 한눈에 읽히도록 구성과 흐름을 잡고, 구매까지 이어지는 상세페이지와 웹 페이지를 디자인합니다.',
+    items: [
+      '상세페이지 기획 · 레이아웃 · 디자인',
+      '쇼핑몰 · 스마트스토어 · 브랜드 웹',
+      '상품 컷 보정 · 합성',
     ],
-    bullets: ['상세페이지 기획 · 레이아웃 · 디자인', '프로모션 · 기획전 배너 · 팝업', '상품 컷 보정 · 합성'],
   },
   {
     index: '02',
-    tag: 'SHORT-FORM · BRAND FILM (숏폼·브랜드 영상)',
-    title: '숏폼 · 브랜드 영상',
+    title: '배너 · 마케팅 디자인',
     description:
-      '9:16 숏폼부터 브랜드 홍보영상까지, 기획·컷편집·자막·모션을 한 흐름으로 제작합니다.',
-    specs: [
-      { label: '분량', value: '15~60초 · 9:16 / 16:9' },
-      { label: '채널', value: '숏폼 · 브랜드 채널' },
+      '시즌·기획전·이벤트에 맞는 배너와 포스터, 팝업을 만들어 브랜드의 메시지가 한눈에 보이게 합니다.',
+    items: [
+      '프로모션 · 기획전 배너',
+      '포스터 · 팝업 · SNS 이미지',
+      '카드뉴스 · 상세 배너',
     ],
-    bullets: ['쇼츠 · 릴스 기획 · 편집', '브랜드 · 매장 홍보영상', '자막 · 모션 그래픽'],
   },
   {
     index: '03',
-    tag: 'AI IMAGE · VIDEO (AI 이미지·영상)',
-    title: 'AI 이미지 · 영상 제작',
+    title: '숏폼 · AI 영상 제작',
     description:
-      '생성형 AI로 상품·인물·배경 이미지를 만들고, AI 숏폼과 드라마형 영상으로 확장합니다.',
-    specs: [
-      { label: '결과물', value: 'AI 이미지 · 캐릭터 시트 · AI 영상' },
-      { label: '형식', value: '9:16 세로 · 브랜드 키컷' },
+      '9:16 숏폼부터 브랜드 홍보영상까지 기획·컷편집·자막·모션을 한 흐름으로 제작하고, 생성형 AI로 이미지와 영상까지 확장합니다.',
+    items: [
+      '쇼츠 · 릴스 기획 · 편집',
+      '브랜드 · 매장 홍보영상',
+      'AI 이미지 · AI 숏폼 · 모션 그래픽',
     ],
-    bullets: ['AI 이미지 · 캐릭터 시트', 'AI 숏폼 · 드라마형 영상', '프롬프트 설계 · 컷 보완'],
   },
 ];
 
-/** 작업물 카테고리 한글 병기 (카드·상세의 카테고리 라벨 옆에 붙입니다) */
+export interface ProcessStep {
+  step: string;
+  title: string;
+  description: string;
+}
+
+export const PROCESS_STEPS: ProcessStep[] = [
+  {
+    step: '01',
+    title: '문의',
+    description: '메일이나 전화로 작업 내용과 일정, 참고 자료를 보내 주세요.',
+  },
+  {
+    step: '02',
+    title: '기획 · 시안',
+    description: '목적과 타깃을 정리하고 방향이 담긴 시안을 먼저 보여 드립니다.',
+  },
+  {
+    step: '03',
+    title: '수정',
+    description: '시안을 바탕으로 자잘한 수정을 반영해 완성도를 높입니다.',
+  },
+  {
+    step: '04',
+    title: '최종 납품',
+    description: '완성된 원본 파일과 채널별 규격에 맞춘 파일을 정리해 드립니다.',
+  },
+];
+
+/** 작업물 카테고리 한글 라벨 */
 export const CATEGORY_KO: Record<string, string> = {
-  web: '웹·상세페이지',
-  promotion: '프로모션·마케팅',
-  video: '영상·콘텐츠',
-  ai: 'AI 디자인',
+  web: '상세페이지',
+  promotion: '배너·프로모션',
+  video: '영상',
+  ai: 'AI',
 };
 
-/** 상단 메뉴 — 영문 라벨 옆에 (한글) 병기를 함께 보여 줍니다. (WORK 바로 옆에 PERFORMANCE) */
+/** 상단 메뉴 — 4개만 깔끔하게 */
 export const NAV_LINKS = [
-  { href: '#work', label: 'WORK', ko: '작업물' },
-  { href: '#performance', label: 'PERFORMANCE', ko: '성과' },
-  { href: '#career', label: 'CAREER', ko: '경력' },
-  { href: '#services', label: 'SERVICES', ko: '서비스' },
-  { href: '#about', label: 'ABOUT', ko: '소개' },
+  { href: '#work', label: '작업물' },
+  { href: '#performance', label: '성과' },
+  { href: '#services', label: '서비스' },
+  { href: '#contact', label: '문의하기' },
 ];

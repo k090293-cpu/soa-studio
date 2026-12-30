@@ -1,11 +1,9 @@
 import { useEffect, useState } from 'react';
-import About from './components/About';
-import CareerTools from './components/CareerTools';
+import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Hero from './components/Hero';
 import Nav from './components/Nav';
 import Performance from './components/Performance';
-import Proof from './components/Proof';
 import Services from './components/Services';
 import Work from './components/Work';
 import snapshot from './data/projectsSnapshot.json';
@@ -38,12 +36,10 @@ export default function App() {
       <Nav />
       <main>
         <Hero projects={projects} />
-        <Proof projects={projects} />
         <Work projects={projects} updatedAt={updatedAt} />
         <Performance />
-        <CareerTools projects={projects} />
         <Services />
-        <About />
+        <Contact />
       </main>
       <Footer />
     </div>

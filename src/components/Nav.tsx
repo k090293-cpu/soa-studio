@@ -1,13 +1,13 @@
 import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { MAILTO, NAV_LINKS } from '../data/site';
+import { EMAIL, NAV_LINKS, PHONE } from '../data/site';
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
+    const onScroll = () => setScrolled(window.scrollY > 8);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -38,93 +38,76 @@ export default function Nav() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color,backdrop-filter] duration-300 ${
+        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
           scrolled || open
-            ? 'border-white/10 bg-[#0A0A0C]/82 backdrop-blur-xl'
-            : 'border-transparent bg-transparent'
+            ? 'border-b border-hair bg-white/90 backdrop-blur-md'
+            : 'border-b border-transparent bg-white/0'
         }`}
       >
-        <div className="mx-auto flex h-[72px] w-full max-w-[1440px] items-center justify-between px-5 md:h-[86px] md:px-10">
-          <a href="#home" className="group flex items-center gap-2.5" aria-label="SOA STUDIO 홈으로">
-            <span className="font-display text-[17px] font-extrabold leading-none tracking-[-0.03em] text-ink md:text-[19px]">
-              SOA STUDIO
-            </span>
-            <span className="inline-flex items-center gap-1.5 font-mono text-[9px] tracking-[0.2em] text-white/40">
-              <span className="inline-block h-[5px] w-[5px] rounded-full bg-accent" />
-              <span className="hidden sm:inline">JEJU</span>
-            </span>
+        <div className="mx-auto flex h-[68px] w-full max-w-6xl items-center justify-between px-5 md:h-[76px] md:px-8">
+          <a
+            href="#home"
+            className="text-[18px] font-extrabold leading-none tracking-[-0.02em] text-ink md:text-[19px]"
+            aria-label="Soa Studio 홈으로"
+          >
+            Soa Studio
           </a>
 
-          <nav className="hidden items-center gap-3 md:flex lg:gap-5 xl:gap-8" aria-label="주요 메뉴">
-            {NAV_LINKS.map((link) => (
+          <nav className="hidden items-center gap-8 md:flex" aria-label="주요 메뉴">
+            {NAV_LINKS.slice(0, 3).map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="whitespace-nowrap text-[11px] font-semibold tracking-[0.08em] text-white/65 transition-colors hover:text-white lg:text-[11.5px] lg:tracking-[0.1em] xl:text-[12px] xl:tracking-[0.16em]"
+                className="text-[14px] font-medium text-muted transition-colors hover:text-ink"
               >
-                {link.label}{' '}
-                <span className="font-medium tracking-[-0.01em] text-white/40">({link.ko})</span>
+                {link.label}
               </a>
             ))}
-          </nav>
-
-          <div className="flex items-center gap-2.5">
             <a
-              href={MAILTO}
-              className="inline-flex items-center justify-center rounded-full bg-[#F5F5F2] px-4 py-2 text-[12px] font-semibold text-[#0A0A0C] transition-colors hover:bg-white sm:px-5 sm:py-2.5 sm:text-[12.5px]"
+              href="#contact"
+              className="inline-flex items-center justify-center rounded-full bg-ink px-5 py-2.5 text-[13.5px] font-semibold text-white transition-colors hover:bg-[#2a2a2a]"
             >
               문의하기
             </a>
-            <button
-              type="button"
-              onClick={() => setOpen((value) => !value)}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/85 transition-colors hover:border-white/40 hover:text-white md:hidden"
-              aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
-              aria-expanded={open}
-              aria-controls="mobile-menu"
-            >
-              {open ? <X size={18} /> : <Menu size={18} />}
-            </button>
-          </div>
+          </nav>
+
+          <button
+            type="button"
+            onClick={() => setOpen((value) => !value)}
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-hair text-ink transition-colors hover:border-ink/40 md:hidden"
+            aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+          >
+            {open ? <X size={19} /> : <Menu size={19} />}
+          </button>
         </div>
       </header>
 
       {open ? (
         <div
           id="mobile-menu"
-          className="fixed inset-x-0 bottom-0 top-[72px] z-40 flex flex-col bg-[#0A0A0C]/97 px-5 pb-8 pt-6 backdrop-blur-xl md:hidden"
+          className="fixed inset-x-0 bottom-0 top-[68px] z-40 flex flex-col bg-white px-5 pb-10 pt-4 md:hidden"
         >
           <nav className="flex flex-col" aria-label="모바일 메뉴">
-            {NAV_LINKS.map((link, index) => (
+            {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setOpen(false)}
-                className="flex items-center justify-between border-b border-white/10 py-5 text-[22px] font-bold tracking-[-0.02em] text-ink"
+                className="border-b border-hair py-5 text-[22px] font-bold tracking-[-0.02em] text-ink"
               >
-                <span>
-                  {link.label}{' '}
-                  <span className="text-[15px] font-semibold tracking-[-0.01em] text-white/45">
-                    ({link.ko})
-                  </span>
-                </span>
-                <span className="font-mono text-[10px] tracking-[0.16em] text-white/35">
-                  ( {String(index + 1).padStart(2, '0')} )
-                </span>
+                {link.label}
               </a>
             ))}
           </nav>
-          <div className="mt-auto flex flex-col gap-3 pt-8">
-            <a
-              href={MAILTO}
-              onClick={() => setOpen(false)}
-              className="inline-flex w-full items-center justify-center rounded-full bg-[#F5F5F2] px-6 py-4 text-[14px] font-semibold text-[#0A0A0C]"
-            >
-              문의하기
+          <div className="mt-auto pt-8 text-[13px] leading-[1.8] text-muted">
+            <a href={`mailto:${EMAIL}`} className="block hover:text-ink">
+              {EMAIL}
             </a>
-            <p className="text-center font-mono text-[10px] tracking-[0.18em] text-white/35">
-              cuvely_@naver.com · JEJU, KR
-            </p>
+            <a href={`tel:${PHONE.replace(/[^0-9]/g, '')}`} className="block hover:text-ink">
+              {PHONE}
+            </a>
           </div>
         </div>
       ) : null}
